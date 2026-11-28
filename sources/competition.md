@@ -1,5 +1,11 @@
 # Competition facts and sources
 
+## Latest paired reset result — 2026-11-28 19:16 UTC
+
+The corrected version-4 core run and version-3 holdout completed under the fixed seed-42 protocol. V5 resolved 20/53 core tasks and 9/18 holdout tasks; Patchsmith exp021 resolved 18/53 core tasks and 10/18 holdout tasks. V5 leads the core by two tasks, while Patchsmith leads the holdout by one, so both remain final-selection candidates. The full summaries, task-level deltas, runtime defect, and archive hashes are recorded in [`paired-reset-results-2026-11-28.md`](paired-reset-results-2026-11-28.md).
+
+Kaggle quota is 5.57 GPU hours remaining and 20.00 TPU hours remaining after the paired runs. The existing scored submissions remain `58729936` (V5, public `0.18`) and `58883031` (Patchsmith, public `0.17`); no replacement upload is needed for the two final-selection slots. The private leaderboard has not reported a final result.
+
 ## Latest reset-run recheck — 2026-11-27 22:59 UTC
 
 The authenticated Kaggle CLI still reports 29.96/30.00 GPU hours used (0.04h remaining) and 2.61/20.00 TPU hours used (17.39h remaining), with the next refresh at `2026-11-28T00:00:00Z`. Both staged paired kernels still report `COMPLETE` conversion status, and no validated `dev-eval-*.json` summaries have been collected. The pinned core launcher is alive locally (PID 37384) and waiting for the reset; it will push only after the quota and staged-hash gates pass. The holdout remains conditional on validated core summaries, the seven-hour GPU reserve, and the final-upload buffer. This recheck changes no candidate, task split, seed, model, prompt, or budget.

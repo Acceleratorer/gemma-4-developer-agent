@@ -7,6 +7,8 @@
 3. **Kaggle public score**: scores the official public test slice. Record the submission ID, score, and date. A single score is noisy; use repeated evidence before attributing a gain.
 4. **Final standing**: the private leaderboard determines final placement.
 
+The completed seed-42 paired reset experiment is documented in [`sources/paired-reset-results-2026-11-28.md`](../sources/paired-reset-results-2026-11-28.md). It is a controlled local comparison: V5 leads the 53-task core, Patchsmith leads the disjoint 18-task holdout, and neither result is a leaderboard score.
+
 Use `py -3.12 evals/compare_eval_summaries.py <baseline-summary.json> <candidate-summary.json>` to compare paired runs. It pairs by task ID, checks model and task-set equality, and reports gains, losses, budgets, hashes, and task time.
 
 ## Inputs
