@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest paired reset result — 2026-11-28 19:16 UTC
+
+- **Core:** V5 `20/53`; Patchsmith exp021 `18/53` on the exact same 53 tasks.
+- **Holdout:** V5 `9/18`; Patchsmith exp021 `10/18` on the fixed disjoint 18-task set.
+- **Decision:** keep both arms for the two final-selection slots. V5 has the stronger core aggregate; Patchsmith has the stronger holdout aggregate. Do not promote one from a one-task holdout edge.
+- **Submission state:** reuse scored submissions `58729936` (V5, 0.18 public) and `58883031` (Patchsmith, 0.17 public); no equivalent replacement upload is needed. Recheck private results after the competition closes.
+- **Evidence:** [`sources/paired-reset-results-2026-11-28.md`](../sources/paired-reset-results-2026-11-28.md).
+
 ## Latest reset-run recheck — 2026-11-27 22:59 UTC
 
 - **Quota:** Kaggle reports 0.04h GPU remaining and 17.39h TPU remaining; both refresh at `2026-11-28T00:00:00Z`.
