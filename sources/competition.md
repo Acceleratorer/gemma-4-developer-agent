@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public leaderboard snapshot — 2026-11-28 19:23 UTC
+
+The authenticated leaderboard archive contains 7,026 rows. `Accelra` is rank 2,103 at `0.18`; the public top remains `0.24`. The ZIP is preserved under ignored `data/local/leaderboard-2026-11-28-1918utc/` with SHA-256 `912CD205AA6D0CA4E922044D00D70C77EF6167F37B6D1906CB6DBFCB45297ACC`. Kaggle reports the five existing submissions complete: E4B `58965387` at 0.06, Patchsmith `58883031` at 0.17, V5 `58729936` at 0.18, Idris `58624160` at 0.10, and reference `58527796` at 0.15. No private score is visible.
+
 ## Latest paired reset result — 2026-11-28 19:16 UTC
 
 The corrected version-4 core run and version-3 holdout completed under the fixed seed-42 protocol. V5 resolved 20/53 core tasks and 9/18 holdout tasks; Patchsmith exp021 resolved 18/53 core tasks and 10/18 holdout tasks. V5 leads the core by two tasks, while Patchsmith leads the holdout by one, so both remain final-selection candidates. The full summaries, task-level deltas, runtime defect, and archive hashes are recorded in [`paired-reset-results-2026-11-28.md`](paired-reset-results-2026-11-28.md).
