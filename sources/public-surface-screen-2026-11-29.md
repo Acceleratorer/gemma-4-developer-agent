@@ -21,3 +21,5 @@ Checked the authenticated competition code listing at `2026-11-29 16:47 UTC`. Th
 ## Decision
 
 This screen adds provenance only. It does not change the candidate, task split, seed, model, prompt, budgets, or submission selection. Keep scored submissions `58729936` (V5, public `0.18`) and `58883031` (Patchsmith, public `0.17`) for the final-selection slots. Do not spend the remaining daily submission slot on an unverified package. The private leaderboard remains the only source for final rank.
+
+The companion [discussion follow-up](public-discussion-followup-2026-11-29.md) records the current noise and harness hypotheses without promoting any of them.
