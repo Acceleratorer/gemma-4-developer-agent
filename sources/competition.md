@@ -2,7 +2,7 @@
 
 ## Latest public-kernel follow-up — 2026-11-29 20:34 UTC
 
-The new Dheeraj kernel is package-only: its 7,127-byte archive has no evaluator summary or score and matches the deferred no-graph package after line-ending normalization. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md).
+The new Dheeraj kernel is package-only: its 7,127-byte archive has no evaluator summary or score. Its four runtime files match the deferred no-graph candidate after line-ending normalization; this does not establish byte-for-byte archive equivalence. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md).
 
 ## Latest live recheck — 2026-11-29 20:23 UTC
 
