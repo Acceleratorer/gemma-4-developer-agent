@@ -1,8 +1,12 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-11-29 20:23 UTC
+
+The authenticated Kaggle Submissions page now explicitly selects V5 `58729936` and Patchsmith `58883031` (`2/2`). The vendored SDK confirms the same two IDs under `SUBMISSION_GROUP_SELECTED`; no new archive was uploaded. The selection record is in [`final-selection-2026-11-29.md`](final-selection-2026-11-29.md).
+
 ## Latest live recheck — 2026-11-29 20:05 UTC
 
-The authenticated vendored Kaggle CLI public leaderboard now contains `7,078` rows. `Accelra` remains rank `2,110` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24` and `154` at `0.22`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2005utc/` with SHA-256 `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`. Submissions, quota, private-score visibility, final candidates, and disabled-runner state are unchanged from the 19:40 UTC recheck.
+The authenticated vendored Kaggle CLI public leaderboard contains `7,078` rows. `Accelra` remains rank `2,110` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24` and `154` at `0.22`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2005utc/` with SHA-256 `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`. Submissions, quota, private-score visibility, final candidates, and disabled-runner state are unchanged from the 19:40 UTC recheck; the explicit selection was recorded later at 20:23 UTC.
 
 ## Latest live recheck — 2026-11-29 19:40 UTC
 

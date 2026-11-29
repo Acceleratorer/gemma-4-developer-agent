@@ -1,6 +1,13 @@
 # Live Kaggle recheck — 2026-11-29
 
-Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
+Checked with the authenticated Kaggle CLI and browser session through `2026-11-29 20:23 UTC`.
+
+## Latest live recheck — 2026-11-29 20:23 UTC
+
+- Final selection is explicit: Kaggle's Submissions page shows `2/2`, with V5 `58729936` and Patchsmith `58883031` checked.
+- The vendored SDK query for `SUBMISSION_GROUP_SELECTED` returns exactly `58883031` and `58729936`.
+- All five submissions remain `COMPLETE`; public scores are unchanged and private scores are not exposed.
+- No new archive or submission was created. The selection evidence is in [`final-selection-2026-11-29.md`](final-selection-2026-11-29.md).
 
 ## Latest live recheck — 2026-11-29 20:05 UTC
 
