@@ -1,0 +1,16 @@
+# Public Kaggle surface follow-up — 2026-11-29 18:20 UTC
+
+This follow-up rechecked the authenticated [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code) listing and pulled only public notebook source/output into ignored `data/local/research/public-kernel-screen-2026-11-29-followup/`. The canonical surfaces remain [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion).
+
+## New or newly checked entries
+
+| Public entry | Evidence | Decision |
+|---|---|---|
+| [Huy Pham — TPU v5e8 public benchmark](https://www.kaggle.com/code/huypt94/tpu-v5e8-public-benchmark) | `report.json` passes eight-device JAX identity/matmul/cumsum checks on TPU v5 lite. It does not load Gemma, run the official evaluator, or produce a competition score. | Runtime context only. |
+| [XVM — linear merging diagnosis L4×4](https://www.kaggle.com/code/xvmhieu/linear-merging-diagnosis-l4x4) | Qwen2.5-3B multilingual LoRA/FLORES diagnosis with 31 adapters and a 481-run sweep. It is not the Gemma repository-repair evaluator or a scored competition bundle. | Unrelated workload; no promotion. |
+| [Ranjeet — forty-call repair with edit LoRA](https://www.kaggle.com/code/ranjeet258/gemma-4-forty-call-repair-with-edit-lora) | Public output contains a 40-call, 8-minute Gemma 4 bundle with a rank-16 adapter; the notebook reports training loss and cites an upstream 0.22, but no scored submission ID or paired repository-task evaluation. Output ZIP SHA-256 `18D5E283824CEB2B85909EBDf100166B79D4AA4205AD85A78BAD9EAF1CC4E53`. | Interesting hypothesis, not decision-grade. |
+| [Arsen — reproducible bundles and evidence audit](https://www.kaggle.com/code/arsen123/gemma-4-reproducible-bundles-and-evidence-audit) | Historical v31 public `0.18` and a local `24/50` vs `22/50` hybrid comparison; the hybrid submission was still pending in the notebook's dated evidence and has no verified score. | No promotion. |
+
+## Decision
+
+This screen adds provenance only. It does not change the model, prompt, task split, seed, budgets, or final-selection candidates. Keep scored V5 `58729936` and Patchsmith `58883031`; do not spend the remaining submission slot on an unverified bundle. Local paired results remain the gate, and the private leaderboard remains the final authority.

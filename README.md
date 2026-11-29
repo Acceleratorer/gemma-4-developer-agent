@@ -4,6 +4,16 @@ Build and compare Gemma 4 coding-agent submissions for Kaggle's Google - The Gem
 
 The target is rank 1 on the final private leaderboard. Current Kaggle scores, pending submissions, and the next experiment are tracked in [`milestone/PLAN.md`](milestone/PLAN.md) and [`log/experiment-log.csv`](log/experiment-log.csv); local training-task scores are not leaderboard scores.
 
+## Kaggle surfaces
+
+- [Competition overview](https://www.kaggle.com/competitions/gemma-4-developer-agent)
+- [Data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data)
+- [Code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code)
+- [Models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models)
+- [Discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion)
+
+The latest authenticated screen and candidate decision are recorded in [`sources/public-surface-screen-2026-11-29-followup.md`](sources/public-surface-screen-2026-11-29-followup.md).
+
 ## Build a submission
 
 ```powershell

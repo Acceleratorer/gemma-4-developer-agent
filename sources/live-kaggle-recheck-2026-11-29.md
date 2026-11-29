@@ -2,6 +2,15 @@
 
 Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 
+## Latest live recheck — 2026-11-29 18:20 UTC
+
+- Public leaderboard: `7,070` teams; `Accelra` rank `2,109`, public score `0.18`; public top `0.24`.
+- Archive: `data/local/leaderboard-2026-11-29-1820utc/gemma-4-developer-agent.zip`; SHA-256 `AF005B046433C61B8599E5E59F4D2D6AE2922C6D81C01DEDC42CEDD055D55AEF`.
+- Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
+- Quota: GPU `5.57h` remaining, TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`; submission allowance `1` today and `5` lifetime already used.
+- Paired local evidence remains V5 `20/53` core and `9/18` holdout versus Patchsmith `18/53` and `10/18`; retain both final-selection candidates.
+- The new code follow-up and discussion topic `762916` add queue/runtime context only. No new candidate has a verified score plus paired local evidence, so no submission was made.
+
 ## Follow-up live recheck — 2026-11-29 17:00 UTC
 
 The public leaderboard grew to `7,068` teams. `Accelra` is rank `2,108` at public score `0.18`; the public top remains `0.24`. The downloaded archive is `data/local/leaderboard-2026-11-29-1648utc/gemma-4-developer-agent.zip` with SHA-256 `764FD42A5683CD60610243C8A97E405CCACDE8E1440653FE01E6B781652A0082`. The five submissions, quota, and final-selection decision below are unchanged; no private score is visible.
