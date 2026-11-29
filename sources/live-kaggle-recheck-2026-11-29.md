@@ -2,6 +2,15 @@
 
 Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 
+## Latest live recheck — 2026-11-29 19:40 UTC
+
+- Public leaderboard: `7,077` teams; `Accelra` rank `2,110`, public score `0.18`; public top `0.24` (`20` teams at the top score, `154` at `0.22`).
+- Archive: `data/local/leaderboard-2026-11-29-1940utc/gemma-4-developer-agent.zip`; SHA-256 `628BD5A190D6F5B6D979B9BDBC03E381473C5CDDA28348EA62D15D23A56C889D`.
+- Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
+- Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`. Five lifetime submissions are used; no replacement upload is warranted.
+- Paired local evidence remains V5 `20/53` core and `9/18` holdout versus Patchsmith `18/53` and `10/18`; retain both final-selection candidates.
+- Model screen: the WSP rank-32 adapter has no verified competition score or paired evaluator result; see [`kingdamon-wsp-adapter-audit-2026-11-29.md`](kingdamon-wsp-adapter-audit-2026-11-29.md).
+
 ## Latest live recheck — 2026-11-29 18:49 UTC
 
 - Public leaderboard: `7,071` teams; `Accelra` rank `2,109`, public score `0.18`; public top `0.24`.
