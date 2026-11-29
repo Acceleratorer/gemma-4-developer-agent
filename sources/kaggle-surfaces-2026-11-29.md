@@ -1,4 +1,14 @@
-# Kaggle surface audit — 2026-11-29 23:25 UTC
+# Kaggle surface audit — 2026-11-29 23:38 UTC
+
+## Latest authenticated refresh — 2026-11-29 23:38 UTC
+
+The authenticated competition, submission, leaderboard, code, and model state was refreshed after the prior five-surface audit. The public board remains at `7,082` rows: `Accelra` is rank `2,112` with public score `0.18`, while the top remains `0.24` (20 teams). The fresh public export is preserved under ignored `data/local/leaderboard-2026-11-29-2335utc/gemma-4-developer-agent.zip` with SHA-256 `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3`.
+
+All five submissions are still `COMPLETE`; private scores remain blank. GPU quota is `5.57h`, TPU quota is `20.00h`, and the quota refresh is `2026-12-05 00:00 UTC`. No submission or selection changed.
+
+The newest code entry, [harigov63/notebook-agent-ipynb](https://www.kaggle.com/code/harigov63/notebook-agent-ipynb), ended `KernelWorkerStatus.ERROR`. Its pulled notebook is a starter/mock implementation: it writes a dummy `submission.csv`, contains no real evaluator loop, and produced no score-bearing artifact. The source and output hashes are recorded in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#harigov63-notebook-agent-ipynb--2026-11-29-2304-utc). It is not a promotion candidate.
+
+The models search and discussion page still contain no new score-bearing paired candidate or organizer ruling. Keep V5 `58729936` and Patchsmith `58883031` selected; do not spend the remaining slot.
 
 This is the dated readout for the five Kaggle pages requested in the project brief. The authenticated vendored CLI was used for the machine-readable checks; browser HTML is client-rendered and does not expose the same tables to a text fetch.
 

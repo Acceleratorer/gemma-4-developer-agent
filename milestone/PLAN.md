@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest authenticated refresh — 2026-11-29 23:38 UTC
+
+- The five requested Kaggle surfaces were rechecked and documented in [`sources/kaggle-surfaces-2026-11-29.md`](../sources/kaggle-surfaces-2026-11-29.md).
+- Public board: `7,082` rows; Accelra rank `2,112` at `0.18`; public top `0.24`. Archive SHA-256: `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3` under ignored `data/local/leaderboard-2026-11-29-2335utc/`.
+- Newest code entry `harigov63/notebook-agent-ipynb` failed with a placeholder/mock pipeline and no evaluator artifact. It does not clear the promotion gate; keep V5 `58729936` and Patchsmith `58883031` selected.
+- GPU `5.57h` and TPU `20.00h` remain. Next meaningful action is the post-closure private/final leaderboard query after `2026-12-02 23:59 UTC`; no new upload is justified now.
+
 ## Five-surface audit — 2026-11-29 23:25 UTC
 
 - Authenticated overview/data/code/models/discussion checks are consolidated in [`sources/kaggle-surfaces-2026-11-29.md`](../sources/kaggle-surfaces-2026-11-29.md).
