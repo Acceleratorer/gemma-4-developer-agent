@@ -2,6 +2,12 @@
 
 Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 
+## Latest live recheck — 2026-11-29 18:49 UTC
+
+- Public leaderboard: `7,071` teams; `Accelra` rank `2,109`, public score `0.18`; public top `0.24`.
+- Archive: `data/local/leaderboard-2026-11-29-1849utc/gemma-4-developer-agent.zip`; SHA-256 `EB4CDD299317E2D38EBE5BDB7505EC4BF105196F046F5F61A548DBC5CB83306A`.
+- The new row does not change submissions, quota, private-score visibility, or the V5/Patchsmith final-selection decision.
+
 ## Latest live recheck — 2026-11-29 18:20 UTC
 
 - Public leaderboard: `7,070` teams; `Accelra` rank `2,109`, public score `0.18`; public top `0.24`.
