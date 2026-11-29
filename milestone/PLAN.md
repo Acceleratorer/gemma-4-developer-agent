@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest code-listing recheck — 2026-11-29 20:59 UTC
+
+- Evgen's refreshed `rich_3894` kernel is package-only: V24/P18, `197,920` bytes, archive SHA-256 `63DA26AB6658E95E1D839565A05734E2979342B2E9C9CD891138096A6366181F`.
+- The notebook's local `41/42 → 42/42` control result has no official evaluator summary or leaderboard score, so it is not a promotion candidate.
+- Keep V5 `58729936` and Patchsmith `58883031` selected; wait for the private leaderboard after closure.
+
 ## Latest discussion follow-up — 2026-11-29 20:47 UTC
 
 - **New discussion:** topic `762931` reports a near-copy of V5 files and noisy historical draws; topic `762916` adds participant queue anecdotes but no organizer ruling. Neither supplies a score-bearing candidate or changes the selected pair. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).

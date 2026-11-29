@@ -1,5 +1,11 @@
 # Public Kaggle surface follow-up — 2026-11-29 18:20 UTC
 
+## Latest code-listing recheck — 2026-11-29 20:59 UTC
+
+The authenticated CLI listing now reports Evgen Dvorkin's `rich_3894` notebook at `20:52:37 UTC`, after the prior screen. Its fresh output is audited in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#latest-code-listing-recheck--2026-11-29-2059-utc): the run verifies and packages V24/P18 but provides no official evaluator summary or leaderboard score. The model listing remains the same six public cards documented below; the canonical overview, data, code, models, and discussion links are unchanged.
+
+This recheck adds provenance only. It does not change the V5/Patchsmith final-selection pair.
+
 This follow-up rechecked the authenticated [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code) listing and pulled only public notebook source/output into ignored `data/local/research/public-kernel-screen-2026-11-29-followup/`. The canonical surfaces remain [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion).
 
 ## New or newly checked entries

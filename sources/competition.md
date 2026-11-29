@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest code-listing recheck — 2026-11-29 20:59 UTC
+
+The authenticated Kaggle CLI found a fresh `20:52:37 UTC` run of Evgen Dvorkin's `rich_3894` notebook. Its output is a `197,920`-byte V24/P18 package with SHA-256 `63DA26AB6658E95E1D839565A05734E2979342B2E9C9CD891138096A6366181F`; the conversion log contains no official evaluator summary, task matrix, submission ID, or leaderboard score. The notebook's local `41/42 → 42/42` control result is not competition evidence. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#latest-code-listing-recheck--2026-11-29-2059-utc). The selected V5/Patchsmith pair remains unchanged.
+
 ## Latest discussion follow-up — 2026-11-29 20:47 UTC
 
 The new topic `762931` is a byte-check/provenance warning: it reports a near-copy of V5 files and noisy historical draws, but no new score-bearing bundle. The queue thread `762916` still has participant replies only and no organizer ruling. See [`public-discussion-followup-2026-11-29.md`](public-discussion-followup-2026-11-29.md); the selected V5/Patchsmith pair remains unchanged.
