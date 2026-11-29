@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest leaderboard recheck — 2026-11-29 22:22 UTC
+
+- Public board grew to 7,082 rows; Accelra remains rank 2,111 at 0.18 and the top remains 0.24.
+- Archive SHA-256: 5f0a8d399541436cbfaf4fa6e957ed0286631b2e3b632d489330ab7797b9d8e6 under ignored data/local/leaderboard-2026-11-29-2222utc/.
+- No new scored candidate or private score appeared; keep V5 58729936 and Patchsmith 58883031 selected.
+
 ## Latest code-listing audit — 2026-11-29 22:16 UTC
 
 - Evgen's new gemma-4-httpx-19-24-24-24 kernel completed conversion at 22:08:51 UTC.
