@@ -1,3 +1,19 @@
+# Public discussion follow-up — 2026-11-29 21:42 UTC
+
+## Latest authenticated SDK recheck — 2026-11-29 21:39 UTC
+
+Rechecked the competition topic list and messages with the vendored Kaggle CLI. The current queue topic `760471` still has `40` comments; its latest visible message is a participant request at `2026-11-29 05:50 UTC`, with no organizer ruling. Newer participant topics add context but no score-bearing candidate or confirmed policy change:
+
+- [Request to extend the final deadline](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762793) has `7` comments. The latest retrieved messages are participant requests for a `2–3 week` extension and clarification about submissions still pending at the deadline; no organizer response is present.
+- [Submission still running at the deadline](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762916) has `2` comments. The latest replies report `30+` hour turnaround and local/leaderboard disconnect; no organizer ruling is present.
+- [Byte-check your bundle](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762931) has `0` comments. Its author reports a near-copy of the V5 runtime files and noisy historical draws; this remains provenance context, not an independent scored result.
+- [Per-task timeouts](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762571) has `3` comments. The reports about `6–8` minute settings are participant anecdotes and do not establish a scorer-side rule change.
+- [Pre-deadline config checklist](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762632) has `1` comment. Its `timeout_seconds: 240` and phase-2 queue claims are participant guidance, not an organizer specification.
+- [E4B score help](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762498) has `2` comments. The advice and reported `0.03 → 0.05` change are unpaired participant results.
+- [Harness-defect report](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762765) has `0` comments; [leaderboard ceiling](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762442) has `5` comments; and [stuck at 0.18](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762144) has `4` comments. These remain hypotheses or author-reported studies without a verified replacement bundle.
+
+The authenticated competition listing still reports a `2026-12-02 23:59 UTC` deadline. Keep V5 `58729936` and Patchsmith `58883031` selected; do not submit or retune from these unpaired discussion reports.
+
 # Public discussion follow-up — 2026-11-29 20:47 UTC
 
 Checked the authenticated [competition discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) with the Kaggle CLI at `2026-11-29 20:47 UTC`.
