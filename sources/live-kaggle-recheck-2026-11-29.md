@@ -1,5 +1,16 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest live recheck — 2026-11-29 22:05 UTC
+
+- Public leaderboard: `7,081` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,397` at `0.18`).
+- Archive: `data/local/leaderboard-2026-11-29-2202utc/gemma-4-developer-agent.zip`; SHA-256 `43b5aeb023b0f3eae131eb05d616873476344f63a9042eb2925c517b0e53c4e0`.
+- Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
+- Submission limits: `5` lifetime submissions recorded and `1` remaining today. The final-selection pair remains V5 `58729936` and Patchsmith `58883031`.
+- Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
+- Code/models/discussion: Ziad's `fork-of-generation-all-shards-gpu` remains `RUNNING` with no output files beyond its source notebook; no model card or discussion post supplies a verified paired replacement candidate. The deadline remains `2026-12-02 23:59 UTC`.
+
+No upload, retune, or candidate change is justified by this recheck.
+
 ## Latest live recheck — 2026-11-29 21:42 UTC
 
 - Public leaderboard: `7,079` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,396` at `0.18`).

@@ -1,5 +1,15 @@
 # Competition facts and sources
 
+## Latest authenticated recheck — 2026-11-29 22:05 UTC
+
+The vendored Kaggle CLI rechecked the requested overview, data, code, models, and discussion surfaces, then downloaded a fresh public leaderboard archive. The archive contains `7,081` rows; `Accelra` remains rank `2,111` at public score `0.18`. The public top is `0.24`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,397` at `0.18`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2202utc/` with SHA-256 `43b5aeb023b0f3eae131eb05d616873476344f63a9042eb2925c517b0e53c4e0`.
+
+All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is exposed. Submission limits show `5` lifetime submissions and `1` remaining today. GPU quota is `5.57h` remaining and TPU quota is `20.00h`, refreshing at `2026-12-05 00:00 UTC`.
+
+The code listing still has Ziad Samer's `fork-of-generation-all-shards-gpu` at `21:53:11 UTC`, but its kernel status is `RUNNING` and the output directory contains only the source notebook so far. Evgen's package-only rerun and the current model search still provide no scored, paired replacement candidate. New discussion topics remain participant evidence without an organizer ruling that changes the `2026-12-02 23:59 UTC` deadline or scoring policy. Keep V5 `58729936` and Patchsmith `58883031` selected and do not spend the remaining slot on an unverified bundle.
+
+Evidence: [`live-kaggle-recheck-2026-11-29.md`](live-kaggle-recheck-2026-11-29.md), [`public-surface-screen-2026-11-29-followup.md`](public-surface-screen-2026-11-29-followup.md), [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md), and [`public-discussion-followup-2026-11-29.md`](public-discussion-followup-2026-11-29.md).
+
 ## Latest authenticated recheck — 2026-11-29 21:42 UTC
 
 The vendored Kaggle CLI rechecked the overview, submissions, quota, leaderboard, code listing, models search, and discussion topics. The public leaderboard archive contains `7,079` rows; `Accelra` is rank `2,111` at `0.18`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,396` at `0.18`. The downloaded archive is preserved under ignored `data/local/leaderboard-2026-11-29-2139utc/` with SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A`.

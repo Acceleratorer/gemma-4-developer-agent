@@ -1,5 +1,16 @@
 # Public Kaggle surface follow-up — 2026-11-29 21:49 UTC
 
+## Authenticated surface recheck — 2026-11-29 22:05 UTC
+
+The canonical competition surfaces remain [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion).
+
+- **Overview/data:** the public leaderboard archive now contains `7,081` rows; `Accelra` is rank `2,111` at `0.18`, and the public top remains `0.24`. The final deadline remains `2026-12-02 23:59 UTC`.
+- **Code:** Ziad Samer's `fork-of-generation-all-shards-gpu` remains the newest active competition kernel at `21:53:11 UTC`; it is still `RUNNING` and has emitted no output files. Evgen's latest package-only rerun remains byte-identical to the prior audit.
+- **Models:** the current `gemma-4` search returns generic Gemma cards and LoRA artifacts, but no competition submission ID, official score, or paired repository-repair matrix.
+- **Discussion:** new queue, extension, timeout, checklist, byte-check, and harness-defect topics add context only; no organizer ruling changes the deadline or selection policy.
+
+Decision: retain V5 `58729936` and Patchsmith `58883031`; wait for Ziad's authoritative kernel status/output rather than restarting it or submitting an unverified bundle.
+
 ## Code listing follow-up — 2026-11-29 21:48 UTC
 
 Evgen's `rich_3894` entry moved to `21:47:36 UTC`, but the fresh source, conversion log, and V24/P18 archive are byte-identical to the prior pull. No score-bearing artifact or promotion signal appeared. The overview/data/models/discussion conclusions and selected V5/Patchsmith pair are unchanged.

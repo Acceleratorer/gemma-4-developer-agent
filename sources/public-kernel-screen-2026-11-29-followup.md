@@ -1,5 +1,11 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## Active kernel poll — 2026-11-29 22:05 UTC
+
+The authenticated CLI still reports [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) as `KernelWorkerStatus.RUNNING`. A fresh output pull produced no result files; the ignored research directory currently contains only the `227,621`-byte source notebook. The source remains the `skill_arms` / `sk_a2` experiment described below, using a custom eight-task dev16-style set and concurrency `2`, so even a future completion would need a separate comparability audit before promotion.
+
+Do not restart this kernel while its authoritative handle is active. Until a terminal status and score-bearing artifact appear, it supplies no promotion evidence and the V5/Patchsmith pair remains unchanged.
+
 ## Latest code-listing recheck — 2026-11-29 21:48 UTC
 
 The authenticated listing advanced [Evgen Dvorkin's `rich_3894` notebook](https://www.kaggle.com/code/evgendvorkin/gemma-4-rich-3894-41-42-42-42) to `21:47:36 UTC`. I pulled the source and output into ignored `data/local/research/evgen-rich-20261129-2147/` and compared all three artifacts with the prior `21:25 UTC` pull:
