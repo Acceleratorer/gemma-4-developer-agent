@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest authenticated recheck — 2026-11-29 22:05 UTC
+
+- The fresh public leaderboard archive has `7,081` rows; `Accelra` is rank `2,111` at `0.18`, while the public top remains `0.24`. No private score is visible before closure.
+- All five submissions are `COMPLETE`; retain final selections V5 `58729936` and Patchsmith `58883031`. The remaining daily allowance is `1`; do not spend it on an unverified bundle.
+- Ziad's active public kernel remains `RUNNING` with no output beyond its source notebook. Poll the same handle until terminal status; do not restart it.
+- The requested overview/data/code/models/discussion surfaces and the newest queue/provenance threads are documented in the dated `sources/` follow-up files.
+- Next meaningful action: continue bounded live polling, then query the private/final leaderboard after `2026-12-02 23:59 UTC` and record the result in `sources/competition.md`, this plan, and `log/experiment-log.csv`.
+
 ## Latest authenticated surface/documentation recheck — 2026-11-29 21:42 UTC
 
 - **Overview/data/leaderboard:** `7,079` public rows; Accelra rank `2,111` at `0.18`; public top `0.24`; archive SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A` under ignored `data/local/leaderboard-2026-11-29-2139utc/`.

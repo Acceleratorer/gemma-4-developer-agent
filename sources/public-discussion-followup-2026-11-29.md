@@ -1,5 +1,11 @@
 # Public discussion follow-up — 2026-11-29 21:42 UTC
 
+## Latest authenticated SDK recheck — 2026-11-29 22:05 UTC
+
+The topic list and messages were rechecked after the fresh leaderboard pull. The new queue, extension, timeout, checklist, harness-defect, and byte-check threads remain participant reports or hypotheses. In particular, topics `762793`, `762916`, `762931`, `762571`, `762632`, and `762765` contain no organizer ruling that changes the deadline, submission policy, scorer configuration, or final-selection rules. Topic `760471` still has no newer official queue policy than the staff update already recorded in this file.
+
+The byte-check thread is useful provenance context: its author reports three of four files matching a V5 bundle and noisy historical draws, but it does not publish a new independently scored ZIP. The harness-defect report has no comments or official confirmation. Treat both as research context only. Keep V5 `58729936` and Patchsmith `58883031` selected; do not submit from discussion-only evidence.
+
 ## Latest authenticated SDK recheck — 2026-11-29 21:39 UTC
 
 Rechecked the competition topic list and messages with the vendored Kaggle CLI. The current queue topic `760471` still has `40` comments; its latest visible message is a participant request at `2026-11-29 05:50 UTC`, with no organizer ruling. Newer participant topics add context but no score-bearing candidate or confirmed policy change:
