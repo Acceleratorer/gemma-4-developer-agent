@@ -10,6 +10,7 @@ Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 - Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`. Five lifetime submissions are used; no replacement upload is warranted.
 - Paired local evidence remains V5 `20/53` core and `9/18` holdout versus Patchsmith `18/53` and `10/18`; retain both final-selection candidates.
 - Model screen: the WSP rank-32 adapter has no verified competition score or paired evaluator result; see [`kingdamon-wsp-adapter-audit-2026-11-29.md`](kingdamon-wsp-adapter-audit-2026-11-29.md).
+- Operational cleanup: both paired kernels are `COMPLETE`, validated outputs were collected, and the local `CodexKaggleCore53Reset` / `CodexKaggleHoldoutIfCorePassed` scheduled tasks were disabled after collection. No active reset, GPU run, TPU run, or polling remains.
 
 ## Latest live recheck — 2026-11-29 18:49 UTC
 
