@@ -1,5 +1,16 @@
 # Public Kaggle surface follow-up — 2026-11-29 21:49 UTC
 
+## Authenticated surface recheck — 2026-11-29 22:36 UTC
+
+The canonical [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) surfaces were rechecked with the authenticated vendored CLI.
+
+- **Overview/data:** the public archive contains `7,082` rows; `Accelra` is rank `2,111` at `0.18`, with public top `0.24`. The archive is `data/local/leaderboard-2026-11-29-2235utc/gemma-4-developer-agent.zip` (SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`).
+- **Code:** the direct status check for Ziad Samer's `fork-of-generation-all-shards-gpu` remains `RUNNING`; output download is empty. This custom `skill_arms` experiment is still not competition-comparable evidence.
+- **Models:** the current search returns FunctionGemma and Gemma/LoRA cards, including previously audited adapters, but no official score, submission ID, or paired repository-repair matrix.
+- **Discussion:** the recent topic list contains the already audited queue, extension, timeout, checklist, byte-check, and harness threads; no organizer ruling changes the deadline, scorer, or selection policy.
+
+Decision: retain V5 `58729936` and Patchsmith `58883031`; wait for authoritative kernel output or private-leaderboard results.
+
 ## Code-listing follow-up — 2026-11-29 22:16 UTC
 
 The newest code entry is Evgen's gemma-4-httpx-19-24-24-24 at 22:08:51 UTC. Its output is the same 63da26ab... V24/P18 package already audited; the notebook adds a local CPU HTTPX import-path correction (19/24 empty control, 24/24 gold and preserved patches). It supplies no official evaluator result or submission ID, so it adds provenance only and does not change the V5/Patchsmith selection.

@@ -1,5 +1,13 @@
 # Competition facts and sources
 
+## Latest authenticated recheck — 2026-11-29 22:36 UTC
+
+The fresh public leaderboard archive contains `7,082` rows. `Accelra` remains rank `2,111` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,398` at `0.18`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2235utc/` with SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`.
+
+All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is exposed. Submission limits report `0` today, `5` lifetime, and `1` remaining today. Quota is GPU `5.57h` remaining and TPU `20.00h` remaining, refreshing at `2026-12-05 00:00 UTC`.
+
+The exact Ziad kernel handle `ziadsamer/fork-of-generation-all-shards-gpu` is still `RUNNING`; a fresh output pull returned no files beyond the source notebook. The current models search and discussion list add no score-bearing paired replacement candidate or organizer ruling. Keep V5 `58729936` and Patchsmith `58883031` selected and do not restart the active kernel or spend the remaining slot on an unverified bundle.
+
 ## Latest leaderboard recheck — 2026-11-29 22:22 UTC
 
 The fresh public leaderboard archive contains 7,082 rows. Accelra remains rank 2,111 at public score 0.18; the public top remains 0.24, with 20 teams at 0.24, 154 at 0.22, 750 at 0.20, and 1,398 at 0.18. The archive is preserved under ignored data/local/leaderboard-2026-11-29-2222utc/ with SHA-256 5f0a8d399541436cbfaf4fa6e957ed0286631b2e3b632d489330ab7797b9d8e6. Submission scores, private-score visibility, quota, and final selection are unchanged.
