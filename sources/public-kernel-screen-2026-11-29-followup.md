@@ -1,5 +1,21 @@
 # Public Kaggle kernel follow-up — 2026-11-29 20:34 UTC
 
+## Latest code listing recheck — 2026-11-29 20:59 UTC
+
+The authenticated code listing now shows [Evgen Dvorkin's `rich_3894` notebook](https://www.kaggle.com/code/evgendvorkin/gemma-4-rich-3894-41-42-42-42) with a fresh run at `20:52:37 UTC`. I pulled the source and output into ignored `data/local/research/evgen-rich-20261129-2052/` and checked the kernel status with the vendored CLI.
+
+## Evidence
+
+- Kernel status is `COMPLETE`.
+- The notebook source SHA-256 is `45DB6DFA862B06B249523A0C6E83D49B4AE5F6B01DE605D163EA3FFC2DB0C94`.
+- The output contains `submission.zip` only plus the conversion log. The archive is `197,920` bytes with SHA-256 `63DA26AB6658E95E1D839565A05734E2979342B2E9C9CD891138096A6366181F`.
+- The log reports `V24 / P18 | 28 agent files verified` and a local `rich_3894` control narrative of `41/42 → 42/42`; it contains no official evaluator summary, task matrix, submission ID, or leaderboard score.
+- The archive is the V24/P18 package described in the notebook, with the stated MIT attribution. Its local control result is not independent competition evidence.
+
+## Decision
+
+The fresh run is a package/conversion rerun, not a new scored candidate. Keep the explicitly selected V5 `58729936` and Patchsmith `58883031`; do not spend a submission slot on this package.
+
 The authenticated code listing added [Dheeraj Piduru's `what-moved-the-score-and-what-didn-t-e4b-31b`](https://www.kaggle.com/code/dheerajpiduru/what-moved-the-score-and-what-didn-t-e4b-31b), last run at `2026-11-29 18:23 UTC`. The pulled output is preserved under ignored `data/local/research/dheeraj-score-postmortem-2026-11-29/`.
 
 ## Evidence
