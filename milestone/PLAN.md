@@ -128,6 +128,12 @@
 
 Reach rank 1 on the final Kaggle private leaderboard. Continue optimizing until the final deadline and claim success only after the private leaderboard confirms it.
 
+## Latest leaderboard recheck — 2026-11-29 23:08 UTC
+
+- Public leaderboard remains `7,082` rows, with Accelra at `2,112` and `0.18`; public top remains `0.24`.
+- The rank shift is a new-row effect. All five submissions are `COMPLETE`, private scores remain unavailable, and quota is unchanged.
+- Keep V5 `58729936` and Patchsmith `58883031`; no replacement upload or retune is supported by this snapshot.
+
 ## Latest kernel result — 2026-11-29 23:03 UTC
 
 - Ziad's custom `skill_arms` kernel reached `COMPLETE` and produced 16 attempt records: base `sk_a2` `4/8`, adapter `sk_a2_B` `2/8`, total `6/16`.
