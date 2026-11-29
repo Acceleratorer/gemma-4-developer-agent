@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-11-29 17:48 UTC
+
+The authenticated Kaggle CLI public leaderboard contains 7,069 rows. `Accelra` is rank 2,109 at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1748utc/` with SHA-256 `643FA726B8AED9303126042BF292DDA300BC1BBCA3DC39F8C36CFDD5C9F30CA6`. All five submissions remain `COMPLETE` at the scores below, GPU is `5.57h` remaining, TPU is `20.00h` remaining, and no private score is visible. This is a new-team rank shift; it does not change candidate selection.
+
 ## Latest live recheck — 2026-11-29 17:00 UTC
 
 The authenticated Kaggle CLI public leaderboard contains 7,068 rows. `Accelra` is rank 2,108 at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1648utc/` with SHA-256 `764FD42A5683CD60610243C8A97E405CCACDE8E1440653FE01E6B781652A0082`. All five submissions remain `COMPLETE`, with E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is visible. The full recheck is in [`live-kaggle-recheck-2026-11-29.md`](live-kaggle-recheck-2026-11-29.md).
