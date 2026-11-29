@@ -1,5 +1,11 @@
 # Public discussion follow-up — 2026-11-29 21:42 UTC
 
+## Latest authenticated API recheck — 2026-11-29 23:53 UTC
+
+The vendored Kaggle CLI returned the same competition topic set on pages 1 and 2. The newest listed participant topic is `762931` at `2026-11-29 18:52 UTC`; no newer topic or organizer announcement appeared.
+
+I also fetched the messages for the queue topic `760471`, the deadline-running topic `762916`, and the extension request `762793`. The latest visible messages are participant reports (`2026-11-29 17:01 UTC`, `17:14 UTC`, and `18:19 UTC` respectively); none is an organizer ruling. The deadline remains `2026-12-02 23:59 UTC`, and discussion evidence does not change the selected pair or justify a new upload.
+
 ## Latest topic-list recheck — 2026-11-29 22:36 UTC
 
 `kaggle competitions topics list gemma-4-developer-agent --sort-by recent` returned the previously audited queue, extension, timeout, checklist, byte-check, and harness topics, including `762931`, `762793`, `762916`, `762765`, `762571`, `762632`, and `762498`. No newer organizer ruling or score-bearing candidate appeared. Participant reports remain context only; retain V5 `58729936` and Patchsmith `58883031`.
