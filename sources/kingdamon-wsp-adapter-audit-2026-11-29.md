@@ -14,7 +14,7 @@ Checked the public Kaggle model card, variation metadata, and downloaded files w
 
 The adapter targets the same 31B QAT base family as the current V5 and Patchsmith bundles, but its card does not provide a competition submission ID, scorer result, task IDs, prompt/config hash, or an independent held-out resolve matrix. It also does not establish that its policy-training format is behaviorally compatible with our current four-file runtime package. A static V5-plus-adapter archive was buildable (`data/local/research/model-screen-2026-11-29-1857/kingdamon-r32-submission.zip`, SHA-256 `ca9cdb5315bd585bc14d95a8311fa86357a708f8c9ed907a6e16f785101e977a`), but no inference was run.
 
-Because the five lifetime public submissions are already used and the remaining GPU budget is reserved for the final-selection evidence, this model is research-only. Do not replace V5 or Patchsmith, and do not submit the static archive. A future trial would need a fixed-seed paired 53-task/18-task evaluation, scorer-compatible serving, and a license/attribution check before promotion.
+Because five public submissions are already recorded, the remaining GPU budget is reserved for the final-selection evidence, and this adapter has no paired evaluation, this model is research-only. Do not replace V5 or Patchsmith, and do not submit the static archive. A future trial would need a fixed-seed paired 53-task/18-task evaluation, scorer-compatible serving, and a license/attribution check before promotion.
 
 ## Decision
 
