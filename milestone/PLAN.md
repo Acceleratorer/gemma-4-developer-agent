@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest live Kaggle recheck — 2026-11-29 14:12 UTC
+
+- **Leaderboard:** 7,062 teams; `Accelra` is rank 2,106 at public `0.18`; the public top is `0.24`. The archive SHA-256 is `BD94724C94550639E661A4681FB208B214B61F092416E587CB650218D9BAB837`.
+- **Submissions:** all five submissions are `COMPLETE`; E4B `58965387` scored `0.06`, Patchsmith `58883031` scored `0.17`, V5 `58729936` scored `0.18`, Idris `58624160` scored `0.10`, and reference `58527796` scored `0.15`.
+- **Quota:** GPU `5.57h` remaining and TPU `20.00h` remaining; quota refresh is `2026-12-05T00:00:00Z`. Today has one submission slot remaining, but no verified replacement candidate is ready.
+- **Decision:** retain V5 and Patchsmith for the two final-selection slots. Their paired reset evidence remains the promotion gate; no private leaderboard result is visible yet.
+- **Evidence:** [`sources/live-kaggle-recheck-2026-11-29.md`](../sources/live-kaggle-recheck-2026-11-29.md).
+
 ## Latest paired reset result — 2026-11-28 19:16 UTC
 
 - **Core:** V5 `20/53`; Patchsmith exp021 `18/53` on the exact same 53 tasks.
