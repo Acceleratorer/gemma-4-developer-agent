@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest discussion follow-up — 2026-11-29 20:47 UTC
+
+The new topic `762931` is a byte-check/provenance warning: it reports a near-copy of V5 files and noisy historical draws, but no new score-bearing bundle. The queue thread `762916` still has participant replies only and no organizer ruling. See [`public-discussion-followup-2026-11-29.md`](public-discussion-followup-2026-11-29.md); the selected V5/Patchsmith pair remains unchanged.
+
 ## Latest public-kernel follow-up — 2026-11-29 20:34 UTC
 
 The new Dheeraj kernel is package-only: its 7,127-byte archive has no evaluator summary or score. Its four runtime files match the deferred no-graph candidate after line-ending normalization; this does not establish byte-for-byte archive equivalence. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md).
