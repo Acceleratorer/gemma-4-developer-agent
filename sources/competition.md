@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public-kernel follow-up — 2026-11-29 20:34 UTC
+
+The new Dheeraj kernel is package-only: its 7,127-byte archive has no evaluator summary or score and matches the deferred no-graph package after line-ending normalization. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md).
+
 ## Latest live recheck — 2026-11-29 20:23 UTC
 
 The authenticated Kaggle Submissions page now explicitly selects V5 `58729936` and Patchsmith `58883031` (`2/2`). The vendored SDK confirms the same two IDs under `SUBMISSION_GROUP_SELECTED`; no new archive was uploaded. The selection record is in [`final-selection-2026-11-29.md`](final-selection-2026-11-29.md).

@@ -1,5 +1,9 @@
 # Optimization plan
 
+## Latest public-kernel follow-up — 2026-11-29 20:34 UTC
+
+- **New kernel screen:** Dheeraj's 18:23 UTC kernel produces only a 7,127-byte package, with no evaluator result or leaderboard score; it is the deferred no-graph package after normalized line-ending comparison. See [`sources/public-kernel-screen-2026-11-29-followup.md`](../sources/public-kernel-screen-2026-11-29-followup.md).
+
 ## Latest live Kaggle recheck — 2026-11-29 20:05 UTC
 
 - **Leaderboard:** 7,078 teams; `Accelra` remains rank 2,110 at public `0.18`; public top `0.24` (20 teams at the top score). Archive SHA-256: `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`.
