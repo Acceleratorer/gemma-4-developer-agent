@@ -1,0 +1,41 @@
+# Live Kaggle recheck — 2026-11-29
+
+Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
+
+## Canonical competition surfaces
+
+- [Overview](https://www.kaggle.com/competitions/gemma-4-developer-agent)
+- [Data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data)
+- [Code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code)
+- [Models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models)
+- [Discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion)
+
+## Current status
+
+- Competition deadline: `2026-12-02 23:59 UTC`.
+- Team count: `7,062`; `Accelra` is rank `2,106` at public score `0.18`.
+- Public top score: `0.24`.
+- No private score is exposed before the competition closes; rank 1 is not verified.
+- Public leaderboard archive: `data/local/leaderboard-2026-11-29-1412utc/gemma-4-developer-agent.zip`.
+- Archive SHA-256: `BD94724C94550639E661A4681FB208B214B61F092416E587CB650218D9BAB837`.
+
+## Submission state
+
+| Submission | Candidate | Status | Public score |
+| ---: | --- | --- | ---: |
+| `58965387` | E4B distilled LoRA | `COMPLETE` | `0.06` |
+| `58883031` | Patchsmith exp021 | `COMPLETE` | `0.17` |
+| `58729936` | Budget-Fit V5 | `COMPLETE` | `0.18` |
+| `58624160` | Idris v24 | `COMPLETE` | `0.10` |
+| `58527796` | Reference budget v2 | `COMPLETE` | `0.15` |
+
+No submission has a visible private score. The final-selection candidates remain V5 (`58729936`) and Patchsmith (`58883031`) because their paired 53-task and 18-task local evidence is documented in [`paired-reset-results-2026-11-28.md`](paired-reset-results-2026-11-28.md).
+
+## Resource state
+
+- GPU: `24.43h` used, `5.57h` remaining.
+- TPU: `0.00h` used, `20.00h` remaining.
+- Quota refresh: `2026-12-05 00:00 UTC`.
+- Submission limit: `0` submitted today, `1` remaining today, `5` lifetime submissions.
+
+The remaining GPU budget is not enough to justify another full paired 31B evaluation before the final-upload buffer. Keep the two scored 31B submissions unchanged and check the private leaderboard after closure.
