@@ -1,6 +1,13 @@
 # Live Kaggle recheck — 2026-11-29
 
-Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
+Checked with the authenticated Kaggle CLI and browser session through `2026-11-29 20:23 UTC`.
+
+## Latest live recheck — 2026-11-29 20:23 UTC
+
+- Final selection is explicit: Kaggle's Submissions page shows `2/2`, with V5 `58729936` and Patchsmith `58883031` checked.
+- The vendored SDK query for `SUBMISSION_GROUP_SELECTED` returns exactly `58883031` and `58729936`.
+- All five submissions remain `COMPLETE`; public scores are unchanged and private scores are not exposed.
+- No new archive or submission was created. The selection evidence is in [`final-selection-2026-11-29.md`](final-selection-2026-11-29.md).
 
 ## Latest live recheck — 2026-11-29 20:05 UTC
 
@@ -50,14 +57,14 @@ The public leaderboard now contains `7,069` teams. `Accelra` is rank `2,109` at 
 - [Models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models)
 - [Discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion)
 
-## Current status
+## Current status — leaderboard snapshot 2026-11-29 20:05 UTC
 
 - Competition deadline: `2026-12-02 23:59 UTC`.
-- Team count: `7,062`; `Accelra` is rank `2,106` at public score `0.18`.
+- Team count: `7,078`; `Accelra` is rank `2,110` at public score `0.18`.
 - Public top score: `0.24`.
 - No private score is exposed before the competition closes; rank 1 is not verified.
-- Public leaderboard archive: `data/local/leaderboard-2026-11-29-1412utc/gemma-4-developer-agent.zip`.
-- Archive SHA-256: `BD94724C94550639E661A4681FB208B214B61F092416E587CB650218D9BAB837`.
+- Public leaderboard archive: `data/local/leaderboard-2026-11-29-2005utc/gemma-4-developer-agent.zip`.
+- Archive SHA-256: `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`.
 
 ## Submission state
 
