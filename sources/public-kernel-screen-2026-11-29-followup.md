@@ -1,5 +1,18 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## harigov63/notebook-agent-ipynb — 2026-11-29 23:04 UTC
+
+The newest competition code listing entry, [harigov63/notebook-agent-ipynb](https://www.kaggle.com/code/harigov63/notebook-agent-ipynb), was pulled after its `23:04:47 UTC` run. Kaggle reports `KernelWorkerStatus.ERROR`.
+
+Evidence is preserved under ignored `data/local/research/harigov-notebook-agent-source-20261129/` and `data/local/research/harigov-notebook-agent-output-20261129/`:
+
+- notebook source: `7,418` bytes, SHA-256 `888D228D19EC64204C2588BEA253FEC7890E6472E18EF2A5894F4BB308E7BDB1`;
+- output log: `104,737` bytes, SHA-256 `896355ED61689DE7BFAC653174A38093F7E5F9C58A48B2FE6BFF0731100F6FBA`;
+- `submission.csv`: one fallback row `dummy_1`, `64` bytes, SHA-256 `9A9A18BE767ED3FDA5F77B2BC6F751EEC154F4E8DB5311AEF64D4244ECEE2612`;
+- kernel metadata has no GPU or TPU and the notebook uses the competition sample files only.
+
+The notebook's code explicitly labels its model loop and graph traversal as placeholders, emits a mock patch, and writes a dummy submission when `test.csv` is absent. It contains no official evaluator summary, task matrix, submission ID, or leaderboard score. This is a starter notebook that failed; it is not a promotion candidate. Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Terminal run audit — 2026-11-29 23:03 UTC
 
 The exact handle [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) reached `KernelWorkerStatus.COMPLETE`. I pulled 68 output files into ignored `data/local/research/ziad-arms-again-20261129-2153/output-terminal-check/`.

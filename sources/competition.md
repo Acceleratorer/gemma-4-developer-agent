@@ -2,6 +2,12 @@
 
 The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
 
+## Latest authenticated surface refresh — 2026-11-29 23:38 UTC
+
+The public export contains `7,082` rows; `Accelra` is rank `2,112` at `0.18`, and the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2335utc/` with SHA-256 `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3`. All five submissions remain `COMPLETE`, private scores remain blank, GPU quota is `5.57h`, and TPU quota is `20.00h`.
+
+The newest code entry, `harigov63/notebook-agent-ipynb`, is `KernelWorkerStatus.ERROR`. Its pulled source is a placeholder/mock starter that writes a one-row dummy submission and has no evaluator result or score; details are in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#harigov63-notebook-agent-ipynb--2026-11-29-2304-utc). The models and discussion checks add no score-bearing paired replacement. Keep V5 `58729936` and Patchsmith `58883031` selected; no upload is justified.
+
 ## Latest authenticated leaderboard recheck — 2026-11-29 23:08 UTC
 
 The fresh public leaderboard archive contains `7,082` rows. `Accelra` is now rank `2,112` at public score `0.18`; the public top remains `0.24`. The rank shift from `2,111` reflects a new public row, not a score change. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2310utc/` with SHA-256 `9beadb2b199e57186abd70c27e3fde0470089a9d35e06c5ffd164d334e24cd26`.

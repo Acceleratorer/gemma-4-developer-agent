@@ -1,5 +1,13 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest authenticated refresh — 2026-11-29 23:38 UTC
+
+- Public leaderboard: `7,082` rows; `Accelra` rank `2,112`, public score `0.18`; public top `0.24` with `20` teams at the top score.
+- Archive: `data/local/leaderboard-2026-11-29-2335utc/gemma-4-developer-agent.zip`; SHA-256 `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3`.
+- Submissions remain `COMPLETE`: E4B `58965387` `0.06`, Patchsmith `58883031` `0.17`, V5 `58729936` `0.18`, Idris `58624160` `0.10`, reference `58527796` `0.15`; private scores are blank.
+- Quota remains GPU `5.57h` and TPU `20.00h`; refresh is `2026-12-05 00:00 UTC`.
+- The newest code entry `harigov63/notebook-agent-ipynb` is `ERROR` and supplies only a placeholder/mock pipeline; no evaluator summary, submission ID, or score appeared. Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated leaderboard recheck — 2026-11-29 23:08 UTC
 
 - Public leaderboard: `7,082` teams; `Accelra` rank `2,112`, public score `0.18`; public top remains `0.24`.
