@@ -1,3 +1,16 @@
+# Public Kaggle surface follow-up — 2026-11-29 21:42 UTC
+
+## Authenticated surface recheck — 2026-11-29 21:39 UTC
+
+The five requested surfaces remain the canonical [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) pages.
+
+- **Overview/data:** the authenticated competition listing reports `7,079` teams, user rank `2,111`, and the `2026-12-02 23:59 UTC` deadline. No rules or data-surface change was exposed by the CLI recheck.
+- **Code:** the latest competition kernel remains Evgen's `rich_3894` entry at `21:25:28 UTC`; the pulled source/output hashes and package-only evidence are unchanged. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#latest-code-listing-recheck--2026-11-29-2139-utc).
+- **Models:** a fresh global `models list --search gemma-4` query returned newer generic Gemma, LoRA, and unrelated model cards, including the already audited WSP adapter. None supplied a competition submission ID, official score, or paired repository-repair matrix. The model tab therefore adds no promotion signal.
+- **Discussion:** the latest topic/message audit adds extension, timeout, and checklist threads with participant-only evidence; no organizer ruling changes the deadline, scoring, or selection policy. See [`public-discussion-followup-2026-11-29.md`](public-discussion-followup-2026-11-29.md#latest-authenticated-sdk-recheck--2026-11-29-2139-utc).
+
+Decision: retain V5 `58729936` and Patchsmith `58883031` as the two selected submissions and wait for the private leaderboard.
+
 # Public Kaggle surface follow-up — 2026-11-29 18:20 UTC
 
 ## Code-listing timestamp recheck — 2026-11-29 21:29 UTC

@@ -1,3 +1,11 @@
+# Public Kaggle kernel follow-up — 2026-11-29 21:42 UTC
+
+## Latest code-listing recheck — 2026-11-29 21:39 UTC
+
+The authenticated competition code listing still places [Evgen Dvorkin's `rich_3894` notebook](https://www.kaggle.com/code/evgendvorkin/gemma-4-rich-3894-41-42-42-42) at a `21:25:28 UTC` run. The source, conversion log, and V24/P18 archive hashes remain byte-identical to the `20:52 UTC` and `21:29 UTC` audits. No new evaluator summary, task matrix, submission ID, or leaderboard score appeared. The Dheeraj package-only screen and all other previously audited entries are unchanged.
+
+Decision: this is an unchanged listing/provenance screen. Keep the explicitly selected V5 `58729936` and Patchsmith `58883031`; no public bundle clears the paired-evidence gate.
+
 # Public Kaggle kernel follow-up — 2026-11-29 20:34 UTC
 
 ## Code-listing timestamp recheck — 2026-11-29 21:29 UTC

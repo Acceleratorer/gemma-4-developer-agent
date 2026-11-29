@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest authenticated surface/documentation recheck — 2026-11-29 21:42 UTC
+
+- **Overview/data/leaderboard:** `7,079` public rows; Accelra rank `2,111` at `0.18`; public top `0.24`; archive SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A` under ignored `data/local/leaderboard-2026-11-29-2139utc/`.
+- **Submissions/resources:** all five are `COMPLETE`; V5 `58729936` (`0.18`) and Patchsmith `58883031` (`0.17`) remain selected; GPU `5.57h`, TPU `20.00h`; `1` submission is currently allowed but no replacement candidate is verified.
+- **Code/models:** the code listing has only the unchanged Evgen package rerun; the models search adds no scored, paired repository-repair candidate. Keep the current pair unchanged.
+- **Discussion:** topics `762793` (extension), `762916` (deadline-running submission), `762931` (near-copy byte check), `762571` (timeout anecdotes), and `762632` (config checklist) are participant-only evidence with no organizer ruling. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).
+- **Next action:** wait for competition closure and query the private leaderboard; do not upload another candidate or spend the remaining GPU budget on an unverified bundle.
+
 ## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
 
 - Evgen's listing moved to `21:25:28 UTC`, but the source, log, and V24/P18 archive hashes exactly match the prior audit.
