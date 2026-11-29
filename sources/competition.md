@@ -1,5 +1,11 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-11-29 19:40 UTC
+
+The authenticated vendored Kaggle CLI public leaderboard contains `7,077` rows. `Accelra` is rank `2,110` at public score `0.18`; the public top is `0.24`, with `20` teams at `0.24` and `154` at `0.22`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1940utc/` with SHA-256 `628BD5A190D6F5B6D979B9BDBC03E381473C5CDDA28348EA62D15D23A56C889D`.
+
+All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is visible. GPU quota is `5.57h` remaining and TPU quota is `20.00h`, both refreshing at `2026-12-05 00:00 UTC`. The two final-selection candidates remain V5 and Patchsmith. The fresh WSP model audit is in [`kingdamon-wsp-adapter-audit-2026-11-29.md`](kingdamon-wsp-adapter-audit-2026-11-29.md); it found no decision-grade score or paired evaluation.
+
 ## Latest live recheck — 2026-11-29 18:49 UTC
 
 The authenticated Kaggle CLI public leaderboard now contains `7,071` rows. `Accelra` remains rank `2,109` at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1849utc/` with SHA-256 `EB4CDD299317E2D38EBE5BDB7505EC4BF105196F046F5F61A548DBC5CB83306A`. No submission, quota, private-score, or candidate-selection state changed.

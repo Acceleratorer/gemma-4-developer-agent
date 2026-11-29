@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest live Kaggle recheck — 2026-11-29 19:40 UTC
+
+- **Leaderboard:** 7,077 teams; `Accelra` rank 2,110 at public `0.18`; public top `0.24` (20 teams at the top score). Archive SHA-256: `628BD5A190D6F5B6D979B9BDBC03E381473C5CDDA28348EA62D15D23A56C889D`.
+- **Submissions/quota:** all five submissions are `COMPLETE` at the documented scores; GPU `5.57h` and TPU `20.00h` remain, refreshing at `2026-12-05T00:00:00Z`; no private score is visible.
+- **Model screen:** the WSP rank-32 adapter is licensed and statically packageable, but has no verified Kaggle score or paired task matrix. See [`sources/kingdamon-wsp-adapter-audit-2026-11-29.md`](../sources/kingdamon-wsp-adapter-audit-2026-11-29.md).
+- **Decision:** keep V5 (`20/53` core, `9/18` holdout) and Patchsmith (`18/53`, `10/18`) as the two final-selection candidates. Do not submit the unverified adapter.
+
 ## Latest live Kaggle recheck — 2026-11-29 18:49 UTC
 
 - **Leaderboard:** 7,071 teams; `Accelra` remains rank 2,109 at public `0.18`; public top `0.24`. Archive SHA-256: `EB4CDD299317E2D38EBE5BDB7505EC4BF105196F046F5F61A548DBC5CB83306A`.
