@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Five-surface audit — 2026-11-29 23:25 UTC
+
+- Authenticated overview/data/code/models/discussion checks are consolidated in [`sources/kaggle-surfaces-2026-11-29.md`](../sources/kaggle-surfaces-2026-11-29.md).
+- The public board is `7,082` teams; Accelra is rank `2,112` at `0.18`; public top is `0.24`.
+- No new score-bearing, paired candidate cleared the promotion gate. Keep V5 `58729936` and Patchsmith `58883031` selected; do not spend the remaining submission slot.
+- Next meaningful action is the post-closure private/final leaderboard query after `2026-12-02 23:59 UTC`.
+
 ## Latest leaderboard recheck — 2026-11-29 22:22 UTC
 
 - Public board grew to 7,082 rows; Accelra remains rank 2,111 at 0.18 and the top remains 0.24.
