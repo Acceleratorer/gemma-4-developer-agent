@@ -2,6 +2,10 @@
 
 Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 
+## Follow-up live recheck — 2026-11-29 17:00 UTC
+
+The public leaderboard grew to `7,068` teams. `Accelra` is rank `2,108` at public score `0.18`; the public top remains `0.24`. The downloaded archive is `data/local/leaderboard-2026-11-29-1648utc/gemma-4-developer-agent.zip` with SHA-256 `764FD42A5683CD60610243C8A97E405CCACDE8E1440653FE01E6B781652A0082`. The five submissions, quota, and final-selection decision below are unchanged; no private score is visible.
+
 ## Canonical competition surfaces
 
 - [Overview](https://www.kaggle.com/competitions/gemma-4-developer-agent)
