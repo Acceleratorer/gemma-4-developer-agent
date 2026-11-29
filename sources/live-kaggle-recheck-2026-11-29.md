@@ -1,5 +1,17 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest authenticated recheck — 2026-11-29 22:36 UTC
+
+- Public leaderboard: `7,082` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,398` at `0.18`).
+- Archive: `data/local/leaderboard-2026-11-29-2235utc/gemma-4-developer-agent.zip`; SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`.
+- Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
+- Submission limits: `0` today, `5` lifetime, `1` remaining today. The selected pair remains V5 `58729936` and Patchsmith `58883031`.
+- Quota: GPU `24.43h` used / `5.57h` remaining; TPU `0.00h` used / `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
+- Active code audit: `ziadsamer/fork-of-generation-all-shards-gpu` is still `KernelWorkerStatus.RUNNING`; a fresh output pull produced no files, so the ignored research directory still contains only its source notebook. Do not restart it.
+- The competition topic list still shows only the previously audited queue, extension, timeout, checklist, byte-check, and harness discussions; no organizer ruling or score-bearing replacement appeared. The model search still returns generic Gemma/LoRA cards without a paired repository-repair result.
+
+Decision: retain the explicit V5/Patchsmith selection and wait for a terminal kernel artifact or the private leaderboard. No upload or retune is justified by this recheck.
+
 ## Latest leaderboard recheck — 2026-11-29 22:22 UTC
 
 - Public leaderboard: 7,082 teams; Accelra rank 2,111 at 0.18; public top 0.24 (20 teams at 0.24, 154 at 0.22, 750 at 0.20, 1,398 at 0.18).

@@ -1,5 +1,11 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## Active kernel poll — 2026-11-29 22:36 UTC
+
+The exact handle [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) still reports `KernelWorkerStatus.RUNNING`. A fresh `kaggle kernels output` pull returned no files. The ignored research directory therefore still contains only the `227,621`-byte source notebook.
+
+This is a custom `skill_arms` / `sk_a2` experiment with concurrency `2` and a dev16-style task set, while the competition scorer uses one agent and a different task protocol. Even if it completes, inspect its artifacts for comparability before considering promotion. Do not restart the active handle.
+
 ## New kernel audit — 2026-11-29 22:16 UTC
 
 The code listing added [Evgen Dvorkin's gemma-4-httpx-19-24-24-24](https://www.kaggle.com/code/evgendvorkin/gemma-4-httpx-19-24-24-24), run at 22:08:51 UTC. Kaggle reports KernelWorkerStatus.COMPLETE. I pulled the source and output into ignored data/local/research/evgen-httpx-20261129-2208/.

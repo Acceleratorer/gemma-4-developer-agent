@@ -1,5 +1,9 @@
 # Public discussion follow-up — 2026-11-29 21:42 UTC
 
+## Latest topic-list recheck — 2026-11-29 22:36 UTC
+
+`kaggle competitions topics list gemma-4-developer-agent --sort-by recent` returned the previously audited queue, extension, timeout, checklist, byte-check, and harness topics, including `762931`, `762793`, `762916`, `762765`, `762571`, `762632`, and `762498`. No newer organizer ruling or score-bearing candidate appeared. Participant reports remain context only; retain V5 `58729936` and Patchsmith `58883031`.
+
 ## Latest authenticated SDK recheck — 2026-11-29 22:05 UTC
 
 The topic list and messages were rechecked after the fresh leaderboard pull. The new queue, extension, timeout, checklist, harness-defect, and byte-check threads remain participant reports or hypotheses. In particular, topics `762793`, `762916`, `762931`, `762571`, `762632`, and `762765` contain no organizer ruling that changes the deadline, submission policy, scorer configuration, or final-selection rules. Topic `760471` still has no newer official queue policy than the staff update already recorded in this file.

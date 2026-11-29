@@ -128,6 +128,13 @@
 
 Reach rank 1 on the final Kaggle private leaderboard. Continue optimizing until the final deadline and claim success only after the private leaderboard confirms it.
 
+## Latest live recheck — 2026-11-29 22:36 UTC
+
+- Public leaderboard: `7,082` rows; `Accelra` rank `2,111` at `0.18`; public top `0.24`. Archive: `data/local/leaderboard-2026-11-29-2235utc/gemma-4-developer-agent.zip`, SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`.
+- All five submissions are `COMPLETE` (`58965387` 0.06, `58883031` 0.17, `58729936` 0.18, `58624160` 0.10, `58527796` 0.15); no private score is exposed. Submission limits are `0` today, `5` lifetime, and `1` remaining today.
+- Quota: GPU `5.57h` remaining, TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
+- Ziad's exact kernel handle remains `RUNNING`; output pull remains empty. Keep the explicit V5/Patchsmith final pair and do not restart or submit an unverified bundle.
+
 ## Latest Kaggle state — checked 2026-11-27 20:45 UTC
 
 - **Leaderboard:** the fresh public snapshot generated at 20:45 UTC has 6,977 rows; `Accelra` is rank 2,097 at 0.18, and the public top remains 0.24. The archive is under ignored `data/local/leaderboard-2026-11-27-2044utc/` (ZIP SHA-256 `F943C5136B9A597FED382BCEBCD3BE5A8F6D40E95EEDCB6C918F80558BA1A3ED`). No private score is visible.
