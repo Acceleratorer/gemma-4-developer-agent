@@ -1,5 +1,11 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-11-29 18:20 UTC
+
+The authenticated Kaggle CLI public leaderboard contains `7,070` rows. `Accelra` is rank `2,109` at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1820utc/` with SHA-256 `AF005B046433C61B8599E5E59F4D2D6AE2922C6D81C01DEDC42CEDD055D55AEF`. All five submissions remain `COMPLETE`; the latest submission table, quota, and candidate decision are in [`live-kaggle-recheck-2026-11-29.md`](live-kaggle-recheck-2026-11-29.md). No private score is visible.
+
+The canonical competition surfaces are documented in [`public-surface-screen-2026-11-29.md`](public-surface-screen-2026-11-29.md): [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion). The follow-up screen found no decision-grade promotion candidate, so V5 and Patchsmith remain selected.
+
 ## Latest live recheck — 2026-11-29 17:48 UTC
 
 The authenticated Kaggle CLI public leaderboard contains 7,069 rows. `Accelra` is rank 2,109 at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1748utc/` with SHA-256 `643FA726B8AED9303126042BF292DDA300BC1BBCA3DC39F8C36CFDD5C9F30CA6`. All five submissions remain `COMPLETE` at the scores below, GPU is `5.57h` remaining, TPU is `20.00h` remaining, and no private score is visible. This is a new-team rank shift; it does not change candidate selection.

@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest live Kaggle recheck — 2026-11-29 18:20 UTC
+
+- **Leaderboard:** 7,070 teams; `Accelra` rank 2,109 at public `0.18`; public top `0.24`. Archive SHA-256: `AF005B046433C61B8599E5E59F4D2D6AE2922C6D81C01DEDC42CEDD055D55AEF`.
+- **Submissions/quota:** all five submissions are `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain; one submission remains today and all five lifetime slots are used. No private score is visible.
+- **New evidence:** the code and discussion follow-up found only runtime/harness context and unverified bundles. No new candidate clears the paired-evidence gate.
+- **Decision:** retain V5 (`20/53` core, `9/18` holdout) and Patchsmith (`18/53`, `10/18`) for final selection. Recheck private results after competition close; do not submit a speculative replacement.
+- **Surface documentation:** overview, data, code, models, and discussion links are in [`sources/public-surface-screen-2026-11-29-followup.md`](../sources/public-surface-screen-2026-11-29-followup.md).
+
 ## Latest live Kaggle recheck — 2026-11-29 17:48 UTC
 
 - **Leaderboard:** 7,069 teams; `Accelra` is rank 2,109 at public `0.18`; the public top is `0.24`. Archive SHA-256: `643FA726B8AED9303126042BF292DDA300BC1BBCA3DC39F8C36CFDD5C9F30CA6`.
