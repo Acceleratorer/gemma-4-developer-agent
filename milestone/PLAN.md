@@ -8,6 +8,12 @@
 - **Discussion:** topics `762793` (extension), `762916` (deadline-running submission), `762931` (near-copy byte check), `762571` (timeout anecdotes), and `762632` (config checklist) are participant-only evidence with no organizer ruling. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).
 - **Next action:** wait for competition closure and query the private leaderboard; do not upload another candidate or spend the remaining GPU budget on an unverified bundle.
 
+## Latest code-listing recheck — 2026-11-29 21:48 UTC
+
+- Evgen's `rich_3894` entry reran at `21:47:36 UTC`.
+- Notebook, log, and V24/P18 ZIP hashes are unchanged from the previous pull; output remains package/conversion-only with no evaluator summary or score.
+- Keep V5 `58729936` and Patchsmith `58883031`; no candidate or submission action is justified.
+
 ## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
 
 - Evgen's listing moved to `21:25:28 UTC`, but the source, log, and V24/P18 archive hashes exactly match the prior audit.

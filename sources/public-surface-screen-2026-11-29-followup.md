@@ -1,4 +1,8 @@
-# Public Kaggle surface follow-up — 2026-11-29 21:42 UTC
+# Public Kaggle surface follow-up — 2026-11-29 21:49 UTC
+
+## Code listing follow-up — 2026-11-29 21:48 UTC
+
+Evgen's `rich_3894` entry moved to `21:47:36 UTC`, but the fresh source, conversion log, and V24/P18 archive are byte-identical to the prior pull. No score-bearing artifact or promotion signal appeared. The overview/data/models/discussion conclusions and selected V5/Patchsmith pair are unchanged.
 
 ## Authenticated surface recheck — 2026-11-29 21:39 UTC
 
