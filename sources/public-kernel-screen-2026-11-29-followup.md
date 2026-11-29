@@ -1,5 +1,19 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## New kernel audit — 2026-11-29 22:16 UTC
+
+The code listing added [Evgen Dvorkin's gemma-4-httpx-19-24-24-24](https://www.kaggle.com/code/evgendvorkin/gemma-4-httpx-19-24-24-24), run at 22:08:51 UTC. Kaggle reports KernelWorkerStatus.COMPLETE. I pulled the source and output into ignored data/local/research/evgen-httpx-20261129-2208/.
+
+Evidence:
+
+- notebook: 690,656 bytes, SHA-256 8be93a0c9bf23ae1bbd94e64ad43270c4e3ee7ebaa6addbb7640bf86a1ad996d;
+- conversion log: 3,346 bytes, SHA-256 b682e5b0754860e295ed7fe94ea26a757d204e11c659b25dd19f0303ba37d652;
+- submission.zip: 197,920 bytes, SHA-256 63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f, byte-identical to Evgen's earlier V24/P18 package;
+- the notebook's new HTTPX section reports a local CPU re-validation of two preserved patches at 24/24, with an empty control at 19/24 and a gold control at 24/24, after correcting a local src/ import-path issue;
+- the notebook labels 0.17 as the author's latest reported public score and explicitly says the executable package remains the V24/P18 reproduction.
+
+The run contains no official competition evaluator summary, task matrix, submission ID, or independently attributable score. The HTTPX result is a local environment correction and provenance study, not a new competition candidate. Keep V5 58729936 and Patchsmith 58883031 selected.
+
 ## Active kernel poll — 2026-11-29 22:05 UTC
 
 The authenticated CLI still reports [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) as `KernelWorkerStatus.RUNNING`. A fresh output pull produced no result files; the ignored research directory currently contains only the `227,621`-byte source notebook. The source remains the `skill_arms` / `sk_a2` experiment described below, using a custom eight-task dev16-style set and concurrency `2`, so even a future completion would need a separate comparability audit before promotion.

@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest code-listing audit — 2026-11-29 22:16 UTC
+
+The newest competition code entry is Evgen Dvorkin's [gemma-4-httpx-19-24-24-24](https://www.kaggle.com/code/evgendvorkin/gemma-4-httpx-19-24-24-24), listed at 22:08:51 UTC and COMPLETE. Its output package is byte-identical to the previously audited V24/P18 ZIP (SHA-256 63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f). The notebook's 19/24 → 24/24 HTTPX result is a local CPU re-validation after correcting an import-path defect; it is not an official competition score, and no submission ID or evaluator matrix is present. No candidate or submission action changes.
+
 ## Latest authenticated recheck — 2026-11-29 22:05 UTC
 
 The vendored Kaggle CLI rechecked the requested overview, data, code, models, and discussion surfaces, then downloaded a fresh public leaderboard archive. The archive contains `7,081` rows; `Accelra` remains rank `2,111` at public score `0.18`. The public top is `0.24`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,397` at `0.18`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2202utc/` with SHA-256 `43b5aeb023b0f3eae131eb05d616873476344f63a9042eb2925c517b0e53c4e0`.
