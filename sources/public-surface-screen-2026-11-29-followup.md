@@ -1,5 +1,9 @@
 # Public Kaggle surface follow-up — 2026-11-29 21:49 UTC
 
+## Terminal kernel recheck — 2026-11-29 23:03 UTC
+
+The direct code-status check now reports Ziad's `fork-of-generation-all-shards-gpu` as `COMPLETE`. Its custom output resolves `6/16` attempts (`sk_a2` `4/8`, `sk_a2_B` `2/8`) on dev16 with concurrency `2`; no official competition score or submission ID appears. This changes only provenance, not the final selection.
+
 ## Authenticated surface recheck — 2026-11-29 22:36 UTC
 
 The canonical [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) surfaces were rechecked with the authenticated vendored CLI.

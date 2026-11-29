@@ -1,5 +1,20 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## Terminal run audit — 2026-11-29 23:03 UTC
+
+The exact handle [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) reached `KernelWorkerStatus.COMPLETE`. I pulled 68 output files into ignored `data/local/research/ziad-arms-again-20261129-2153/output-terminal-check/`.
+
+Evidence:
+
+- source notebook: `227,621` bytes, SHA-256 `272bf76252ab20da1f133a557f5356cf5921b03e52104f89f760ba76276d5179`;
+- terminal log: `69,020` bytes, SHA-256 `c4df6cf3d8d2a2507f75679b1ce9abdce9a99a05e1b723f28bead6ed697b7559`;
+- `results/gen_per_task.jsonl`: `16` rows, SHA-256 `584eb3d85150496017bd062af7f58d6c5c7e2ebdde0161aa51a3f181fbc93ce3`;
+- `results/digest.jsonl`: `16` digest rows, SHA-256 `393d234003d87fbdc3916617fa6520a284543811167b0824769246e1de75e613`;
+- `results/phases.json`: one phase, concurrency `2`, `16` attempts, `0.96` hours, `6` resolved;
+- arm totals: `sk_a2` (base, no adapter) `4/8`; `sk_a2_B` (rank-16 `ob` adapter) `2/8`; the terminal report is `6/16`.
+
+This remains custom `skill_arms` evidence: eight `dev16` tasks, two concurrent agents, 15-minute generation-cell cap, and a custom `sk_a2` protocol. It has no official competition evaluator matrix, submission ID, or leaderboard score. The adapter arm is weaker than the base arm (`2/8` versus `4/8`), so it supplies no promotion signal. Keep V5 `58729936` and Patchsmith `58883031`; do not submit or retune from this run.
+
 ## Active kernel poll — 2026-11-29 22:36 UTC
 
 The exact handle [Ziad Samer's `fork-of-generation-all-shards-gpu`](https://www.kaggle.com/code/ziadsamer/fork-of-generation-all-shards-gpu) still reports `KernelWorkerStatus.RUNNING`. A fresh `kaggle kernels output` pull returned no files. The ignored research directory therefore still contains only the `227,621`-byte source notebook.
