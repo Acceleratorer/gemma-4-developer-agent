@@ -5,7 +5,7 @@
 - Public leaderboard: `7,079` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,396` at `0.18`).
 - Archive: `data/local/leaderboard-2026-11-29-2139utc/gemma-4-developer-agent.zip`; SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A`.
 - Submissions: all five remain `COMPLETE`; public scores are unchanged and private scores are not exposed. The selected pair remains V5 `58729936` and Patchsmith `58883031`.
-- Submission limits: `5` total used, `1` currently allowed. Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
+- Submission limits: `5` total used, `1` currently allowed; raw SDK `limitedByTotal=false` (no lifetime-cap signal). Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
 - Competition listing: deadline remains `2026-12-02 23:59 UTC`. No upload or candidate change is justified.
 
 ## Latest live recheck — 2026-11-29 21:12 UTC
@@ -37,7 +37,7 @@ Checked with the authenticated Kaggle CLI and browser session through `2026-11-2
 - Public leaderboard: `7,077` teams; `Accelra` rank `2,110`, public score `0.18`; public top `0.24` (`20` teams at the top score, `154` at `0.22`).
 - Archive: `data/local/leaderboard-2026-11-29-1940utc/gemma-4-developer-agent.zip`; SHA-256 `628BD5A190D6F5B6D979B9BDBC03E381473C5CDDA28348EA62D15D23A56C889D`.
 - Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
-- Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`. Five lifetime submissions are used; no replacement upload is warranted.
+- Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`. Five submissions are recorded; the raw SDK does not report a lifetime cap. No replacement upload is warranted from the available evidence.
 - Paired local evidence remains V5 `20/53` core and `9/18` holdout versus Patchsmith `18/53` and `10/18`; retain both final-selection candidates.
 - Model screen: the WSP rank-32 adapter has no verified competition score or paired evaluator result; see [`kingdamon-wsp-adapter-audit-2026-11-29.md`](kingdamon-wsp-adapter-audit-2026-11-29.md).
 - Operational cleanup: both paired kernels are `COMPLETE`, validated outputs were collected, and the local `CodexKaggleCore53Reset` / `CodexKaggleHoldoutIfCorePassed` scheduled tasks were disabled after collection. No active reset, GPU run, TPU run, or polling remains.
@@ -53,7 +53,7 @@ Checked with the authenticated Kaggle CLI and browser session through `2026-11-2
 - Public leaderboard: `7,070` teams; `Accelra` rank `2,109`, public score `0.18`; public top `0.24`.
 - Archive: `data/local/leaderboard-2026-11-29-1820utc/gemma-4-developer-agent.zip`; SHA-256 `AF005B046433C61B8599E5E59F4D2D6AE2922C6D81C01DEDC42CEDD055D55AEF`.
 - Submissions: `58965387` E4B `0.06`, `58883031` Patchsmith `0.17`, `58729936` V5 `0.18`, `58624160` Idris `0.10`, and `58527796` reference `0.15`; all `COMPLETE`; no private score exposed.
-- Quota: GPU `5.57h` remaining, TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`; submission allowance `1` today and `5` lifetime already used.
+- Quota: GPU `5.57h` remaining, TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`; submission allowance `1` today and `5` submissions recorded. The raw SDK reports no lifetime cap.
 - Paired local evidence remains V5 `20/53` core and `9/18` holdout versus Patchsmith `18/53` and `10/18`; retain both final-selection candidates.
 - The new code follow-up and discussion topic `762916` add queue/runtime context only. No new candidate has a verified score plus paired local evidence, so no submission was made.
 

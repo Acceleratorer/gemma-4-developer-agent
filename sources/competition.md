@@ -4,7 +4,7 @@
 
 The vendored Kaggle CLI rechecked the overview, submissions, quota, leaderboard, code listing, models search, and discussion topics. The public leaderboard archive contains `7,079` rows; `Accelra` is rank `2,111` at `0.18`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,396` at `0.18`. The downloaded archive is preserved under ignored `data/local/leaderboard-2026-11-29-2139utc/` with SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A`.
 
-All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is exposed. Submission limits report `5` total used and `1` currently allowed. Quota remains GPU `5.57h` and TPU `20.00h`, refreshing at `2026-12-05 00:00 UTC`.
+All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is exposed. Submission limits report `5` total used and `1` currently allowed; the raw SDK field `limitedByTotal` is `false`, so this is not evidence of a lifetime cap. Quota remains GPU `5.57h` and TPU `20.00h`, refreshing at `2026-12-05 00:00 UTC`.
 
 The code listing is unchanged after Evgen's `21:25:28 UTC` package-only rerun. The model search returns generic/new Gemma cards but no new scored repo-repair candidate. Discussion topics `762793`, `762916`, `762931`, `762571`, and `762632` contain participant reports only; no organizer ruling changes the final deadline or scoring policy. The selected final pair remains V5 `58729936` and Patchsmith `58883031`; no upload or experiment change is justified.
 

@@ -3,7 +3,7 @@
 ## Latest authenticated surface/documentation recheck — 2026-11-29 21:42 UTC
 
 - **Overview/data/leaderboard:** `7,079` public rows; Accelra rank `2,111` at `0.18`; public top `0.24`; archive SHA-256 `453BC40D6E2FB2326627CD1BEFD3FC106B94499A70BCB3701DEB6A25455D051A` under ignored `data/local/leaderboard-2026-11-29-2139utc/`.
-- **Submissions/resources:** all five are `COMPLETE`; V5 `58729936` (`0.18`) and Patchsmith `58883031` (`0.17`) remain selected; GPU `5.57h`, TPU `20.00h`; `1` submission is currently allowed but no replacement candidate is verified.
+- **Submissions/resources:** all five are `COMPLETE`; V5 `58729936` (`0.18`) and Patchsmith `58883031` (`0.17`) remain selected; GPU `5.57h`, TPU `20.00h`; `1` submission is currently allowed but no replacement candidate is verified. The raw SDK reports `limitedByTotal=false`, so `numTotal=5` is a count used, not proof of a lifetime cap.
 - **Code/models:** the code listing has only the unchanged Evgen package rerun; the models search adds no scored, paired repository-repair candidate. Keep the current pair unchanged.
 - **Discussion:** topics `762793` (extension), `762916` (deadline-running submission), `762931` (near-copy byte check), `762571` (timeout anecdotes), and `762632` (config checklist) are participant-only evidence with no organizer ruling. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).
 - **Next action:** wait for competition closure and query the private leaderboard; do not upload another candidate or spend the remaining GPU budget on an unverified bundle.
@@ -62,7 +62,7 @@
 ## Latest live Kaggle recheck — 2026-11-29 18:20 UTC
 
 - **Leaderboard:** 7,070 teams; `Accelra` rank 2,109 at public `0.18`; public top `0.24`. Archive SHA-256: `AF005B046433C61B8599E5E59F4D2D6AE2922C6D81C01DEDC42CEDD055D55AEF`.
-- **Submissions/quota:** all five submissions are `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain; one submission remains today and all five lifetime slots are used. No private score is visible.
+- **Submissions/quota:** all five submissions are `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain; one submission remains today and five submissions have been recorded. The later raw SDK check reports `limitedByTotal=false`, so the count is not treated as a lifetime cap. No private score is visible.
 - **New evidence:** the code and discussion follow-up found only runtime/harness context and unverified bundles. No new candidate clears the paired-evidence gate.
 - **Decision:** retain V5 (`20/53` core, `9/18` holdout) and Patchsmith (`18/53`, `10/18`) for final selection. Recheck private results after competition close; do not submit a speculative replacement.
 - **Surface documentation:** overview, data, code, models, and discussion links are in [`sources/public-surface-screen-2026-11-29-followup.md`](../sources/public-surface-screen-2026-11-29-followup.md).
