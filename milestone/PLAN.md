@@ -5,6 +5,7 @@
 - **Leaderboard:** 7,068 teams; `Accelra` is rank 2,108 at public `0.18`; the public top is `0.24`. Archive SHA-256: `764FD42A5683CD60610243C8A97E405CCACDE8E1440653FE01E6B781652A0082`.
 - **Submission/quota:** all five submissions remain `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain, with one submission slot left today. No private score is visible.
 - **Decision:** keep V5 and Patchsmith unchanged for final selection; the rank shift is new teams only, not a candidate result.
+- **Discussion:** the latest public discussion audit adds no verified candidate; its rerun-variance and harness-defect reports support retaining paired evidence as the gate. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).
 
 ## Latest live Kaggle recheck — 2026-11-29 14:12 UTC
 

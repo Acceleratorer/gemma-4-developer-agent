@@ -1,0 +1,15 @@
+# Public discussion follow-up — 2026-11-29
+
+Checked the authenticated [competition discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) with the Kaggle CLI on `2026-11-29`.
+
+## Relevant topics
+
+- [Why the leaderboard clusters at or below 0.24: the role of harness defects](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762765) — posted by Aridio Silva on 2026-11-29. The CLI reports zero comments; it adds no verified result to the candidate screen.
+- [Why has nobody broken 0.24 yet?](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762442) — comments attribute the ceiling to time/context constraints, fixed inference settings, and a large set of tasks that may not flip. These are participant hypotheses, not scored evidence.
+- [I reran a public 0.24 bundle unchanged and got 0.17](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/757588) — comments report the same bundle varying across draws and resolved tasks changing between reruns. This supports treating a single public score as noisy.
+- [Variation is the biggest differentiator for most public leaderboard rankings](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/760924) — participants report local/public disconnects for complex orchestration and rerun variance. It is consistent with our paired reset decision but does not identify a better bundle.
+- [My journey — stuck at 0.18](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/762144) — the latest comments discuss thinking budgets, compaction, and plain prompts; the claims remain author-reported and unpaired.
+
+## Decision
+
+The discussion screen supplies context, not a promotion signal. Keep V5 and Patchsmith as the final-selection candidates, require paired local evidence, and do not spend the remaining submission slot to chase an unverified public `0.24` draw. The private leaderboard remains the final authority.
