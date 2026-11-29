@@ -37,7 +37,7 @@ The Kaggle Models search still returns the same six cards listed above; no new c
 
 ## Recheck — 2026-11-27 14:29 UTC
 
-Fresh Kaggle CLI searches for `Gemma 4` and `SWE` show no newly evaluated repo-repair candidate. The latest relevant listings remain the already-screened King-damon policy adapter, Scott Weeden's 31B tool-use LoRA, and Omallo's E4B SWE-agent LoRA; their evidence limits above are unchanged. A newer [Gemma 4 E2B QLoRA listing](https://www.kaggle.com/models/langzhelu/cs682-gemma4-e2b-distill) describes BFCL tool-calling work, not repository repair, and adds no comparable task result. No model or candidate change is indicated.
+Fresh Kaggle CLI searches for `Gemma 4` and `SWE` show no newly evaluated repo-repair candidate. The latest relevant listings remain the already-screened King-damon policy adapter, Scott Weeden's 31B tool-use LoRA, and Omallo's E4B SWE-agent LoRA; their evidence limits above are unchanged. A newer [Gemma 4 E2B QLoRA listing](https://www.kaggle.com/models/langzhelu/cs682-gemma4-e2b-distill) describes BFCL tool-calling work, not repository repair, and adds no comparable task result. A byte-level audit of Robina's CCR and Loop-Breaker cards found that their main/tool payloads are identical `217,672`-byte rank-4 adapters targeting only layer 0; the reported TRAP-25 result is synthetic benchmark evidence, not a competition score. See [`robina-model-audit-2026-11-29.md`](robina-model-audit-2026-11-29.md). No model or candidate change is indicated.
 
 ## Follow-up — checked 2026-11-27 15:32 UTC
 
