@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
+
+The authenticated code listing advanced Evgen Dvorkin's `rich_3894` entry to `21:25:28 UTC`, but its pulled source, log, and V24/P18 ZIP are byte-identical to the earlier audit. No evaluator summary, task matrix, submission ID, or leaderboard score was produced; the selected V5/Patchsmith pair remains unchanged. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#code-listing-timestamp-recheck--2026-11-29-2129-utc).
+
 ## Latest public leaderboard recheck — 2026-11-29 21:12 UTC
 
 The authenticated Kaggle CLI public leaderboard now contains `7,079` rows. `Accelra` is rank `2,111` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,396` at `0.18`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2111utc/` with SHA-256 `538F3435320032113CA24D587244573E13FE4C4A69BEC467DCBE87A412B04221`. All five submissions remain `COMPLETE`, the selected pair is unchanged, and no private score is visible. See [`live-kaggle-recheck-2026-11-29.md`](live-kaggle-recheck-2026-11-29.md#latest-live-recheck--2026-11-29-2112-utc).

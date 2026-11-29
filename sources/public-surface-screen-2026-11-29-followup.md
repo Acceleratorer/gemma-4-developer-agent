@@ -1,5 +1,9 @@
 # Public Kaggle surface follow-up — 2026-11-29 18:20 UTC
 
+## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
+
+The code listing advanced Evgen's `rich_3894` entry to `21:25:28 UTC`, but the pulled source/output hashes exactly match the prior audit. The detailed evidence is in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#code-listing-timestamp-recheck--2026-11-29-2129-utc); no new score-bearing artifact or promotion signal appeared.
+
 ## Latest code-listing recheck — 2026-11-29 20:59 UTC
 
 The authenticated CLI listing now reports Evgen Dvorkin's `rich_3894` notebook at `20:52:37 UTC`, after the prior screen. Its fresh output is audited in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#latest-code-listing-recheck--2026-11-29-2059-utc): the run verifies and packages V24/P18 but provides no official evaluator summary or leaderboard score. The model listing remains the same six public cards documented below; the canonical overview, data, code, models, and discussion links are unchanged.
