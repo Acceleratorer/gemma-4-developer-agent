@@ -7,6 +7,7 @@
 - **Quota:** GPU `5.57h` remaining and TPU `20.00h` remaining; quota refresh is `2026-12-05T00:00:00Z`. Today has one submission slot remaining, but no verified replacement candidate is ready.
 - **Decision:** retain V5 and Patchsmith for the two final-selection slots. Their paired reset evidence remains the promotion gate; no private leaderboard result is visible yet.
 - **Evidence:** [`sources/live-kaggle-recheck-2026-11-29.md`](../sources/live-kaggle-recheck-2026-11-29.md).
+- **Fresh code screen:** the 2026-11-29 screen found no verified promotion candidate. Evgen's V24/P18 draw is public `0.17`, Nusrati's Patchsmith-equivalent bundle has local `37/68` only, and Yusuke's `74/129 → 114/129` result is an environment audit. Details and hashes are in [`sources/public-surface-screen-2026-11-29.md`](../sources/public-surface-screen-2026-11-29.md).
 
 ## Latest paired reset result — 2026-11-28 19:16 UTC
 
