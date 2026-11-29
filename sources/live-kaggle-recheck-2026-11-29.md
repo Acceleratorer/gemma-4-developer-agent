@@ -1,5 +1,13 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest live recheck — 2026-11-29 21:12 UTC
+
+- Public leaderboard: `7,079` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at the top score, `154` at `0.22`, `750` at `0.20`, `1,396` at `0.18`).
+- Archive: `data/local/leaderboard-2026-11-29-2111utc/gemma-4-developer-agent.zip`; SHA-256 `538F3435320032113CA24D587244573E13FE4C4A69BEC467DCBE87A412B04221`.
+- Submissions: all five remain `COMPLETE`; no private score is exposed. The explicit final-selection pair remains V5 `58729936` and Patchsmith `58883031`.
+- Quota: GPU `5.57h` remaining and TPU `20.00h` remaining; refresh `2026-12-05 00:00 UTC`.
+- Competition listing still reports the final deadline as `2026-12-02 23:59 UTC`; no upload or candidate change is justified.
+
 Checked with the authenticated Kaggle CLI and browser session through `2026-11-29 20:23 UTC`.
 
 ## Latest live recheck — 2026-11-29 20:23 UTC

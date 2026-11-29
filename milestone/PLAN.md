@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest public leaderboard recheck — 2026-11-29 21:12 UTC
+
+- `7,079` public rows; Accelra is rank `2,111` at `0.18`; top remains `0.24` (20 teams).
+- All five submissions are `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain; private score is not exposed.
+- The selected pair stays V5 `58729936` and Patchsmith `58883031`. The board movement is new teams only, so no upload or experiment change is justified.
+- Snapshot: [`sources/live-kaggle-recheck-2026-11-29.md`](../sources/live-kaggle-recheck-2026-11-29.md#latest-live-recheck--2026-11-29-2112-utc).
+
 ## Latest code-listing recheck — 2026-11-29 20:59 UTC
 
 - Evgen's refreshed `rich_3894` kernel is package-only: V24/P18, `197,920` bytes, archive SHA-256 `63DA26AB6658E95E1D839565A05734E2979342B2E9C9CD891138096A6366181F`.
