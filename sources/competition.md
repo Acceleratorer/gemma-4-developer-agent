@@ -6,6 +6,8 @@ The authenticated vendored Kaggle CLI public leaderboard contains `7,077` rows. 
 
 All five submissions remain `COMPLETE`: E4B `58965387` at `0.06`, Patchsmith `58883031` at `0.17`, V5 `58729936` at `0.18`, Idris `58624160` at `0.10`, and reference `58527796` at `0.15`; no private score is visible. GPU quota is `5.57h` remaining and TPU quota is `20.00h`, both refreshing at `2026-12-05 00:00 UTC`. The two final-selection candidates remain V5 and Patchsmith. The fresh WSP model audit is in [`kingdamon-wsp-adapter-audit-2026-11-29.md`](kingdamon-wsp-adapter-audit-2026-11-29.md); it found no decision-grade score or paired evaluation.
 
+The paired core and holdout kernels are both `COMPLETE`; their validated summaries were collected on 2026-11-28. The local reset and holdout scheduled tasks were disabled after their outputs were collected, so no GPU/TPU work or polling remains active. Logs, flags, and result JSON remain under ignored `data/local/kaggle-runner/`.
+
 ## Latest live recheck — 2026-11-29 18:49 UTC
 
 The authenticated Kaggle CLI public leaderboard now contains `7,071` rows. `Accelra` remains rank `2,109` at public score `0.18`; the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1849utc/` with SHA-256 `EB4CDD299317E2D38EBE5BDB7505EC4BF105196F046F5F61A548DBC5CB83306A`. No submission, quota, private-score, or candidate-selection state changed.
