@@ -1,5 +1,12 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest authenticated leaderboard recheck — 2026-11-29 23:08 UTC
+
+- Public leaderboard: `7,082` teams; `Accelra` rank `2,112`, public score `0.18`; public top remains `0.24`.
+- Archive: `data/local/leaderboard-2026-11-29-2310utc/gemma-4-developer-agent.zip`; SHA-256 `9beadb2b199e57186abd70c27e3fde0470089a9d35e06c5ffd164d334e24cd26`.
+- All five submissions remain `COMPLETE`; private scores remain blank. GPU quota is `5.57h` remaining and TPU quota `20.00h`; refresh `2026-12-05 00:00 UTC`.
+- This is a new public row/rank shift only. Keep selected V5 `58729936` and Patchsmith `58883031`; no upload or candidate change is justified.
+
 ## Latest kernel terminal result — 2026-11-29 23:03 UTC
 
 - Ziad's exact kernel handle is now `KernelWorkerStatus.COMPLETE`.
