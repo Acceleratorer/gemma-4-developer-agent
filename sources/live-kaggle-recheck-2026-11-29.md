@@ -1,5 +1,11 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest leaderboard recheck — 2026-11-29 22:22 UTC
+
+- Public leaderboard: 7,082 teams; Accelra rank 2,111 at 0.18; public top 0.24 (20 teams at 0.24, 154 at 0.22, 750 at 0.20, 1,398 at 0.18).
+- Archive: data/local/leaderboard-2026-11-29-2222utc/gemma-4-developer-agent.zip; SHA-256 5f0a8d399541436cbfaf4fa6e957ed0286631b2e3b632d489330ab7797b9d8e6.
+- No submission, private-score, quota, or final-selection state changed.
+
 ## Code-listing follow-up — 2026-11-29 22:16 UTC
 
 - Newest kernel: Evgen's gemma-4-httpx-19-24-24-24, run 22:08:51 UTC, status COMPLETE.
