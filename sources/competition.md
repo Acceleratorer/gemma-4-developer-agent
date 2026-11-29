@@ -1,5 +1,7 @@
 # Competition facts and sources
 
+The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
+
 ## Latest authenticated leaderboard recheck — 2026-11-29 23:08 UTC
 
 The fresh public leaderboard archive contains `7,082` rows. `Accelra` is now rank `2,112` at public score `0.18`; the public top remains `0.24`. The rank shift from `2,111` reflects a new public row, not a score change. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2310utc/` with SHA-256 `9beadb2b199e57186abd70c27e3fde0470089a9d35e06c5ffd164d334e24cd26`.
