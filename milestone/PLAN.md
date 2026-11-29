@@ -128,6 +128,11 @@
 
 Reach rank 1 on the final Kaggle private leaderboard. Continue optimizing until the final deadline and claim success only after the private leaderboard confirms it.
 
+## Latest kernel result — 2026-11-29 23:03 UTC
+
+- Ziad's custom `skill_arms` kernel reached `COMPLETE` and produced 16 attempt records: base `sk_a2` `4/8`, adapter `sk_a2_B` `2/8`, total `6/16`.
+- This is dev16/concurrency-2 custom evidence, not a competition score. It has no submission ID or official evaluator matrix; the adapter loses to the base arm, so no promotion or new upload is justified.
+
 ## Latest live recheck — 2026-11-29 22:36 UTC
 
 - Public leaderboard: `7,082` rows; `Accelra` rank `2,111` at `0.18`; public top `0.24`. Archive: `data/local/leaderboard-2026-11-29-2235utc/gemma-4-developer-agent.zip`, SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`.

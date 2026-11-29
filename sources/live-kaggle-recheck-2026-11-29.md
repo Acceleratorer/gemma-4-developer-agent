@@ -1,5 +1,11 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest kernel terminal result — 2026-11-29 23:03 UTC
+
+- Ziad's exact kernel handle is now `KernelWorkerStatus.COMPLETE`.
+- Pulled custom artifact: `16` attempts, base `sk_a2` `4/8`, adapter `sk_a2_B` `2/8`, total `6/16`.
+- The run is not competition-comparable and has no official leaderboard score or submission ID; the selected V5/Patchsmith pair remains unchanged.
+
 ## Latest authenticated recheck — 2026-11-29 22:36 UTC
 
 - Public leaderboard: `7,082` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,398` at `0.18`).

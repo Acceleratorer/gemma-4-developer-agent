@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public-kernel terminal audit — 2026-11-29 23:03 UTC
+
+Ziad Samer's `fork-of-generation-all-shards-gpu` is now `COMPLETE`. Its pulled custom output contains 16 `gen_per_task` rows: base `sk_a2` resolved `4/8`, adapter `sk_a2_B` resolved `2/8`, total `6/16`. The run used a dev16 task set, two concurrent agents, and a custom skill-arm protocol; it produced no official competition evaluator summary, submission ID, or leaderboard score. The adapter arm is weaker than the base arm, so this does not change the final selection. Detailed hashes and paths are in [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#terminal-run-audit--2026-11-29-2303-utc).
+
 ## Latest authenticated recheck — 2026-11-29 22:36 UTC
 
 The fresh public leaderboard archive contains `7,082` rows. `Accelra` remains rank `2,111` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, and `1,398` at `0.18`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2235utc/` with SHA-256 `9d728b4512d2c66595e583ba65d9ccd11b744f3af1f9018e2eab26ad37baea1e`.
