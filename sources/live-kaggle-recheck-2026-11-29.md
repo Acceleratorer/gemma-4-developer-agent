@@ -1,5 +1,12 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Code-listing follow-up — 2026-11-29 22:16 UTC
+
+- Newest kernel: Evgen's gemma-4-httpx-19-24-24-24, run 22:08:51 UTC, status COMPLETE.
+- Output: V24/P18 submission.zip, SHA-256 63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f, identical to the prior package-only audit.
+- Notebook claim: local CPU HTTPX verification recovered 24/24 after an import-path correction; the author reports public 0.17 but does not attribute it to a new package.
+- Decision: no official evaluator artifact or submission ID; retain V5 58729936 and Patchsmith 58883031, with no new upload.
+
 ## Latest live recheck — 2026-11-29 22:05 UTC
 
 - Public leaderboard: `7,081` teams; `Accelra` rank `2,111`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `154` at `0.22`, `750` at `0.20`, `1,397` at `0.18`).

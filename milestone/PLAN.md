@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest code-listing audit — 2026-11-29 22:16 UTC
+
+- Evgen's new gemma-4-httpx-19-24-24-24 kernel completed conversion at 22:08:51 UTC.
+- Its ZIP is byte-identical to the already screened V24/P18 package. The new 19/24 → 24/24 HTTPX evidence is local CPU re-validation after an import-path fix, not an official competition score.
+- No submission ID, official evaluator matrix, or independently attributable leaderboard result appeared. Keep V5 58729936 and Patchsmith 58883031 selected.
+
 ## Latest authenticated recheck — 2026-11-29 22:05 UTC
 
 - The fresh public leaderboard archive has `7,081` rows; `Accelra` is rank `2,111` at `0.18`, while the public top remains `0.24`. No private score is visible before closure.

@@ -1,5 +1,9 @@
 # Public Kaggle surface follow-up — 2026-11-29 21:49 UTC
 
+## Code-listing follow-up — 2026-11-29 22:16 UTC
+
+The newest code entry is Evgen's gemma-4-httpx-19-24-24-24 at 22:08:51 UTC. Its output is the same 63da26ab... V24/P18 package already audited; the notebook adds a local CPU HTTPX import-path correction (19/24 empty control, 24/24 gold and preserved patches). It supplies no official evaluator result or submission ID, so it adds provenance only and does not change the V5/Patchsmith selection.
+
 ## Authenticated surface recheck — 2026-11-29 22:05 UTC
 
 The canonical competition surfaces remain [overview](https://www.kaggle.com/competitions/gemma-4-developer-agent), [data](https://www.kaggle.com/competitions/gemma-4-developer-agent/data), [code](https://www.kaggle.com/competitions/gemma-4-developer-agent/code), [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models), and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion).
