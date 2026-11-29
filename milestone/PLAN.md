@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
+
+- Evgen's listing moved to `21:25:28 UTC`, but the source, log, and V24/P18 archive hashes exactly match the prior audit.
+- No evaluator summary, task matrix, submission ID, or leaderboard score appeared; treat this as an unchanged provenance screen.
+- Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest public leaderboard recheck — 2026-11-29 21:12 UTC
 
 - `7,079` public rows; Accelra is rank `2,111` at `0.18`; top remains `0.24` (20 teams).
