@@ -1,5 +1,19 @@
 # Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
 
+## Ryan small-model leaderboard refresh — 2026-11-29 23:54 UTC
+
+The newest code listing entry, [Ryan Holbrook's small-model leaderboard](https://www.kaggle.com/code/ryanholbrook/gemma-4-developer-agent-small-model-leaderboard), completed with no accelerator. The pulled output is preserved under ignored `data/local/research/ryan-small-leaderboard-output-20261129/` and the source under `data/local/research/ryan-small-leaderboard-source-20261129/`.
+
+Evidence:
+
+- kernel status: `KernelWorkerStatus.COMPLETE`;
+- source notebook: `6,232` bytes, SHA-256 `F2FEB34CB3C9D50AD3683524A5CE10A80098B7F617EBB108D96236CA785AF917`;
+- output `leaderboard.csv`: `1,650` small-model rows, `35,995` bytes, SHA-256 `F4CBCE7C07C91D96E2FF6ED3439CF58048E199BF7C000448F04F11C185E9E2AF`;
+- the output lists `Accelra` at small-model rank `702` with public score `0.06`; the top small-model score is `0.12`;
+- the notebook only reads Ryan's attached small-model dataset and writes the CSV. It does not run the agent, evaluate a package, or create a submission ID.
+
+This is an official small-model leaderboard refresh, not a new candidate. The selected V5/Patchsmith pair remains the correct overall final selection; the E4B `0.06` submission is far below the small-model top and is not selected.
+
 ## harigov63/notebook-agent-ipynb — 2026-11-29 23:04 UTC
 
 The newest competition code listing entry, [harigov63/notebook-agent-ipynb](https://www.kaggle.com/code/harigov63/notebook-agent-ipynb), was pulled after its `23:04:47 UTC` run. Kaggle reports `KernelWorkerStatus.ERROR`.
