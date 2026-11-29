@@ -1,5 +1,9 @@
 # Optimization plan
 
+## Latest discussion follow-up — 2026-11-29 20:47 UTC
+
+- **New discussion:** topic `762931` reports a near-copy of V5 files and noisy historical draws; topic `762916` adds participant queue anecdotes but no organizer ruling. Neither supplies a score-bearing candidate or changes the selected pair. See [`sources/public-discussion-followup-2026-11-29.md`](../sources/public-discussion-followup-2026-11-29.md).
+
 ## Latest public-kernel follow-up — 2026-11-29 20:34 UTC
 
 - **New kernel screen:** Dheeraj's 18:23 UTC kernel produces only a 7,127-byte package, with no evaluator result or leaderboard score; its four runtime files match the deferred no-graph candidate after normalized line-ending comparison, which does not establish byte-for-byte archive equivalence. See [`sources/public-kernel-screen-2026-11-29-followup.md`](../sources/public-kernel-screen-2026-11-29-followup.md).
