@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-11-29 20:05 UTC
+
+The authenticated vendored Kaggle CLI public leaderboard now contains `7,078` rows. `Accelra` remains rank `2,110` at public score `0.18`; the public top remains `0.24`, with `20` teams at `0.24` and `154` at `0.22`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2005utc/` with SHA-256 `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`. Submissions, quota, private-score visibility, final candidates, and disabled-runner state are unchanged from the 19:40 UTC recheck.
+
 ## Latest live recheck — 2026-11-29 19:40 UTC
 
 The authenticated vendored Kaggle CLI public leaderboard contains `7,077` rows. `Accelra` is rank `2,110` at public score `0.18`; the public top is `0.24`, with `20` teams at `0.24` and `154` at `0.22`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-1940utc/` with SHA-256 `628BD5A190D6F5B6D979B9BDBC03E381473C5CDDA28348EA62D15D23A56C889D`.

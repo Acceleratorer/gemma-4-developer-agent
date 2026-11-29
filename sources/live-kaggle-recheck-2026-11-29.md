@@ -2,6 +2,13 @@
 
 Checked with the authenticated vendored Kaggle CLI at `2026-11-29 14:12 UTC`.
 
+## Latest live recheck — 2026-11-29 20:05 UTC
+
+- Public leaderboard: `7,078` teams; `Accelra` rank `2,110`, public score `0.18`; public top `0.24` (`20` teams at the top score, `154` at `0.22`).
+- Archive: `data/local/leaderboard-2026-11-29-2005utc/gemma-4-developer-agent.zip`; SHA-256 `9F7AD56C9C8671CEB9F1173E79D1998204A940EF163A56DE49414E8127E4C290`.
+- Submissions and quota are unchanged: five submissions `COMPLETE`, GPU `5.57h` remaining, TPU `20.00h` remaining, and no private score exposed.
+- The V5/Patchsmith paired evidence and disabled local runner state are unchanged; this row-count increase creates no new candidate or submission action.
+
 ## Latest live recheck — 2026-11-29 19:40 UTC
 
 - Public leaderboard: `7,077` teams; `Accelra` rank `2,110`, public score `0.18`; public top `0.24` (`20` teams at the top score, `154` at `0.22`).
