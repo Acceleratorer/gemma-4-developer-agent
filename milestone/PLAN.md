@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest live Kaggle recheck — 2026-11-29 17:48 UTC
+
+- **Leaderboard:** 7,069 teams; `Accelra` is rank 2,109 at public `0.18`; the public top is `0.24`. Archive SHA-256: `643FA726B8AED9303126042BF292DDA300BC1BBCA3DC39F8C36CFDD5C9F30CA6`.
+- **Submission/quota:** all five submissions remain `COMPLETE`; GPU `5.57h` and TPU `20.00h` remain, and no private score is visible.
+- **Decision:** retain V5 and Patchsmith unchanged. The one-rank move comes from a new public team, not a candidate result.
+
 ## Latest live Kaggle recheck — 2026-11-29 17:00 UTC
 
 - **Leaderboard:** 7,068 teams; `Accelra` is rank 2,108 at public `0.18`; the public top is `0.24`. Archive SHA-256: `764FD42A5683CD60610243C8A97E405CCACDE8E1440653FE01E6B781652A0082`.
