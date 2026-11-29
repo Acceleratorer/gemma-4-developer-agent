@@ -1,4 +1,14 @@
-# Public Kaggle kernel follow-up — 2026-11-29 21:42 UTC
+# Public Kaggle kernel follow-up — 2026-11-29 21:49 UTC
+
+## Latest code-listing recheck — 2026-11-29 21:48 UTC
+
+The authenticated listing advanced [Evgen Dvorkin's `rich_3894` notebook](https://www.kaggle.com/code/evgendvorkin/gemma-4-rich-3894-41-42-42-42) to `21:47:36 UTC`. I pulled the source and output into ignored `data/local/research/evgen-rich-20261129-2147/` and compared all three artifacts with the prior `21:25 UTC` pull:
+
+- notebook: `681,984` bytes, SHA-256 `45DB6DFA862B06B249523A0C6E83D49B4AE5F6B01DE605D163EA3FFC2DB0C94`;
+- conversion log: `3,359` bytes, SHA-256 `6BCF7CC5D13E9BF9AE7DE9D0B9D3AD9093662279F5DDACA0D603F9AEEA78B30A`;
+- V24/P18 `submission.zip`: `197,920` bytes, SHA-256 `63DA26AB6658E95E1D839565A05734E2979342B2E9C9CD891138096A6366181F`.
+
+All hashes and sizes are unchanged. The output remains a package and conversion log only: no official evaluator summary, task matrix, submission ID, or leaderboard score appeared. Keep V5 `58729936` and Patchsmith `58883031` selected.
 
 ## Latest code-listing recheck — 2026-11-29 21:39 UTC
 

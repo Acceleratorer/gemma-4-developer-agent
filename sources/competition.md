@@ -10,6 +10,10 @@ The code listing is unchanged after Evgen's `21:25:28 UTC` package-only rerun. T
 
 Evidence: [`public-surface-screen-2026-11-29-followup.md`](public-surface-screen-2026-11-29-followup.md), [`public-discussion-followup-2026-11-29.md`](public-discussion-followup-2026-11-29.md), and [`live-kaggle-recheck-2026-11-29.md`](live-kaggle-recheck-2026-11-29.md).
 
+## Latest code-listing recheck — 2026-11-29 21:48 UTC
+
+Evgen's `rich_3894` listing advanced to `21:47:36 UTC`. The fresh notebook, conversion log, and V24/P18 ZIP are byte-identical to the prior audit; no evaluator summary, task matrix, submission ID, or leaderboard score appeared. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#latest-code-listing-recheck--2026-11-29-2148-utc).
+
 ## Code-listing timestamp recheck — 2026-11-29 21:29 UTC
 
 The authenticated code listing advanced Evgen Dvorkin's `rich_3894` entry to `21:25:28 UTC`, but its pulled source, log, and V24/P18 ZIP are byte-identical to the earlier audit. No evaluator summary, task matrix, submission ID, or leaderboard score was produced; the selected V5/Patchsmith pair remains unchanged. See [`public-kernel-screen-2026-11-29-followup.md`](public-kernel-screen-2026-11-29-followup.md#code-listing-timestamp-recheck--2026-11-29-2129-utc).
