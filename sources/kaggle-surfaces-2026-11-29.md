@@ -1,5 +1,9 @@
 # Kaggle surface audit — 2026-11-29 23:38 UTC
 
+## Latest leaderboard/topic refresh — 2026-11-29 23:59 UTC
+
+The public board now has `7,083` rows; Accelra remains rank `2,112` at `0.18`, and the top remains `0.24`. The snapshot is archived at `data/local/leaderboard-2026-11-29-2359utc/gemma-4-developer-agent.zip` with SHA-256 `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183`. Topic `762916` gained two participant replies but no organizer ruling, so no candidate or selection changed.
+
 ## Latest authenticated refresh — 2026-11-29 23:38 UTC
 
 The authenticated competition, submission, leaderboard, code, and model state was refreshed after the prior five-surface audit. The public board remains at `7,082` rows: `Accelra` is rank `2,112` with public score `0.18`, while the top remains `0.24` (20 teams). The fresh public export is preserved under ignored `data/local/leaderboard-2026-11-29-2335utc/gemma-4-developer-agent.zip` with SHA-256 `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3`.

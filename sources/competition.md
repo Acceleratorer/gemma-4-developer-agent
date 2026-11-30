@@ -2,6 +2,12 @@
 
 The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
 
+## Latest leaderboard and queue refresh — 2026-11-29 23:59 UTC
+
+The public export grew to `7,083` rows; `Accelra` remains rank `2,112` at `0.18`, with the top at `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2359utc/` with SHA-256 `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183`. All five submissions remain `COMPLETE`, private scores remain blank, and quota remains GPU `5.57h` / TPU `20.00h`.
+
+Topic `762916` received two new participant replies at `23:54` and `23:58 UTC` reporting the one-pending-submission lock. No organizer response changes the deadline or final-selection policy. Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated surface refresh — 2026-11-29 23:38 UTC
 
 The public export contains `7,082` rows; `Accelra` is rank `2,112` at `0.18`, and the public top remains `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2335utc/` with SHA-256 `EA0EC06ECB6584DD2F1683C457D6EA532784EC8A44983C1DA6B7E5CEB5D099E3`. All five submissions remain `COMPLETE`, private scores remain blank, GPU quota is `5.57h`, and TPU quota is `20.00h`.
