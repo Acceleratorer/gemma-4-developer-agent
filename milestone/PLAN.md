@@ -10,6 +10,7 @@
 - Allan Kipruto's new starter/evaluator notebook has no task-level output, submission ID, or score.
 - Flexonafft's short-prompt package is an unscored configuration archive; its log explicitly says official model compilation and leaderboard scoring were not run.
 - Neither clears the promotion gate. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`sources/public-kernel-screen-2026-11-30-followup.md`](../sources/public-kernel-screen-2026-11-30-followup.md).
+- `nthday/benchmark-nlp-lab-1` is an unrelated OCR/image benchmark with no Gemma agent, submission, or score; discard it as a false positive.
 
 ## Latest authenticated refresh — 2026-11-30 16:04 UTC
 

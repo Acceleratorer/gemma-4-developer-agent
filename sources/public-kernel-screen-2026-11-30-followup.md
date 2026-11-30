@@ -21,3 +21,11 @@ Notebook: [flexonafft/gemma-4-budget-aware-short-prompt](https://www.kaggle.com/
 ## Decision
 
 Keep V5 submission `58729936` and Patchsmith submission `58883031` selected. The pulled files were removed from ignored scratch storage after this audit; no sibling competition folder was changed.
+
+## Nthday — benchmark-nlp-lab-1
+
+Notebook: [nthday/benchmark-nlp-lab-1](https://www.kaggle.com/code/nthday/benchmark-nlp-lab-1)
+
+- Kernel status: `COMPLETE`; metadata uses an Nvidia L4 but no Gemma model source.
+- The notebook is an OCR/image benchmark with CER/WER/token metrics and image outputs. It does not build or evaluate a Gemma coding agent, produce a competition submission, or expose a leaderboard score.
+- This is unrelated benchmark activity and supplies no promotion evidence. Its ignored source/output pull was removed after inspection.
