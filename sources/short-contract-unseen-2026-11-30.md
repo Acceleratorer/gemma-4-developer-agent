@@ -27,4 +27,4 @@ The same holdout produced `9/18` for V5 and `10/18` for Patchsmith. Short-contra
 
 The candidate was missing package license/notice files when the kernel ran. Those files are now tracked in `module/agents/short-contract-v1/`, but the runtime has not been re-evaluated after that metadata-only change. The agent YAML also declares graph tools while the prompt forbids using them. The run is local development evidence, not a Kaggle leaderboard score or submission.
 
-The remaining GPU budget after this run was reported as `2.68h`, with `20.00h` TPU remaining. Use the remaining GPU only for a bounded matched core probe; keep V5 submission `58729936` and Patchsmith submission `58883031` selected unless that probe produces reproducible evidence.
+The remaining GPU budget after this run was initially reported as `2.68h`, with `20.00h` TPU remaining. A 10-task matched core probe was started, but it produced no published artifact before quota fell to `0.67h`; the kernel was deleted to stop further spend. It must be treated as aborted evidence, not a zero score. Keep V5 submission `58729936` and Patchsmith submission `58883031` selected.
