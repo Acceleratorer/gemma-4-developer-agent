@@ -1,5 +1,9 @@
 # Final submission selection — 2026-11-29 20:23 UTC
 
+## Latest authenticated SDK recheck — 2026-11-30 00:04 UTC
+
+`KaggleApi.competition_submissions("gemma-4-developer-agent", group=SubmissionGroup.SUBMISSION_GROUP_SELECTED)` returned exactly `58883031` (Patchsmith, public `0.17`) and `58729936` (Budget-Fit V5, public `0.18`). Both are `COMPLETE`; both private scores remain `null`. No new archive or selection change occurred.
+
 The two final leaderboard submissions are now explicitly selected in Kaggle's authenticated Submissions page:
 
 | Submission | Candidate | Public score | Selection evidence |

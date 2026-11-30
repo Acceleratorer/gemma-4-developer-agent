@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest selected-submission verification — 2026-11-30 00:04 UTC
+
+- Authenticated SDK `SUBMISSION_GROUP_SELECTED` returned exactly Patchsmith `58883031` and V5 `58729936`; both are `COMPLETE` and private scores are still unavailable.
+- The current candidate archives pass the package gate: 5/5 tests passed, and the rebuilt V5 archive hash matches `dist/final-v5-31b.zip` (`5915fd9ec2c39a3f86ec1b5a7deb58d9a4b7f9ad4ff08e482014f53cfe2fd6e2`).
+- Keep the pair selected and wait for the post-closure private/final leaderboard; no upload is justified.
+
 ## Latest leaderboard/queue refresh — 2026-11-29 23:59 UTC
 
 - Public board grew to `7,083` rows; Accelra remains rank `2,112` at `0.18`, and the top remains `0.24`. Archive SHA-256: `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183` under ignored `data/local/leaderboard-2026-11-29-2359utc/`.
