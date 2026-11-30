@@ -1,5 +1,10 @@
 # Optimization plan
 
+## Latest live recheck — 2026-11-30 03:33 UTC
+
+- The public export now has `7,096` rows; Accelra is rank `2,114` at `0.18`, and the top remains `0.24`. Archive SHA-256: `5feb43b5e070d226677d45ef784c4959323d8ac271a4a26c248c54dde0e67e95`.
+- All five submissions remain `COMPLETE`; private scores are blank. The last successful quota check left GPU `0.67h` and TPU `20.00h`; no Gemma kernel is running. Keep V5 and Patchsmith selected and wait for closure.
+
 ## Short-contract holdout result — 2026-11-30
 
 - The completed `accelra/short-contract-unseen-18-seed42-31b` kernel scored `11/18` on the fixed unseen holdout, versus V5 `9/18` and Patchsmith `10/18` on the same task IDs. The run had no evaluator errors; its run ID is `8b13b1de9746`.
