@@ -1,0 +1,30 @@
+# Scope boundary — 2026-11-30
+
+This workspace is only for the Kaggle competition **Gemma 4 Developer Agent**:
+
+`D:\Code\Kaggle\competitions\Gemma 4 Developer Agent`
+
+No files outside that directory were modified during the cleanup or documentation work.
+
+## Sibling competition folders found
+
+These folders are separate workspaces and remain untouched:
+
+| Folder | Evidence from inventory | Action |
+| --- | --- | --- |
+| `AI Mathematical Olympiad - Progress Prize 3` | Git repository with AIMO notebooks | None; owner action required separately |
+| `AI-UIT-competition` | Git repository with Chinese Translate and Sign Language projects | None |
+| `arg-agi` | Git repository with ARC-AGI-3 agents, scripts, and tests | None |
+| `Enveda CASMI 2026` | Separate eval/module/research workspace | None |
+| `Google Quantum AI` | QCC workspace with `.venv`, experiments, and Kaggle assets | None |
+| `Google%20Quantum%20AI` | One audit notebook; likely an accidental duplicate/URL-encoded folder | Owner should inspect before deleting |
+| `NVIDIA Nemotron Model Reasoning Challenge` | Standalone notebooks and discussion notes | None |
+| `Santa 2026 - The Elf Calculator` | Git repository with data/evals/module/research/src/tests | None |
+| `Stanford RNA 3D Folding Part 2` | Git repository with RNA folding notebooks and README | None |
+| `exp102-kernel` / `exp102-output*` | QCC experiment kernel and output folders; `exp102` metadata points to `google-verifiable-quantum-circuit-compilation` | Owner should archive or consolidate separately |
+
+The screenshot also showed `Google Quantum AI` and `Google%20Quantum%20AI`; the latter is not part of Gemma and was deliberately not merged or cleaned.
+
+## Gemma cleanup performed
+
+Only Gemma-local scratch was removed: `.pytest_cache`, the aborted short-contract probe directory, empty output pulls, and an accidentally imported `exp-104` source audit. Tracked evidence, the official leaderboard archive, package sources, tests, and selected submissions were preserved.
