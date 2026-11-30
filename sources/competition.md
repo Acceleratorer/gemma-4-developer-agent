@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest authenticated refresh — 2026-11-30 16:04 UTC
+
+The vendored Kaggle CLI reports five `COMPLETE` submissions with public scores `0.06`, `0.17`, `0.18`, `0.10`, and `0.15`; all private scores are blank. The public leaderboard top remains `0.24`, and no new submission or candidate selection changed. See [`live-kaggle-recheck-2026-11-30-1604utc.md`](live-kaggle-recheck-2026-11-30-1604utc.md).
+
 ## Latest public-kernel audit — 2026-11-30
 
 Evgen Dvorkin's `gemma-4-httpx-19-24-24-24` rerun produced the same V24/P18 archive already screened, with SHA-256 `63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f`. Its local HTTPX `19/24` to `24/24` result has no official evaluator matrix, submission ID, or attributable leaderboard score, so it does not change the final selection. See [`public-kernel-evgen-httpx-20261130.md`](public-kernel-evgen-httpx-20261130.md).

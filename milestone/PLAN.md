@@ -1,5 +1,10 @@
 # Optimization plan
 
+## Latest authenticated refresh — 2026-11-30 16:04 UTC
+
+- Five submissions remain `COMPLETE`; public scores are `0.06`, `0.17`, `0.18`, `0.10`, and `0.15`; private scores are blank. Public top remains `0.24`.
+- No score-bearing replacement candidate appeared. Keep V5 `58729936` and Patchsmith `58883031` selected; wait for the post-closure private/final leaderboard. Full snapshot: [`sources/live-kaggle-recheck-2026-11-30-1604utc.md`](../sources/live-kaggle-recheck-2026-11-30-1604utc.md).
+
 ## Latest public-kernel audit — 2026-11-30
 
 - Evgen Dvorkin's `gemma-4-httpx-19-24-24-24` rerun is a package-only provenance result. The `197,920`-byte V24/P18 archive has SHA-256 `63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f`, matching the previously screened package; the notebook's local HTTPX revalidation has no evaluator matrix, submission ID, or attributable leaderboard score.

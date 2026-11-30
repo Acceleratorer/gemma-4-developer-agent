@@ -16,7 +16,7 @@ The target is rank 1 on the final private leaderboard. Current Kaggle scores, pe
 - [Models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models)
 - [Discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion)
 
-The latest authenticated screen and candidate decision are recorded in [`sources/kaggle-surfaces-2026-11-29.md`](sources/kaggle-surfaces-2026-11-29.md); the live leaderboard and current code screen are in [`sources/live-kaggle-recheck-2026-11-29.md`](sources/live-kaggle-recheck-2026-11-29.md) and [`sources/public-kernel-screen-2026-11-30.md`](sources/public-kernel-screen-2026-11-30.md).
+The latest authenticated screen and candidate decision are recorded in [`sources/live-kaggle-recheck-2026-11-30-1604utc.md`](sources/live-kaggle-recheck-2026-11-30-1604utc.md) and [`sources/competition.md`](sources/competition.md); the current code screen is in [`sources/public-kernel-screen-2026-11-30.md`](sources/public-kernel-screen-2026-11-30.md).
 
 ## Build a submission
 
