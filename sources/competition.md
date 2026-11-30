@@ -1,5 +1,13 @@
 # Competition facts and sources
 
+## Latest authenticated leaderboard refresh — 2026-11-30 15:17 UTC
+
+The fresh public export contains `7,117` rows; Accelra is rank `2,121` at `0.18`, and the public top is `0.24` across `21` teams. The archive SHA-256 is `336728b80c9c767c61f3cd12f6fd4faca4e5fe61f8de639820021146ff291d9b`. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-11-30-1517utc.md`](live-kaggle-recheck-2026-11-30-1517utc.md).
+
+## Latest discussion follow-up — 2026-11-30
+
+New topics `763234`, `763323`, and `763133` add participant feedback and organizer commentary but no change to the deadline, scorer, or submission policy. Topic `762302` reports a local eval-kit environment fix that raises a gold-patch check to `114/129`; this is verifier evidence, not an agent score. See [`public-discussion-followup-2026-11-30.md`](public-discussion-followup-2026-11-30.md). Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated leaderboard refresh — 2026-11-30 14:45 UTC
 
 The public export now has `7,115` rows; Accelra is rank `2,119` at `0.18`, and the public top is `0.24` across `21` teams. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-11-30-1445utc.md`](live-kaggle-recheck-2026-11-30-1445utc.md).
