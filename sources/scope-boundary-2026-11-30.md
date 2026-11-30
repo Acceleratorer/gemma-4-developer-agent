@@ -29,6 +29,8 @@ The screenshot also showed `Google Quantum AI` and `Google%20Quantum%20AI`; the 
 
 The sibling directory inventory was rechecked after the Gemma cleanup. The same non-Gemma folders remain outside this repository, including the URL-encoded `Google%20Quantum%20AI` duplicate and the `exp102-output*` QCC outputs. No files in those folders were changed; inspect or archive them separately if desired.
 
+The read-only Git/status check also found pre-existing changes outside Gemma: `Santa 2026 - The Elf Calculator` has six modified/untracked paths, and `Stanford RNA 3D Folding Part 2` has one untracked photo. The QCC folders contain large local artifacts (`Google Quantum AI` is about `1.77 GB`; `exp102-output-final` is about `1.53 GB`). These are owner actions for their respective competitions; this workspace did not modify them.
+
 ## Gemma cleanup performed
 
 Only Gemma-local scratch was removed: `.pytest_cache`, the aborted short-contract probe directory, empty output pulls, and an accidentally imported `exp-104` source audit. Tracked evidence, the official leaderboard archive, package sources, tests, and selected submissions were preserved.
