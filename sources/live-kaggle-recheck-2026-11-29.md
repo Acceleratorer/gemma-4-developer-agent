@@ -1,5 +1,11 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest selected-submission SDK recheck — 2026-11-30 00:04 UTC
+
+- `SubmissionGroup.SUBMISSION_GROUP_SELECTED` returned exactly `58883031` and `58729936`.
+- Both selected submissions are `COMPLETE`, with public scores `0.17` and `0.18`; private scores remain `null`.
+- No new archive or selection change occurred.
+
 ## Latest authenticated refresh — 2026-11-29 23:59 UTC
 
 - Public leaderboard: `7,083` rows; `Accelra` rank `2,112`, public score `0.18`; public top remains `0.24` (`20` teams at `0.24`, `155` at `0.22`, `751` at `0.20`, `1,399` at `0.18`).
