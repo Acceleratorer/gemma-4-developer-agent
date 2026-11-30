@@ -2,6 +2,10 @@
 
 The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
 
+## Latest authenticated refresh — 2026-11-30 03:33 UTC
+
+The fresh public export contains `7,096` rows; Accelra is rank `2,114` at `0.18`, while the public top remains `0.24`. The archive and quota caveat are recorded in [`live-kaggle-recheck-2026-11-30-0333utc.md`](live-kaggle-recheck-2026-11-30-0333utc.md). All five submissions remain `COMPLETE`, private scores remain blank, and V5 `58729936` plus Patchsmith `58883031` remain selected.
+
 ## Latest local candidate result — 2026-11-30
 
 The short-contract prompt ablation completed on the fixed unseen holdout at `11/18`, above V5 `9/18` and Patchsmith `10/18` in the same local task comparison. It has no paired core result or leaderboard submission. The result and package caveats are recorded in [`short-contract-unseen-2026-11-30.md`](short-contract-unseen-2026-11-30.md); keep the selected Kaggle submissions unchanged.
