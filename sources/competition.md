@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public-kernel audit — 2026-11-30
+
+Evgen Dvorkin's `gemma-4-httpx-19-24-24-24` rerun produced the same V24/P18 archive already screened, with SHA-256 `63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f`. Its local HTTPX `19/24` to `24/24` result has no official evaluator matrix, submission ID, or attributable leaderboard score, so it does not change the final selection. See [`public-kernel-evgen-httpx-20261130.md`](public-kernel-evgen-httpx-20261130.md).
+
 The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
 
 ## Latest authenticated refresh — 2026-11-30 03:33 UTC
