@@ -1,0 +1,7 @@
+Attribution: Wilmer E. Henao (Kaggle account verracodeguacas).
+Source: https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent?scriptVersionId=355310852
+License: Apache License 2.0; see LICENSE.txt.
+
+This candidate is an independently authored prompt ablation over the four runtime files
+from the licensed Budget-Fit V5 package. Its evaluator configuration and prompt are
+tracked in this repository; the local score is not a leaderboard result.

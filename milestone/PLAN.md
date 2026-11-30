@@ -1,9 +1,15 @@
 # Optimization plan
 
+## Short-contract holdout result — 2026-11-30
+
+- The completed `accelra/short-contract-unseen-18-seed42-31b` kernel scored `11/18` on the fixed unseen holdout, versus V5 `9/18` and Patchsmith `10/18` on the same task IDs. The run had no evaluator errors; its run ID is `8b13b1de9746`.
+- This is one unpaired local prompt-ablation result with no 53-task core score, so it does not replace the selected V5/Patchsmith pair. Package license and notice files were added after the run; graph tools remain declared in the candidate YAML even though the prompt forbids them.
+- The detailed task list, hash, and artifact path are in [`sources/short-contract-unseen-2026-11-30.md`](../sources/short-contract-unseen-2026-11-30.md). A 10-task matched core probe was stopped without output when live quota reached `0.67h`; do not infer a score from that aborted run or submit this candidate.
+
 ## Latest live recheck and candidate screen — 2026-11-30 00:10 UTC
 
 - The public export has `7,083` rows; Accelra remains rank `2,112` at `0.18`, while the public top remains `0.24`. Archive SHA-256: `ee74c600c786bfc8902eba70e7b8b27914ba2ef061b8bf91dd8c960cd055268c` under ignored `data/local/leaderboard-2026-11-30-0009utc/`.
-- All five submissions are still `COMPLETE`; private scores remain unavailable. GPU `5.57h` and TPU `20.00h` remain.
+- All five submissions are still `COMPLETE`; private scores remain unavailable. After the aborted matched probe, live quota is GPU `0.67h` and TPU `20.00h`.
 - The Hitarth contract-first package and Navya T8 static package were audited from the public code search. Both are package/provenance evidence only, with no attributable evaluator result or submission ID; details are in [`sources/public-kernel-screen-2026-11-30.md`](../sources/public-kernel-screen-2026-11-30.md).
 - Keep V5 `58729936` and Patchsmith `58883031` selected. The next meaningful action is the private/final leaderboard query after `2026-12-02 23:59 UTC`.
 
