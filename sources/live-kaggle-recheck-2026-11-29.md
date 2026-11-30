@@ -1,5 +1,13 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest authenticated refresh — 2026-11-30 00:10 UTC
+
+- Public leaderboard: `7,083` rows; `Accelra` rank `2,112`, public score `0.18`; public top `0.24` (`20` teams at `0.24`, `155` at `0.22`, `751` at `0.20`, `1,399` at `0.18`).
+- Archive: `data/local/leaderboard-2026-11-30-0009utc/gemma-4-developer-agent.zip`; SHA-256 `ee74c600c786bfc8902eba70e7b8b27914ba2ef061b8bf91dd8c960cd055268c`.
+- All five submissions remain `COMPLETE`; public scores and blank private scores are unchanged. GPU `5.57h` and TPU `20.00h` remain; refresh is `2026-12-05 00:00 UTC`.
+- Hitarth's contract-first and Navya's T8 static packages were pulled and audited; neither has an attributable submission ID or score-bearing evaluator output. See [`public-kernel-screen-2026-11-30.md`](public-kernel-screen-2026-11-30.md).
+- Keep V5 `58729936` and Patchsmith `58883031` selected; no upload or candidate change is justified.
+
 ## Latest selected-submission SDK recheck — 2026-11-30 00:04 UTC
 
 - `SubmissionGroup.SUBMISSION_GROUP_SELECTED` returned exactly `58883031` and `58729936`.
