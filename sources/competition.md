@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest authenticated leaderboard refresh — 2026-11-30 14:45 UTC
+
+The public export now has `7,115` rows; Accelra is rank `2,119` at `0.18`, and the public top is `0.24` across `21` teams. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-11-30-1445utc.md`](live-kaggle-recheck-2026-11-30-1445utc.md).
+
 ## Latest public-kernel follow-up — 2026-11-30
 
 Allan Kipruto's starter/evaluator notebook and Flexonafft's short-prompt package were pulled from the code listing. Allan's output has no task results or submission ID; Flexon's own log says official compilation and leaderboard scoring were not run. Neither changes the V5/Patchsmith selection. See [`public-kernel-screen-2026-11-30-followup.md`](public-kernel-screen-2026-11-30-followup.md).
