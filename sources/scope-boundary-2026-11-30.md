@@ -25,6 +25,10 @@ These folders are separate workspaces and remain untouched:
 
 The screenshot also showed `Google Quantum AI` and `Google%20Quantum%20AI`; the latter is not part of Gemma and was deliberately not merged or cleaned.
 
+## Inventory recheck — 2026-11-30
+
+The sibling directory inventory was rechecked after the Gemma cleanup. The same non-Gemma folders remain outside this repository, including the URL-encoded `Google%20Quantum%20AI` duplicate and the `exp102-output*` QCC outputs. No files in those folders were changed; inspect or archive them separately if desired.
+
 ## Gemma cleanup performed
 
 Only Gemma-local scratch was removed: `.pytest_cache`, the aborted short-contract probe directory, empty output pulls, and an accidentally imported `exp-104` source audit. Tracked evidence, the official leaderboard archive, package sources, tests, and selected submissions were preserved.

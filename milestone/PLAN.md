@@ -1,5 +1,10 @@
 # Optimization plan
 
+## Latest public-kernel audit — 2026-11-30
+
+- Evgen Dvorkin's `gemma-4-httpx-19-24-24-24` rerun is a package-only provenance result. The `197,920`-byte V24/P18 archive has SHA-256 `63da26ab6658e95e1d839565a05734e2979342b2e9c9cd891138096a6366181f`, matching the previously screened package; the notebook's local HTTPX revalidation has no evaluator matrix, submission ID, or attributable leaderboard score.
+- It does not clear the promotion gate. The ignored pull was removed after recording the evidence in [`sources/public-kernel-evgen-httpx-20261130.md`](../sources/public-kernel-evgen-httpx-20261130.md). Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest live recheck — 2026-11-30 03:33 UTC
 
 - The public export now has `7,096` rows; Accelra is rank `2,114` at `0.18`, and the top remains `0.24`. Archive SHA-256: `5feb43b5e070d226677d45ef784c4959323d8ac271a4a26c248c54dde0e67e95`.
