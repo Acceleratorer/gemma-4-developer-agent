@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest live recheck and candidate screen — 2026-11-30 00:10 UTC
+
+- The public export has `7,083` rows; Accelra remains rank `2,112` at `0.18`, while the public top remains `0.24`. Archive SHA-256: `ee74c600c786bfc8902eba70e7b8b27914ba2ef061b8bf91dd8c960cd055268c` under ignored `data/local/leaderboard-2026-11-30-0009utc/`.
+- All five submissions are still `COMPLETE`; private scores remain unavailable. GPU `5.57h` and TPU `20.00h` remain.
+- The Hitarth contract-first package and Navya T8 static package were audited from the public code search. Both are package/provenance evidence only, with no attributable evaluator result or submission ID; details are in [`sources/public-kernel-screen-2026-11-30.md`](../sources/public-kernel-screen-2026-11-30.md).
+- Keep V5 `58729936` and Patchsmith `58883031` selected. The next meaningful action is the private/final leaderboard query after `2026-12-02 23:59 UTC`.
+
 ## Latest selected-submission verification — 2026-11-30 00:04 UTC
 
 - Authenticated SDK `SUBMISSION_GROUP_SELECTED` returned exactly Patchsmith `58883031` and V5 `58729936`; both are `COMPLETE` and private scores are still unavailable.

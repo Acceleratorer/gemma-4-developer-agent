@@ -2,6 +2,14 @@
 
 The latest five-surface audit is [`kaggle-surfaces-2026-11-29.md`](kaggle-surfaces-2026-11-29.md). It records the authenticated overview/data, code, models, and discussion checks that support the current V5/Patchsmith decision.
 
+## Latest authenticated refresh — 2026-11-30 00:10 UTC
+
+The fresh public export contains `7,083` rows; `Accelra` is rank `2,112` at `0.18`, and the public top remains `0.24` (`20` teams at `0.24`, `155` at `0.22`, `751` at `0.20`, and `1,399` at `0.18`). The archive is preserved under ignored `data/local/leaderboard-2026-11-30-0009utc/` with SHA-256 `EE74C600C786BFC8902EBA70E7B8B27914BA2EF061B8BF91DD8C960CD055268C`.
+
+All five submissions remain `COMPLETE`, with public scores `0.06`, `0.17`, `0.18`, `0.10`, and `0.15`; private scores remain blank. GPU quota is `5.57h`, TPU quota is `20.00h`, and the refresh remains `2026-12-05 00:00 UTC`. The selected pair remains V5 `58729936` and Patchsmith `58883031`.
+
+The bounded code search added no promotion candidate. Hitarth's contract-first package and Navya's T8 static package are documented in [`public-kernel-screen-2026-11-30.md`](public-kernel-screen-2026-11-30.md); both lack a score-bearing evaluator artifact and attributable submission ID. The [models](https://www.kaggle.com/competitions/gemma-4-developer-agent/models) and [discussion](https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion) checks likewise add no organizer ruling or paired score. No upload or candidate change is justified.
+
 ## Latest leaderboard and queue refresh — 2026-11-29 23:59 UTC
 
 The public export grew to `7,083` rows; `Accelra` remains rank `2,112` at `0.18`, with the top at `0.24`. The archive is preserved under ignored `data/local/leaderboard-2026-11-29-2359utc/` with SHA-256 `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183`. All five submissions remain `COMPLETE`, private scores remain blank, and quota remains GPU `5.57h` / TPU `20.00h`.
