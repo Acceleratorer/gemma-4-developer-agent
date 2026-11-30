@@ -1,5 +1,9 @@
 # Gemma 4 Developer Agent
 
+## Workspace scope
+
+This repository is scoped only to the Kaggle Gemma 4 Developer Agent competition. Other folders under `D:\Code\Kaggle\competitions` are separate competition workspaces and are intentionally untouched; the inventory is recorded in [`sources/scope-boundary-2026-11-30.md`](sources/scope-boundary-2026-11-30.md).
+
 Build and compare Gemma 4 coding-agent submissions for Kaggle's Google - The Gemma 4 Developer Agent competition.
 
 The target is rank 1 on the final private leaderboard. Current Kaggle scores, pending submissions, and the next experiment are tracked in [`milestone/PLAN.md`](milestone/PLAN.md) and [`log/experiment-log.csv`](log/experiment-log.csv); local training-task scores are not leaderboard scores.
