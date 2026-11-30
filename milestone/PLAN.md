@@ -1,5 +1,10 @@
 # Optimization plan
 
+## Latest leaderboard/queue refresh — 2026-11-29 23:59 UTC
+
+- Public board grew to `7,083` rows; Accelra remains rank `2,112` at `0.18`, and the top remains `0.24`. Archive SHA-256: `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183` under ignored `data/local/leaderboard-2026-11-29-2359utc/`.
+- Topic `762916` gained two participant replies about the one-pending-submission lock, with no organizer ruling. Keep V5 `58729936` and Patchsmith `58883031` selected; wait for the private/final board after closure.
+
 ## Latest authenticated refresh — 2026-11-29 23:38 UTC
 
 - The five requested Kaggle surfaces were rechecked and documented in [`sources/kaggle-surfaces-2026-11-29.md`](../sources/kaggle-surfaces-2026-11-29.md).

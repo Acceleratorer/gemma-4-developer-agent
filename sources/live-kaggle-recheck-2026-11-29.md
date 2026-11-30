@@ -1,5 +1,12 @@
 # Live Kaggle recheck — 2026-11-29
 
+## Latest authenticated refresh — 2026-11-29 23:59 UTC
+
+- Public leaderboard: `7,083` rows; `Accelra` rank `2,112`, public score `0.18`; public top remains `0.24` (`20` teams at `0.24`, `155` at `0.22`, `751` at `0.20`, `1,399` at `0.18`).
+- Archive: `data/local/leaderboard-2026-11-29-2359utc/gemma-4-developer-agent.zip`; SHA-256 `8E67222AA0523414F4E7272633678FC3064A8BF753DED0CC801C446E40B08183`.
+- All five submissions remain `COMPLETE` with the same public scores and blank private scores. GPU `5.57h` and TPU `20.00h` remain; refresh is `2026-12-05 00:00 UTC`.
+- Discussion topic `762916` gained two participant replies at `23:54:20 UTC` and `23:58:33 UTC`, but no organizer ruling or deadline change. Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated refresh — 2026-11-29 23:38 UTC
 
 - Public leaderboard: `7,082` rows; `Accelra` rank `2,112`, public score `0.18`; public top `0.24` with `20` teams at the top score.

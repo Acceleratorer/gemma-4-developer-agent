@@ -1,5 +1,9 @@
 # Public discussion follow-up — 2026-11-29 21:42 UTC
 
+## Latest queue-topic refresh — 2026-11-29 23:59 UTC
+
+Topic `762916` now has four comments. Two new participant replies arrived at `23:54:20 UTC` and `23:58:33 UTC`; both describe the one-pending-submission lock and delayed scoring. No organizer reply appears. The final deadline remains `2026-12-02 23:59 UTC`, so this adds queue context but no policy or candidate change.
+
 ## Latest authenticated API recheck — 2026-11-29 23:53 UTC
 
 The vendored Kaggle CLI returned the same competition topic set on pages 1 and 2. The newest listed participant topic is `762931` at `2026-11-29 18:52 UTC`; no newer topic or organizer announcement appeared.
