@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest public-kernel follow-up — 2026-11-30
+
+- Allan Kipruto's new starter/evaluator notebook has no task-level output, submission ID, or score.
+- Flexonafft's short-prompt package is an unscored configuration archive; its log explicitly says official model compilation and leaderboard scoring were not run.
+- Neither clears the promotion gate. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`sources/public-kernel-screen-2026-11-30-followup.md`](../sources/public-kernel-screen-2026-11-30-followup.md).
+
 ## Latest authenticated refresh — 2026-11-30 16:04 UTC
 
 - Five submissions remain `COMPLETE`; public scores are `0.06`, `0.17`, `0.18`, `0.10`, and `0.15`; private scores are blank. Public top remains `0.24`.

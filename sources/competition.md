@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public-kernel follow-up — 2026-11-30
+
+Allan Kipruto's starter/evaluator notebook and Flexonafft's short-prompt package were pulled from the code listing. Allan's output has no task results or submission ID; Flexon's own log says official compilation and leaderboard scoring were not run. Neither changes the V5/Patchsmith selection. See [`public-kernel-screen-2026-11-30-followup.md`](public-kernel-screen-2026-11-30-followup.md).
+
 ## Latest authenticated refresh — 2026-11-30 16:04 UTC
 
 The vendored Kaggle CLI reports five `COMPLETE` submissions with public scores `0.06`, `0.17`, `0.18`, `0.10`, and `0.15`; all private scores are blank. The public leaderboard top remains `0.24`, and no new submission or candidate selection changed. See [`live-kaggle-recheck-2026-11-30-1604utc.md`](live-kaggle-recheck-2026-11-30-1604utc.md).
