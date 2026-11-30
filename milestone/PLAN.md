@@ -1,5 +1,10 @@
 # Optimization plan
 
+## Latest authenticated leaderboard refresh — 2026-11-30 14:45 UTC
+
+- Public board: `7,115` rows; Accelra rank `2,119` at `0.18`; top `0.24` across `21` teams. Archive SHA-256: `e774bfca3df41f975b78c7db0535889787c50be47db6ae6181e94c4819c0d2b1`.
+- Five submissions remain `COMPLETE`, private scores blank. GPU `0.07h` and TPU `20.00h` remain. Keep V5 `58729936` and Patchsmith `58883031` selected; wait for private/final leaderboard after closure.
+
 ## Latest public-kernel follow-up — 2026-11-30
 
 - Allan Kipruto's new starter/evaluator notebook has no task-level output, submission ID, or score.
