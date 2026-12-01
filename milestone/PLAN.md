@@ -31,6 +31,12 @@
 - Audited all retained local summaries against the promotion gate: V5 `20/53` core and Patchsmith `10/18` holdout remain the complementary leaders.
 - No alternative has both a stronger paired result and an attributable Kaggle score. Keep the selected pair unchanged. Evidence: [`sources/local-candidate-matrix-2026-12-01.md`](../sources/local-candidate-matrix-2026-12-01.md).
 
+## Latest live recheck — 2026-12-01 17:00 UTC
+
+- Kaggle remains pre-closure: `7,172` teams, Accelra `2,131` at public `0.18`, top `0.24`, private scores blank.
+- Keep V5 `58729936` and Patchsmith `58883031`; leave the last upload slot unused pending a verified candidate.
+- Next action: query the private/final leaderboard after `2026-12-02 23:59 UTC`.
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
