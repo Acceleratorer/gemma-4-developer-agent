@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest authenticated leaderboard refresh — 2026-12-01 08:57 UTC
+
+- Public board: `7,153` rows; Accelra rank `2,130` at `0.18`; top `0.24`. Archive SHA-256: `1b22ec60e44d36f7dfd3404e385e2e71318a027f1e84228ef77b4efc667a0dec`.
+- Five submissions remain `COMPLETE`, private scores blank. GPU `0.07h` and TPU `20.00h` remain. Keep V5 `58729936` and Patchsmith `58883031` selected; do not spend the remaining slot on an unscored bundle.
+- Allan's rerun is conversion-only; Narenthira and Dheeraj produced unscored package outputs. Topics `763698` and `763529` add no organizer ruling. Details: [`sources/public-kernel-screen-2026-12-01.md`](../sources/public-kernel-screen-2026-12-01.md) and [`sources/public-discussion-followup-2026-12-01.md`](../sources/public-discussion-followup-2026-12-01.md).
+
 ## Latest authenticated leaderboard refresh — 2026-11-30 15:17 UTC
 
 - Public board: `7,117` rows; Accelra rank `2,121` at `0.18`; top `0.24` across `21` teams. Archive SHA-256: `336728b80c9c767c61f3cd12f6fd4faca4e5fe61f8de639820021146ff291d9b`.

@@ -1,5 +1,11 @@
 # Competition facts and sources
 
+## Latest authenticated leaderboard refresh — 2026-12-01 08:57 UTC
+
+The fresh public export contains `7,153` rows; Accelra is rank `2,130` at `0.18`, and the public top is `0.24`. The archive SHA-256 is `1b22ec60e44d36f7dfd3404e385e2e71318a027f1e84228ef77b4efc667a0dec`. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-12-01-0857utc.md`](live-kaggle-recheck-2026-12-01-0857utc.md).
+
+The newest code screen found only conversion-only or unscored package outputs from Allan Kipruto, Narenthira Balaji, and Dheeraj Piduru; none has an evaluator matrix or attributable submission ID. See [`public-kernel-screen-2026-12-01.md`](public-kernel-screen-2026-12-01.md). Discussion topics `763698` and `763529` add no organizer ruling that changes the final-selection policy; see [`public-discussion-followup-2026-12-01.md`](public-discussion-followup-2026-12-01.md). Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated leaderboard refresh — 2026-11-30 15:17 UTC
 
 The fresh public export contains `7,117` rows; Accelra is rank `2,121` at `0.18`, and the public top is `0.24` across `21` teams. The archive SHA-256 is `336728b80c9c767c61f3cd12f6fd4faca4e5fe61f8de639820021146ff291d9b`. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-11-30-1517utc.md`](live-kaggle-recheck-2026-11-30-1517utc.md).
