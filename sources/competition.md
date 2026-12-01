@@ -474,3 +474,7 @@ The same-time discussion/submission recheck found no organizer policy change, an
 ## Local candidate matrix — 2026-12-01 16:56 UTC
 
 The retained local summaries were audited as a single matrix. V5 leads the paired 53-task core (`20/53`), Patchsmith leads the paired disjoint holdout (`10/18`), and all alternatives lack a stronger paired result. See [`local-candidate-matrix-2026-12-01.md`](local-candidate-matrix-2026-12-01.md).
+
+## Latest live recheck — 2026-12-01 17:00 UTC
+
+Kaggle still reports `7,172` teams, Accelra rank `2,131` at public `0.18`, public top `0.24`, and five `COMPLETE` submissions with blank private scores. Keep V5 `58729936` and Patchsmith `58883031`; leave the final upload slot unused. Evidence: [`live-kaggle-recheck-2026-12-01-1700utc.md`](live-kaggle-recheck-2026-12-01-1700utc.md).
