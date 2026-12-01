@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest authenticated leaderboard refresh — 2026-12-01 09:36 UTC
+
+- Public board: `7,154` rows; Accelra rank `2,130` at `0.18`; top `0.24`. Archive SHA-256: `8d974f2332c21ad2689830b07323cc1f604645282fe16afb114d9861cfed11fa`.
+- Deadline remains `2026-12-02 23:59 UTC`. Five submissions remain `COMPLETE`, private scores blank; GPU `0.07h`, TPU `20.00h`. Keep V5 `58729936` and Patchsmith `58883031` selected.
+- No new score-bearing candidate or organizer ruling appeared. Do not spend the remaining slot on an unscored bundle. Details: [`sources/live-kaggle-recheck-2026-12-01-0936utc.md`](../sources/live-kaggle-recheck-2026-12-01-0936utc.md).
+
 ## Public top-source audit — 2026-12-01
 
 - The 21 public `0.24` teams do not yield a reproducible candidate bundle: Yike's score-bearing submission `56897294` timed out on download, and Idris's `57402375` returned `403 Forbidden`.
