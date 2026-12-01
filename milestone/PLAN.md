@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Public top-source audit — 2026-12-01
+
+- The 21 public `0.24` teams do not yield a reproducible candidate bundle: Yike's score-bearing submission `56897294` timed out on download, and Idris's `57402375` returned `403 Forbidden`.
+- No attributable public kernel/archive was found for those top rows. Do not copy private/unlinked artifacts or change the selected V5/Patchsmith pair from a leaderboard row alone.
+- Final/private leaderboard remains the authoritative result after `2026-12-02 23:59 UTC`. Details: [`sources/public-top-source-audit-2026-12-01.md`](../sources/public-top-source-audit-2026-12-01.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 08:57 UTC
 
 - Public board: `7,153` rows; Accelra rank `2,130` at `0.18`; top `0.24`. Archive SHA-256: `1b22ec60e44d36f7dfd3404e385e2e71318a027f1e84228ef77b4efc667a0dec`.
