@@ -7,6 +7,11 @@
 - Keep V5 `58729936` and Patchsmith `58883031`; query the private/final leaderboard after the deadline.
 - Evidence: [`sources/public-candidate-screen-2026-12-01-late.md`](../sources/public-candidate-screen-2026-12-01-late.md).
 
+## Local artifact cleanup — 2026-12-01
+
+- Removed ignored research/cache scratch trees after preserving the latest leaderboard export, competition inputs, selected-submission checks, staged runner inputs, and tracked evidence.
+- Historical `data/local/research/` references remain in older notes as provenance; they do not represent retained files. See [`sources/artifact-retention-2026-12-01.md`](../sources/artifact-retention-2026-12-01.md).
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
