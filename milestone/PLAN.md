@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest final-slot status — 2026-12-01 19:31 UTC
+
+- Submission `59216796` remains `PENDING` after a 120-second authenticated API poll; no public/private score is exposed.
+- Accelra is public rank `2,134` at `0.18`; the public leaderboard is frozen at `0.24` and final/private standings are unavailable.
+- Keep V5 `58729936` and Patchsmith `58883031` selected until the pending candidate completes. Evidence: [`sources/live-final-slot-recheck-2026-12-01-1931utc.md`](../sources/live-final-slot-recheck-2026-12-01-1931utc.md).
+
 ## Latest final-slot status — 2026-12-01 19:18 UTC
 
 - Submission `59216796` remains `PENDING`; no public/private score is exposed.
