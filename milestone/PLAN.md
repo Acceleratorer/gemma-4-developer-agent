@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest live CLI recheck — 2026-12-01 15:08 UTC
+
+- The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
+- GPU quota is `0.07h` and TPU quota is `20.00h`. Keep V5 `58729936` and Patchsmith `58883031`; preserve the remaining upload slot.
+- Next meaningful action: query the private/final leaderboard after the `2026-12-02 23:59 UTC` deadline.
+- Evidence: [`sources/live-kaggle-recheck-2026-12-01-1508utc.md`](../sources/live-kaggle-recheck-2026-12-01-1508utc.md).
+
 ## Latest fresh top-kernel screen — 2026-12-01
 
 - The six-entry follow-up screen found no score-bearing, attributable replacement candidate. Evidence was analysis-only, package-only, training/self-test-only, or a failed environment run.
