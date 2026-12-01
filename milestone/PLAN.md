@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest fresh top-kernel screen — 2026-12-01
+
+- The six-entry follow-up screen found no score-bearing, attributable replacement candidate. Evidence was analysis-only, package-only, training/self-test-only, or a failed environment run.
+- Keep V5 `58729936` and Patchsmith `58883031` selected. Preserve the remaining submission slot; do not submit a bundle without an official evaluator artifact or attributable score.
+- Evidence and package hashes: [`sources/public-candidate-screen-2026-12-01-top-followup.md`](../sources/public-candidate-screen-2026-12-01-top-followup.md).
+
 ## Latest public-candidate follow-up — 2026-12-01
 
 - Excluded Asterios's `0.36` notebook because its metadata points to the separate `generalist-gaming-agent` competition.
