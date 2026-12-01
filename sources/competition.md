@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest public-candidate follow-up — 2026-12-01
+
+The new `0.36` Asterios notebook is from the separate `generalist-gaming-agent` competition and is excluded. Lucifer's Gemma notebook is a score-noise audit: its V8 bundle has no model inference or paired run, and its 0.22/0.24 values are historical records rather than a new score-bearing candidate. The current leaderboard download has `7,164` rows; the public top is `0.24`, Accelra is rank `2,131` at `0.18`, and the archive SHA-256 is `9a9c9768f10393b3fc171286cbfebb8e73413c3ba7ab8111b46cd89cd05690c6`. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`public-candidate-screen-2026-12-01-followup.md`](public-candidate-screen-2026-12-01-followup.md).
+
 ## Latest authenticated recheck — 2026-12-01 14:07 UTC
 
 The authenticated `team-submissions` check identifies Omallo's public score-bearing submission `57053661` at `0.22` (submitted `2026-10-10 22:23:01 UTC`). Kaggle returns `403 Forbidden` when downloading that scored archive. Omallo's public paper-reproduction notebook has no competition or model source attached and no evaluator matrix, so the score cannot be mapped to the licensed E4B adapter or a reproducible ZIP. Keep V5 `58729936` and Patchsmith `58883031` selected; do not spend the remaining upload slot on this unverified lead. See [`live-kaggle-recheck-2026-12-01-1407utc.md`](live-kaggle-recheck-2026-12-01-1407utc.md) and [`public-model-omallo-audit-20261201.md`](public-model-omallo-audit-20261201.md).

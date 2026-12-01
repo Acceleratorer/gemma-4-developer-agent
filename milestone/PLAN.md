@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest public-candidate follow-up — 2026-12-01
+
+- Excluded Asterios's `0.36` notebook because its metadata points to the separate `generalist-gaming-agent` competition.
+- Audited Lucifer's Gemma same-bytes notebook: V8 has no inference and no paired runs; its 0.22/0.24 values are historical records, not a new score-bearing candidate.
+- The current public snapshot has 7,164 rows, top 0.24, and Accelra rank 2,131 at 0.18. Keep V5 `58729936` and Patchsmith `58883031` selected; no late upload is justified.
+- Evidence: [`sources/public-candidate-screen-2026-12-01-followup.md`](../sources/public-candidate-screen-2026-12-01-followup.md).
+
 ## Latest authenticated recheck — 2026-12-01 14:07 UTC
 
 - Omallo's public team record is now attributable to submission `57053661` at public `0.22`, submitted `2026-10-10 22:23:01 UTC`; Kaggle denies archive download with `403`, so no source-to-score hash link exists.
