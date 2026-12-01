@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest final-slot status — 2026-12-01 19:31 UTC
+
+The authenticated API poll for submission `59216796` timed out after 120 seconds while it remained `PENDING`; a direct check still shows no public or private score. Competition metadata reports `7,176` teams and Accelra public rank `2,134` at `0.18`. The leaderboard remains frozen at public top `0.24`, with no final/private standings exposed. Details: [`live-final-slot-recheck-2026-12-01-1931utc.md`](live-final-slot-recheck-2026-12-01-1931utc.md).
+
 ## Latest final-slot status — 2026-12-01 19:18 UTC
 
 Authenticated Kaggle checks still report submission `59216796` as `PENDING` with no public or private score. The competition reports `7,176` teams, Accelra at public rank `2,133` with score `0.18`, and a final deadline of `2026-12-02 23:59 UTC`. The leaderboard API returns a frozen public snapshot in both normal and public-override modes; no final/private ranking is exposed. Details: [`live-final-slot-recheck-2026-12-01-1918utc.md`](live-final-slot-recheck-2026-12-01-1918utc.md).
