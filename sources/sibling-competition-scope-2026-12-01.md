@@ -18,3 +18,7 @@ This report records sibling repository state without modifying those repositorie
 - No changes were made from this Gemma task.
 
 Other sibling Git repositories were clean at the same read-only scan. Review or discard the two listed worktrees separately before committing there.
+
+## Kaggle competition scope
+
+The authenticated `kaggle competitions list -s gemma-4-developer-agent` search also returned `gemma-4-developer-agent-paper` (deadline already passed, 1,359 teams). It is a separate competition and was not opened, downloaded, submitted to, or modified.
