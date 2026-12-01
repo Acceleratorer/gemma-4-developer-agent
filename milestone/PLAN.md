@@ -26,6 +26,11 @@
 
 - Discussion/submission recheck at the same time found no organizer ruling or policy change; five submissions remain `COMPLETE` with private scores blank. Continue waiting for closure.
 
+## Local candidate matrix — 2026-12-01 16:56 UTC
+
+- Audited all retained local summaries against the promotion gate: V5 `20/53` core and Patchsmith `10/18` holdout remain the complementary leaders.
+- No alternative has both a stronger paired result and an attributable Kaggle score. Keep the selected pair unchanged. Evidence: [`sources/local-candidate-matrix-2026-12-01.md`](../sources/local-candidate-matrix-2026-12-01.md).
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.

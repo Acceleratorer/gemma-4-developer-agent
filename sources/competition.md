@@ -470,3 +470,7 @@ Two newer Gemma-tagged notebooks were checked. Evgen Dvorkin's P33 run produced 
 Adil's new four-file package passed static checks but explicitly claims no Kaggle score. P.Priyadarshan's notebook is a CPU graph/source-layout experiment without a submission result. Submission archives for eight mapped public `0.24` rows all returned `403 Forbidden`, so none is source/hash attributable. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-top-archive-audit-2026-12-01-1632utc.md`](public-top-archive-audit-2026-12-01-1632utc.md).
 
 The same-time discussion/submission recheck found no organizer policy change, and all five submissions remain `COMPLETE` with private scores blank. See [`public-discussion-followup-2026-12-01.md`](public-discussion-followup-2026-12-01.md#authenticated-recheck--2026-12-01-1632-utc).
+
+## Local candidate matrix — 2026-12-01 16:56 UTC
+
+The retained local summaries were audited as a single matrix. V5 leads the paired 53-task core (`20/53`), Patchsmith leads the paired disjoint holdout (`10/18`), and all alternatives lack a stronger paired result. See [`local-candidate-matrix-2026-12-01.md`](local-candidate-matrix-2026-12-01.md).
