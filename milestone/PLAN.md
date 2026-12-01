@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest team-selection status — 2026-12-01 19:41 UTC
+
+- Kaggle's public-safe team-submissions endpoint reports active submission `58729936` (V5, public `0.18`) for Accelra team `17349154`.
+- Pending `59216796` is not currently selected; the API does not expose the second final-selection slot or a mutation endpoint.
+- Keep Patchsmith `58883031` as a locally selected fallback, but do not claim Kaggle has selected it. Evidence: [`sources/live-team-selection-recheck-2026-12-01-1941utc.md`](../sources/live-team-selection-recheck-2026-12-01-1941utc.md).
+
 ## Latest final-slot status — 2026-12-01 19:31 UTC
 
 - Submission `59216796` remains `PENDING` after a 120-second authenticated API poll; no public/private score is exposed.
