@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest authenticated leaderboard refresh — 2026-12-01 09:58 UTC
+
+- Public board: `7,161` rows; Accelra rank `2,131` at `0.18`; top `0.24`. Archive SHA-256: `4452d78a5c7a84b8952f5033b040579d3f93ab0ed5738456c720566d1183178f`.
+- Deadline remains `2026-12-02 23:59 UTC`. All five submissions are `COMPLETE`, private scores blank; keep V5 `58729936` and Patchsmith `58883031` selected.
+- Both paired kernels and the Evgen rerun are terminal; no new score-bearing candidate appeared. Do not spend the remaining upload slot on an unscored package. Details: [`sources/live-kaggle-recheck-2026-12-01-0958utc.md`](../sources/live-kaggle-recheck-2026-12-01-0958utc.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 09:36 UTC
 
 - Public board: `7,154` rows; Accelra rank `2,130` at `0.18`; top `0.24`. Archive SHA-256: `8d974f2332c21ad2689830b07323cc1f604645282fe16afb114d9861cfed11fa`.

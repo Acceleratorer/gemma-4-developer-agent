@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest authenticated leaderboard refresh — 2026-12-01 09:58 UTC
+
+The full public export contains `7,161` rows; Accelra is rank `2,131` at `0.18`, and the public top remains `0.24`. Archive SHA-256: `4452d78a5c7a84b8952f5033b040579d3f93ab0ed5738456c720566d1183178f`. The deadline remains `2026-12-02 23:59 UTC`; all five submissions remain `COMPLETE` with blank private scores. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-0958utc.md`](live-kaggle-recheck-2026-12-01-0958utc.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 09:36 UTC
 
 The public export now contains `7,154` rows; Accelra remains rank `2,130` at `0.18`, and the public top remains `0.24`. Archive SHA-256: `8d974f2332c21ad2689830b07323cc1f604645282fe16afb114d9861cfed11fa`. The deadline remains `2026-12-02 23:59 UTC`; all five submissions remain `COMPLETE` with blank private scores, and quota remains GPU `0.07h` / TPU `20.00h`. See [`live-kaggle-recheck-2026-12-01-0936utc.md`](live-kaggle-recheck-2026-12-01-0936utc.md). Keep V5 `58729936` and Patchsmith `58883031` selected.
