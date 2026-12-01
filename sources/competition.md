@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Public top-source audit — 2026-12-01
+
+The 21 public teams at `0.24` still do not expose a reusable, attributable bundle. Yike's score-bearing submission `56897294` timed out on archive retrieval; Idris's `57402375` returned HTTP `403 Forbidden`; code searches found no linked agent archive for either top row. See [`public-top-source-audit-2026-12-01.md`](public-top-source-audit-2026-12-01.md). Keep V5 `58729936` and Patchsmith `58883031` selected.
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 08:57 UTC
 
 The fresh public export contains `7,153` rows; Accelra is rank `2,130` at `0.18`, and the public top is `0.24`. The archive SHA-256 is `1b22ec60e44d36f7dfd3404e385e2e71318a027f1e84228ef77b4efc667a0dec`. All five submissions remain `COMPLETE` with blank private scores. GPU quota is `0.07h` and TPU quota is `20.00h`; no upload or selection change is justified. See [`live-kaggle-recheck-2026-12-01-0857utc.md`](live-kaggle-recheck-2026-12-01-0857utc.md).
