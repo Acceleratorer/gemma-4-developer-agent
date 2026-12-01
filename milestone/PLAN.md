@@ -1,5 +1,18 @@
 # Optimization plan
 
+## Latest final-slot status — 2026-12-01 17:55 UTC
+
+- Submission `59216796` remains `PENDING`; Kaggle exposes no public/private score yet.
+- The public top remains `0.24`; daily allowance is exhausted, so no further upload is possible today.
+- Keep V5 `58729936` and Patchsmith `58883031` selected until the hash-matched candidate completes. Evidence: [`sources/live-final-slot-recheck-2026-12-01-1755utc.md`](../sources/live-final-slot-recheck-2026-12-01-1755utc.md).
+
+## Latest final-slot submission — 2026-12-01 17:33 UTC
+
+- Hash-matched public 0.24 fork packaged and submitted as Kaggle ref `59216796`; status `PENDING`, archive hash `205a677fdcbd122f50ac3138b1cda0403aeb625453c93edf4c53b7b691926186`.
+- Kaggle blocked a new public competition notebook before closure, so the package ran from a private CPU notebook with the competition source attached.
+- Keep V5 `58729936` and Patchsmith `58883031` selected until the candidate score is exposed.
+- Evidence: [`sources/public-024-final-submission-2026-12-01.md`](../sources/public-024-final-submission-2026-12-01.md).
+
 ## Latest late public candidate screen — 2026-12-01
 
 - The newest relevant code entries produced no score-bearing, attributable 31B replacement. CPU package builders, historical analysis, and the E4B/4B build block are not comparable to the selected pair.

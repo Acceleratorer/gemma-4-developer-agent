@@ -1,5 +1,13 @@
 # Competition facts and sources
 
+## Latest final-slot status — 2026-12-01 17:55 UTC
+
+Authenticated Kaggle CLI still reports submission `59216796` as `PENDING`, with no public or private score. The public top remains `0.24`; no further upload is possible today. Keep V5 `58729936` and Patchsmith `58883031` selected until the candidate completes. Details: [`live-final-slot-recheck-2026-12-01-1755utc.md`](live-final-slot-recheck-2026-12-01-1755utc.md).
+
+## Latest final-slot submission — 2026-12-01 17:33 UTC
+
+The public fork `shipship/gemma-4-baseline-lb-0-24-fork` was hash-matched to the historical Hanh/Hong 0.24 recipe and packaged in a private CPU notebook because Kaggle blocks new public competition notebooks before closure. Submission `59216796` was accepted and is `PENDING`; its valid four-file archive hash is `205a677fdcbd122f50ac3138b1cda0403aeb625453c93edf4c53b7b691926186`. Keep V5 `58729936` and Patchsmith `58883031` selected until this candidate receives a score. Full provenance: [`sources/public-024-final-submission-2026-12-01.md`](public-024-final-submission-2026-12-01.md).
+
 ## Latest late public candidate screen — 2026-12-01
 
 The newest relevant code entries remain package-only, historical analysis, an E4B/4B non-comparable run, or CPU conversion output. No official evaluator matrix, attributable submission ID, or reusable `0.24` archive appeared. The short-contract local holdout signal is promising but lacks the paired core result required for promotion. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-candidate-screen-2026-12-01-late.md`](public-candidate-screen-2026-12-01-late.md).
