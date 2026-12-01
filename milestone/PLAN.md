@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest late public candidate screen — 2026-12-01
+
+- The newest relevant code entries produced no score-bearing, attributable 31B replacement. CPU package builders, historical analysis, and the E4B/4B build block are not comparable to the selected pair.
+- Short-contract remains `11/18` on the fixed holdout, but it has no paired 53-task core result. Do not spend the final upload slot on that unpaired signal.
+- Keep V5 `58729936` and Patchsmith `58883031`; query the private/final leaderboard after the deadline.
+- Evidence: [`sources/public-candidate-screen-2026-12-01-late.md`](../sources/public-candidate-screen-2026-12-01-late.md).
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
