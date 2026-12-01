@@ -460,3 +460,7 @@ At 13:28 UTC, Kaggle CLI reported GPU quota at **29.96/30.00h used** (**0.04h re
 ## Latest live recheck — 2026-12-01 15:48 UTC
 
 The authenticated competition recheck reports `7,171` teams, Accelra rank `2,131` at public score `0.18`, and public top `0.24` across `21` teams. All five submissions are `COMPLETE` with private scores blank. The fresh export SHA-256 is `6accb6af6823405e1d4d063a442513ae627fca1f8109deff95897b471754c011`. The newest code entry is unrelated OCR/image work; no attributable score-bearing Gemma replacement appeared. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-1548utc.md`](live-kaggle-recheck-2026-12-01-1548utc.md).
+
+## Late code screen — 2026-12-01 16:21 UTC
+
+Two newer Gemma-tagged notebooks were checked. Evgen Dvorkin's P33 run produced only a 9-file package and conversion log; Allan Kipruto's run is a LoRA training tutorial with no available output or score. Neither has an attributable evaluator matrix or submission ID. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-candidate-screen-2026-12-01-1621utc.md`](public-candidate-screen-2026-12-01-1621utc.md).
