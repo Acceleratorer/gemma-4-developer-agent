@@ -464,3 +464,7 @@ The authenticated competition recheck reports `7,171` teams, Accelra rank `2,131
 ## Late code screen — 2026-12-01 16:21 UTC
 
 Two newer Gemma-tagged notebooks were checked. Evgen Dvorkin's P33 run produced only a 9-file package and conversion log; Allan Kipruto's run is a LoRA training tutorial with no available output or score. Neither has an attributable evaluator matrix or submission ID. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-candidate-screen-2026-12-01-1621utc.md`](public-candidate-screen-2026-12-01-1621utc.md).
+
+## Top archive audit — 2026-12-01 16:32 UTC
+
+Adil's new four-file package passed static checks but explicitly claims no Kaggle score. P.Priyadarshan's notebook is a CPU graph/source-layout experiment without a submission result. Submission archives for eight mapped public `0.24` rows all returned `403 Forbidden`, so none is source/hash attributable. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-top-archive-audit-2026-12-01-1632utc.md`](public-top-archive-audit-2026-12-01-1632utc.md).
