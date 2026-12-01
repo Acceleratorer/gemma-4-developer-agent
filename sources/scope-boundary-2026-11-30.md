@@ -34,3 +34,7 @@ The read-only Git/status check also found pre-existing changes outside Gemma: `S
 ## Gemma cleanup performed
 
 Only Gemma-local scratch was removed: `.pytest_cache`, the aborted short-contract probe directory, empty output pulls, and an accidentally imported `exp-104` source audit. Tracked evidence, the official leaderboard archive, package sources, tests, and selected submissions were preserved.
+
+## Retention manifest — 2026-12-01
+
+The later cleanup removed only ignored scratch/cache trees and preserved the competition inputs, selected submission checks, latest leaderboard export, staged runner inputs, and tracked evidence. Historical notes may still mention deleted `data/local/research/` paths for provenance; see [`artifact-retention-2026-12-01.md`](artifact-retention-2026-12-01.md) for the exact retained categories and cleanup list.
