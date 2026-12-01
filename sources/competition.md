@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest authenticated recheck — 2026-12-01 14:07 UTC
+
+The authenticated `team-submissions` check identifies Omallo's public score-bearing submission `57053661` at `0.22` (submitted `2026-10-10 22:23:01 UTC`). Kaggle returns `403 Forbidden` when downloading that scored archive. Omallo's public paper-reproduction notebook has no competition or model source attached and no evaluator matrix, so the score cannot be mapped to the licensed E4B adapter or a reproducible ZIP. Keep V5 `58729936` and Patchsmith `58883031` selected; do not spend the remaining upload slot on this unverified lead. See [`live-kaggle-recheck-2026-12-01-1407utc.md`](live-kaggle-recheck-2026-12-01-1407utc.md) and [`public-model-omallo-audit-20261201.md`](public-model-omallo-audit-20261201.md).
+
 ## Latest authenticated recheck — 2026-12-01 13:45 UTC
 
 The leaderboard still has `7,163` rows; Accelra is rank `2,131` at `0.18`, and the public top is `0.24`. All five submissions are `COMPLETE` with private scores blank. The latest model audit of Omallo's licensed E4B adapter found no attributable competition submission or evaluator result, and the existing local E4B run is `0/9`; keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-1345utc.md`](live-kaggle-recheck-2026-12-01-1345utc.md) and [`public-model-omallo-audit-20261201.md`](public-model-omallo-audit-20261201.md).

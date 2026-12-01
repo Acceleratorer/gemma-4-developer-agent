@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest authenticated recheck — 2026-12-01 14:07 UTC
+
+- Omallo's public team record is now attributable to submission `57053661` at public `0.22`, submitted `2026-10-10 22:23:01 UTC`; Kaggle denies archive download with `403`, so no source-to-score hash link exists.
+- The Omallo notebook is paper-only (`competition_sources=[]`, `model_sources=[]`) and has no competition evaluator matrix. Keep the lead marked unverified.
+- Keep V5 `58729936` and Patchsmith `58883031` selected. Do not spend the remaining upload slot on the unpaired Omallo adapter. Recheck the private/final leaderboard after `2026-12-02 23:59 UTC`.
+- Evidence: [`sources/live-kaggle-recheck-2026-12-01-1407utc.md`](../sources/live-kaggle-recheck-2026-12-01-1407utc.md) and [`sources/public-model-omallo-audit-20261201.md`](../sources/public-model-omallo-audit-20261201.md).
+
 ## Latest authenticated recheck — 2026-12-01 13:45 UTC
 
 - The public board remains `7,163` rows; Accelra is rank `2,131` at `0.18`, and the public top is `0.24`.
