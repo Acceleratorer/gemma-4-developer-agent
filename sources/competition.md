@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest fresh top-kernel screen — 2026-12-01
+
+The follow-up screen of six public entries found only analysis, score-noise, package, training, self-test, or failed-run evidence. No entry has an official evaluator matrix or an attributable submission ID, so none can replace the selected V5 `58729936` and Patchsmith `58883031` pair. Details and hashes are in [`public-candidate-screen-2026-12-01-top-followup.md`](public-candidate-screen-2026-12-01-top-followup.md).
+
 ## Latest public-candidate follow-up — 2026-12-01
 
 The new `0.36` Asterios notebook is from the separate `generalist-gaming-agent` competition and is excluded. Lucifer's Gemma notebook is a score-noise audit: its V8 bundle has no model inference or paired run, and its 0.22/0.24 values are historical records rather than a new score-bearing candidate. The current leaderboard download has `7,164` rows; the public top is `0.24`, Accelra is rank `2,131` at `0.18`, and the archive SHA-256 is `9a9c9768f10393b3fc171286cbfebb8e73413c3ba7ab8111b46cd89cd05690c6`. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`public-candidate-screen-2026-12-01-followup.md`](public-candidate-screen-2026-12-01-followup.md).
