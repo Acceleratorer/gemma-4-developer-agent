@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest late public candidate screen — 2026-12-01
+
+The newest relevant code entries remain package-only, historical analysis, an E4B/4B non-comparable run, or CPU conversion output. No official evaluator matrix, attributable submission ID, or reusable `0.24` archive appeared. The short-contract local holdout signal is promising but lacks the paired core result required for promotion. Keep V5 `58729936` and Patchsmith `58883031` selected. Details: [`public-candidate-screen-2026-12-01-late.md`](public-candidate-screen-2026-12-01-late.md).
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 The authenticated CLI now reports `7,167` teams and Accelra rank `2,131`; the leaderboard top remains `0.24`. All five submissions are `COMPLETE` with private scores blank, and quota is GPU `0.07h` / TPU `20.00h`. Keep V5 `58729936` and Patchsmith `58883031` selected; no replacement candidate is score-bearing and attributable. See [`live-kaggle-recheck-2026-12-01-1508utc.md`](live-kaggle-recheck-2026-12-01-1508utc.md).
