@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest authenticated leaderboard refresh — 2026-12-01 13:26 UTC
+
+- Public board: `7,163` rows; Accelra rank `2,131` at `0.18`; top `0.24`. Archive SHA-256: `a31f612db71131ac9fbd4691627df36f79272cd93408123bd536504b29cb66df`.
+- All five submissions remain `COMPLETE`, private scores blank; GPU `0.07h`, TPU `20.00h`. Keep V5 `58729936` and Patchsmith `58883031` selected.
+- The paired core, holdout, and Evgen kernels are terminal; no score-bearing replacement candidate appeared. Details: [`sources/live-kaggle-recheck-2026-12-01-1326utc.md`](../sources/live-kaggle-recheck-2026-12-01-1326utc.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 09:58 UTC
 
 - Public board: `7,161` rows; Accelra rank `2,131` at `0.18`; top `0.24`. Archive SHA-256: `4452d78a5c7a84b8952f5033b040579d3f93ab0ed5738456c720566d1183178f`.
