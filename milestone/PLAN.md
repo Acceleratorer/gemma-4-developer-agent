@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest final-slot status — 2026-12-01 18:51 UTC
+
+- Submission `59216796` remains `PENDING`; Kaggle exposes no public/private score.
+- The public board reports `7,175` teams, Accelra rank `2,133` at `0.18`, and public top `0.24`.
+- Keep V5 `58729936` and Patchsmith `58883031` selected until the pending candidate completes. Evidence: [`sources/live-final-slot-recheck-2026-12-01-1851utc.md`](../sources/live-final-slot-recheck-2026-12-01-1851utc.md).
+
 ## Latest final-slot status — 2026-12-01 17:55 UTC
 
 - Submission `59216796` remains `PENDING`; Kaggle exposes no public/private score yet.
