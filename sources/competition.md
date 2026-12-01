@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest authenticated recheck — 2026-12-01 13:45 UTC
+
+The leaderboard still has `7,163` rows; Accelra is rank `2,131` at `0.18`, and the public top is `0.24`. All five submissions are `COMPLETE` with private scores blank. The latest model audit of Omallo's licensed E4B adapter found no attributable competition submission or evaluator result, and the existing local E4B run is `0/9`; keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-1345utc.md`](live-kaggle-recheck-2026-12-01-1345utc.md) and [`public-model-omallo-audit-20261201.md`](public-model-omallo-audit-20261201.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 13:26 UTC
 
 The full public export contains `7,163` rows; Accelra is rank `2,131` at `0.18`, and the public top remains `0.24`. Archive SHA-256: `a31f612db71131ac9fbd4691627df36f79272cd93408123bd536504b29cb66df`. All five submissions remain `COMPLETE` with blank private scores; quota is GPU `0.07h` / TPU `20.00h`, refreshing at `2026-12-05 00:00 UTC`. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-1326utc.md`](live-kaggle-recheck-2026-12-01-1326utc.md).
