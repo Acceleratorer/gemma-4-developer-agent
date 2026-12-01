@@ -24,6 +24,8 @@
 - Eight mapped public `0.24` submission archives returned `403 Forbidden`; no reproducible source/hash link exists.
 - Keep V5 `58729936` and Patchsmith `58883031`; do not use the final upload slot speculatively. Evidence: [`sources/public-top-archive-audit-2026-12-01-1632utc.md`](../sources/public-top-archive-audit-2026-12-01-1632utc.md).
 
+- Discussion/submission recheck at the same time found no organizer ruling or policy change; five submissions remain `COMPLETE` with private scores blank. Continue waiting for closure.
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
