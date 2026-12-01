@@ -1,5 +1,12 @@
 # Optimization plan
 
+## Latest authenticated recheck — 2026-12-01 13:45 UTC
+
+- The public board remains `7,163` rows; Accelra is rank `2,131` at `0.18`, and the public top is `0.24`.
+- All five submissions are `COMPLETE` with private scores blank. The licensed Omallo E4B adapter has no attributable competition score; the existing local E4B run is `0/9`.
+- Keep V5 `58729936` and Patchsmith `58883031` selected. Do not spend the remaining upload slot on an unpaired candidate. Recheck the private/final leaderboard after `2026-12-02 23:59 UTC`.
+- Evidence: [`sources/live-kaggle-recheck-2026-12-01-1345utc.md`](../sources/live-kaggle-recheck-2026-12-01-1345utc.md) and [`sources/public-model-omallo-audit-20261201.md`](../sources/public-model-omallo-audit-20261201.md).
+
 ## Latest authenticated leaderboard refresh — 2026-12-01 13:26 UTC
 
 - Public board: `7,163` rows; Accelra rank `2,131` at `0.18`; top `0.24`. Archive SHA-256: `a31f612db71131ac9fbd4691627df36f79272cd93408123bd536504b29cb66df`.
