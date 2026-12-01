@@ -18,6 +18,12 @@
 - Allan's new notebook is a LoRA training tutorial; its output was unavailable and had no score or submission ID.
 - Keep V5 `58729936` and Patchsmith `58883031`; no final-slot upload is justified. Evidence: [`sources/public-candidate-screen-2026-12-01-1621utc.md`](../sources/public-candidate-screen-2026-12-01-1621utc.md).
 
+## Top archive audit — 2026-12-01 16:32 UTC
+
+- Adil's package passed 33/33 static checks but has no official compilation, runtime, or Kaggle score.
+- Eight mapped public `0.24` submission archives returned `403 Forbidden`; no reproducible source/hash link exists.
+- Keep V5 `58729936` and Patchsmith `58883031`; do not use the final upload slot speculatively. Evidence: [`sources/public-top-archive-audit-2026-12-01-1632utc.md`](../sources/public-top-archive-audit-2026-12-01-1632utc.md).
+
 ## Latest live CLI recheck — 2026-12-01 15:08 UTC
 
 - The board remains top `0.24`, Accelra rank `2,131`, with `7,167` teams. All five submissions are `COMPLETE`; private scores are blank.
