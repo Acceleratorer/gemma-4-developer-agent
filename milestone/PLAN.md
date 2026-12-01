@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest final-slot status — 2026-12-01 19:18 UTC
+
+- Submission `59216796` remains `PENDING`; no public/private score is exposed.
+- The public export has `7,176` rows and top `0.24`; the leaderboard API is frozen and does not expose final/private standings.
+- Keep V5 `58729936` and Patchsmith `58883031` selected until the pending candidate completes. Evidence: [`sources/live-final-slot-recheck-2026-12-01-1918utc.md`](../sources/live-final-slot-recheck-2026-12-01-1918utc.md).
+
 ## Latest final-slot status — 2026-12-01 18:51 UTC
 
 - Submission `59216796` remains `PENDING`; Kaggle exposes no public/private score.
