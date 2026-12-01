@@ -356,3 +356,9 @@ The API-shape pilot is an optional low-priority probe after these comparisons. I
 - Active evaluation sets and scoring conventions: [`evals/README.md`](../evals/README.md).
 - Prompt workflow findings: [`evals/prompt-test-loop-audit.md`](../evals/prompt-test-loop-audit.md).
 - Deferred transfer study: [`sources/validation-dataset-compatibility-2026-11-23.md`](../sources/validation-dataset-compatibility-2026-11-23.md).
+
+## Latest live recheck — 2026-12-01 15:48 UTC
+
+- Authenticated Kaggle state: `7,171` teams, Accelra rank `2,131` at public `0.18`, public top `0.24` across `21` teams, and all five submissions `COMPLETE` with private scores blank.
+- The fresh export has SHA-256 `6accb6af6823405e1d4d063a442513ae627fca1f8109deff95897b471754c011`; the code/model screen found no score-bearing attributable replacement.
+- Keep V5 `58729936` and Patchsmith `58883031`; query the private/final leaderboard after the deadline. Evidence: [`sources/live-kaggle-recheck-2026-12-01-1548utc.md`](../sources/live-kaggle-recheck-2026-12-01-1548utc.md).

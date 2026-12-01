@@ -456,3 +456,7 @@ At 13:28 UTC, Kaggle CLI reported GPU quota at **29.96/30.00h used** (**0.04h re
 - Test and runner-config edits are removed before verification, so use tests as read-only requirements and patch product source.
 - The local harness supports `max_tool_calls`, `max_time_minutes`, `max_turns`, and command timeout settings under `eval_config.yaml`.
 - The dataset and README can lag discussion updates. Re-check the current competition page/discussion before locking model support or scorer assumptions.
+
+## Latest live recheck — 2026-12-01 15:48 UTC
+
+The authenticated competition recheck reports `7,171` teams, Accelra rank `2,131` at public score `0.18`, and public top `0.24` across `21` teams. All five submissions are `COMPLETE` with private scores blank. The fresh export SHA-256 is `6accb6af6823405e1d4d063a442513ae627fca1f8109deff95897b471754c011`. The newest code entry is unrelated OCR/image work; no attributable score-bearing Gemma replacement appeared. Keep V5 `58729936` and Patchsmith `58883031` selected. See [`live-kaggle-recheck-2026-12-01-1548utc.md`](live-kaggle-recheck-2026-12-01-1548utc.md).
