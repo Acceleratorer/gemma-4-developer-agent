@@ -1,5 +1,9 @@
 # Competition facts and sources
 
+## Latest final-slot status — 2026-12-01 18:51 UTC
+
+Authenticated Kaggle CLI still reports submission `59216796` as `PENDING` with no public or private score. The competition reports `7,175` teams, Accelra at public rank `2,133` with score `0.18`, and a public top of `0.24`. The final deadline remains `2026-12-02 23:59 UTC`. Details: [`live-final-slot-recheck-2026-12-01-1851utc.md`](live-final-slot-recheck-2026-12-01-1851utc.md).
+
 ## Latest final-slot status — 2026-12-01 17:55 UTC
 
 Authenticated Kaggle CLI still reports submission `59216796` as `PENDING`, with no public or private score. The public top remains `0.24`; no further upload is possible today. Keep V5 `58729936` and Patchsmith `58883031` selected until the candidate completes. Details: [`live-final-slot-recheck-2026-12-01-1755utc.md`](live-final-slot-recheck-2026-12-01-1755utc.md).
