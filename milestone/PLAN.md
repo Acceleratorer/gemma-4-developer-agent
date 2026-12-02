@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest final-slot status — 2026-12-02 06:11 UTC
+
+- Submission `59216796` is still `PENDING`; no public/private score is exposed.
+- Selected IDs remain `58883031` (Patchsmith) and `58729936` (Budget-Fit V5); no new upload or candidate change was made.
+- The public leaderboard top remains `0.24`, and no final/private leaderboard is exposed. Evidence: [`sources/live-final-slot-recheck-2026-12-02-0611utc.md`](../sources/live-final-slot-recheck-2026-12-02-0611utc.md).
+
 ## Latest team-selection status — 2026-12-01 19:41 UTC
 
 - Kaggle's public-safe team-submissions endpoint reports active submission `58729936` (V5, public `0.18`) for Accelra team `17349154`.
