@@ -1,5 +1,13 @@
 # Optimization plan
 
+## Latest live recheck — 2026-12-02 13:15 UTC
+
+- Submission `59216796` remains `PENDING`; no score is exposed.
+- Selected pair remains `58883031` and `58729936`; public metadata reports `7,222` teams and Accelra rank `2,143` at public score `0.18`.
+- The fresh public export has 7,221 rows and top `0.24`; discussion has no organizer ruling that changes pending-selection handling.
+- No upload or candidate change was made. Evidence: [`sources/live-final-slot-recheck-2026-12-02-1315utc.md`](../sources/live-final-slot-recheck-2026-12-02-1315utc.md).
+
+
 ## Latest live recheck — 2026-12-02 13:03 UTC
 
 - Submission `59216796` remains `PENDING`; no score is exposed.

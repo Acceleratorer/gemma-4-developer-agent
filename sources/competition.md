@@ -1,5 +1,10 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-12-02 13:15 UTC
+
+Submission `59216796` remains `PENDING` with no public/private score. Kaggle reports `7,222` teams and Accelra rank `2,143` at public score `0.18`; selected IDs `58883031` and `58729936` remain unchanged, and the active public team submission is `58729936`. The fresh public export has 7,221 rows, top score `0.24`, and SHA-256 `d14dde9e3cb2d4e1224c01b6d015cc63a57d72c1ede8bba314e40caec818676`. Recent discussion comments report queue delays but no organizer ruling that makes pending submissions selectable. No upload or candidate change was made. Evidence: [`live-final-slot-recheck-2026-12-02-1315utc.md`](live-final-slot-recheck-2026-12-02-1315utc.md).
+
+
 ## Latest live recheck — 2026-12-02 13:03 UTC
 
 Submission `59216796` remains `PENDING` with no public/private score. Kaggle reports `7,221` teams and Accelra rank `2,143`; selected IDs `58883031` and `58729936` remain unchanged, and the active public team submission is `58729936`. No new upload or candidate change was made. Evidence: [`live-final-slot-recheck-2026-12-02-1303utc.md`](live-final-slot-recheck-2026-12-02-1303utc.md).
