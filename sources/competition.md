@@ -1,5 +1,10 @@
 # Competition facts and sources
 
+## Latest live recheck — 2026-12-02 13:03 UTC
+
+Submission `59216796` remains `PENDING` with no public/private score. Kaggle reports `7,221` teams and Accelra rank `2,143`; selected IDs `58883031` and `58729936` remain unchanged, and the active public team submission is `58729936`. No new upload or candidate change was made. Evidence: [`live-final-slot-recheck-2026-12-02-1303utc.md`](live-final-slot-recheck-2026-12-02-1303utc.md).
+
+
 ## Latest fresh candidate screen — 2026-12-02 12:51 UTC
 
 The newest Gemma competition kernels were screened with authenticated Kaggle CLI output. The six entries were conversion-only, failed execution, static package verification, or an unverified runtime; none supplied an attributable official evaluator matrix or score. Keep V5 `58729936` and Patchsmith `58883031` selected, and do not spend the remaining upload allowance on an unscored package. Evidence: [`public-candidate-screen-2026-12-02-1251utc.md`](public-candidate-screen-2026-12-02-1251utc.md).
