@@ -1,5 +1,11 @@
 # Optimization plan
 
+## Latest fresh candidate screen — 2026-12-02 12:51 UTC
+
+- Six newly listed Gemma kernels were checked. None has an attributable official score/evaluator matrix; package-only, failed, and static-verification outputs remain unpromotable.
+- Keep V5 `58729936` and Patchsmith `58883031`; preserve the remaining upload allowance for a scored candidate. Evidence: [`sources/public-candidate-screen-2026-12-02-1251utc.md`](../sources/public-candidate-screen-2026-12-02-1251utc.md).
+
+
 ## Latest final-slot status — 2026-12-02 06:11 UTC
 
 - Submission `59216796` is still `PENDING`; no public/private score is exposed.
