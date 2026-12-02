@@ -1,5 +1,10 @@
 # Competition facts and sources
 
+## Latest fresh candidate screen — 2026-12-02 12:51 UTC
+
+The newest Gemma competition kernels were screened with authenticated Kaggle CLI output. The six entries were conversion-only, failed execution, static package verification, or an unverified runtime; none supplied an attributable official evaluator matrix or score. Keep V5 `58729936` and Patchsmith `58883031` selected, and do not spend the remaining upload allowance on an unscored package. Evidence: [`public-candidate-screen-2026-12-02-1251utc.md`](public-candidate-screen-2026-12-02-1251utc.md).
+
+
 ## Latest final-slot status — 2026-12-02 06:11 UTC
 
 Authenticated Kaggle checks still report submission `59216796` as `PENDING` with no public or private score. The selected final submissions remain `58883031` (Patchsmith, public `0.17`) and `58729936` (Budget-Fit V5, public `0.18`); the public-safe team endpoint exposes `58729936` as Accelra's active public submission. The public leaderboard top remains `0.24`, and no final/private leaderboard is exposed. No new upload or candidate change was made. Evidence: [`live-final-slot-recheck-2026-12-02-0611utc.md`](live-final-slot-recheck-2026-12-02-0611utc.md).
