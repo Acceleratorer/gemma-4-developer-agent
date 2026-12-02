@@ -1,3 +1,11 @@
+## Latest live recheck — 2026-12-02 14:25 UTC
+
+- Submission `59216796` is still `PENDING` with no public/private score.
+- The public top is `0.25` from Yurnero; its archive is inaccessible with HTTP 403, so it is not a reproducible promotion candidate.
+- GPU quota is exhausted (`0.00h` remaining). TPU remains available but is not a comparable official evaluator path.
+- Keep selected submissions `58729936` and `58883031` until the pending candidate scores; query the final/private leaderboard after closure.
+- Evidence: [../sources/live-final-slot-recheck-2026-12-02-1425utc.md](../sources/live-final-slot-recheck-2026-12-02-1425utc.md).
+
 # Optimization plan
 
 ## Latest live recheck — 2026-12-02 13:15 UTC

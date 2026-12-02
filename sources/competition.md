@@ -1,3 +1,7 @@
+## Latest live recheck — 2026-12-02 14:25 UTC
+
+Submission `59216796` remains `PENDING` with no public/private score. Kaggle reports `7,224` teams and Accelra rank `2,144` at public score `0.18`. The public leaderboard top is now `0.25` (Yurnero, team `16948405`, submission `59220551`); Kaggle returns HTTP 403 for that archive, so no reproducible candidate was found. GPU quota is `0.00h` and TPU quota `20.00h`; TPU is not a comparable official evaluator path. Keep V5 `58729936` and Patchsmith `58883031` selected while the pending candidate is unscored. Evidence: [live-final-slot-recheck-2026-12-02-1425utc.md](live-final-slot-recheck-2026-12-02-1425utc.md).
+
 # Competition facts and sources
 
 ## Latest live recheck — 2026-12-02 13:15 UTC
