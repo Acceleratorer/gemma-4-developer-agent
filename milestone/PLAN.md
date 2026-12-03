@@ -1,3 +1,10 @@
+## Final leaderboard result — 2026-12-03 09:12 UTC
+
+- Submission `59216796` is `COMPLETE` with a runtime-limit error and no score.
+- The terminal authenticated leaderboard view places Yurnero first at `0.34`; the next displayed score is `0.22`.
+- Kaggle reports `7,238` teams and Accelra rank `2,572`; rank 1 was not achieved.
+- Scored selected submissions ended at `58729936` (`0.18` public / `0.15` private) and `58883031` (`0.17` public / `0.15` private).
+- Evidence: [`final-leaderboard-recheck-2026-12-03.md`](../sources/final-leaderboard-recheck-2026-12-03.md).
 ## Latest live recheck — 2026-12-02 14:25 UTC
 
 - Submission `59216796` is still `PENDING` with no public/private score.
