@@ -1,3 +1,6 @@
+## Post-closure top-1 audit — 2026-12-04
+
+The final board is closed at deadline `2026-12-02 23:59 UTC`: Kaggle reports `7,238` teams, Accelra rank `2,572`, and Yurnero first at `0.34`. The winner's public submission archive remains inaccessible (HTTP 403), so no winner bundle was copied. A prompt-only candidate guard update was prepared for a future scoreable evaluation; it has no Kaggle score yet. Evidence: [`post-closure-top1-audit-2026-12-04.md`](post-closure-top1-audit-2026-12-04.md).
 ## Final leaderboard result — 2026-12-03 09:12 UTC
 
 - Submission `59216796` is `COMPLETE` with a runtime-limit error and no score.

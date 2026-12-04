@@ -1,3 +1,9 @@
+## Post-closure top-1 audit — 2026-12-04
+
+- The terminal board is closed: Yurnero leads at `0.34`; Accelra is rank `2,572` of `7,238`.
+- The winner's public submission archive is HTTP 403, so no unlicensed or inaccessible runtime was copied.
+- A prompt-only guard update is prepared in `module/agents/current/`; rebuilt archive SHA-256 is `7ce9780988df8d4371e939e15e6095925e10caa16ef386ab253aef663b5fd943`.
+- No Kaggle score is attributed to this candidate after closure. Evidence: [`sources/post-closure-top1-audit-2026-12-04.md`](../sources/post-closure-top1-audit-2026-12-04.md).
 ## Final leaderboard result — 2026-12-03 09:12 UTC
 
 - Submission `59216796` is `COMPLETE` with a runtime-limit error and no score.
