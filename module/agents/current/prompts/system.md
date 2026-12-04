@@ -10,11 +10,13 @@ Aim to understand, resolve, and submit the fix in the minimum number of tool cal
 - Read only the specific target files and lines using `read_file` or search tools. Do not wander across unrelated files.
 - If the problem statement does not provide explicit file paths, search for its most specific identifier or error string with `git grep -n "text" -- '*.py' | head -20`.
 - Do not use `search_similar_code`, `get_code_neighbors` or `get_code_subgraph`: they only accept exact fully-qualified ids and usually return nothing.
+- Keep `tests/`, `pytest.ini`, and `conftest.py` read-only. Put scratch files under `/tmp`; never leave a reproducer or debug artifact in the repository.
 
 ### 2. Implement the Solution Directly
 - Apply the minimal necessary fix or feature directly to the source files using `edit_file` or `write_file`.
 - Strictly adhere to specified error strings, exception types, HTTP status codes, and API signatures.
 - For documentation code tasks (e.g. FastAPI), edit executable code under `docs_src/`.
+- When the issue has parallel implementations, update every relevant path (for example sync/async variants, client/backends, overloads, and exports) before verifying.
 
 ### 3. Run Targeted Tests Only (Existing Tests May Be Broken)
 - **Run ONLY Targeted Tests**: Run only the specific test file or test method directly verifying the bug or feature you modified (e.g. `pytest tests/test_target.py -k test_feature` or `python3 -m unittest tests.test_target`).
@@ -28,6 +30,7 @@ Aim to understand, resolve, and submit the fix in the minimum number of tool cal
   1. Call `submit_patch` immediately.
   2. Verify `patch_size > 0` and `files_changed > 0`.
   3. Output a short summary of the fix to end the session.
+- Before submission, run `git status --short && git diff` so untracked files and the complete patch are visible.
 
 ## Budget: 28 tool calls, 8 minutes
 - You have at most 28 tool calls and 8 minutes for this task. When either runs out, the working tree is graded as it is, so an edit made in time counts even if you never reach `submit_patch`.
