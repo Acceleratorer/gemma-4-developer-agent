@@ -1,3 +1,7 @@
+## Post-closure integrity review — 2026-12-05
+
+Authenticated Kaggle checks still show the terminal leaderboard with Yurnero first at `0.34`, while Accelra's scored submissions remain private `0.15` and the runtime-limited final candidate remains unscored. New post-deadline discussion topics `764490` and `764384` raise integrity concerns about the first-place write-up, but no organizer ruling, regrade, reopened window, or rank change is published. The endpoint's public metadata view reports `7,142` teams / rank `2,521`, while the terminal final-board snapshot reports `7,238` / rank `2,572`; neither view supports a top-1 claim. Full review: [`post-closure-integrity-review-2026-12-05.md`](post-closure-integrity-review-2026-12-05.md).
+
 ## Post-closure top-1 audit — 2026-12-04
 
 The final board is closed at deadline `2026-12-02 23:59 UTC`: Kaggle reports `7,238` teams, Accelra rank `2,572`, and Yurnero first at `0.34`. The winner's public submission archive remains inaccessible (HTTP 403), so no winner bundle was copied. A prompt-only candidate guard update was prepared for a future scoreable evaluation; it has no Kaggle score yet. Evidence: [`post-closure-top1-audit-2026-12-04.md`](post-closure-top1-audit-2026-12-04.md).
