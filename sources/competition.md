@@ -1,3 +1,7 @@
+## Final-state recheck — 2026-12-06 14:01 UTC
+
+The new exact-competition topic `765447` reports only a post-closure configuration experiment (`0.15` public / `0.20` private) with no attributable submission ID; both linked kernels return HTTP 403 to the authenticated API. The competition is closed, the terminal board remains Yurnero `0.34` then `0.22`, and Accelra's selected public row remains submission `58729936` at `0.18` (private `0.15`). Submission `59216796` completed with a runtime-limit error and no score. No organizer regrade, reopened window, or rank change is published. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
+
 ## Public kernel and discussion follow-up — 2026-12-06
 
 The follow-up audit found the exact-competition `b14ckc4tmr/g4-gate1c-w105-28c7m-4xl4-20261202` version 1 execution log and an attributable submission `59254576` reported at `0.15` public / `0.17` private. The embedded archive SHA-256 is `797bb5445cec8b210302976e14e272ae5ff56136fbc30c8a3bc2f0c16f50c8b3`; its four-L4 certification completed 7/8 tasks and passed the gate, but the submission was pending at closure and was not selected. Topics `765389` and `765392` add no rank change or reopened evaluation. Full details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).

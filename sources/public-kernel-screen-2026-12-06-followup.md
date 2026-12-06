@@ -57,3 +57,9 @@ The new write-up reports four public repeats of an unmodified six-tool Davis v19
 - six tools, `28` calls, `8` minutes, `80` turns; no score rerun in that kernel.
 
 The public leaderboard export maps Korokke3 to team `17202392`, rank `678`, public `0.20`; `team-submissions` exposes only selected public submission `58408648` at `0.20`. It does not expose a submission ID for the reported private `0.24`, and the authoritative terminal leaderboard currently shows Yurnero `0.34` followed by `0.22`, so the private result remains an unattributed, internally inconsistent self-report. The exact archive is retained under ignored `data/local/research/davis-baseline-20261206/` and is not promoted into tracked source after closure.
+
+## Topic 765447 and final-state recheck — 2026-12-06 14:01 UTC
+
+Topic `765447` is a post-closure configuration-only write-up by `tamiltechno`. It reports a best public `0.15` / private `0.20` result and links two kernel versions, but the authenticated Kaggle API returns HTTP 403 for both kernel pulls. The post supplies no attributable competition submission ID, archive hash, or result that approaches the terminal `0.34` winner, so it is not a promotion candidate.
+
+The exact competition remains closed at `2026-12-02 23:59 UTC`. A fresh authenticated check still shows `7,142` teams and Accelra public rank `2,521`; the terminal leaderboard is unchanged with Yurnero at `0.34` followed by `0.22`. Accelra team `17349154` exposes only selected public submission `58729936` at `0.18`; submission `59216796` is `COMPLETE` with a runtime-limit error and blank scores. The winner archive `59220551` still returns HTTP 403, and topics `764490`, `764384`, and `765174` have no organizer ruling, regrade, or reopened submission window. No legitimate action remains that can change the closed final row, so no upload, selection mutation, or paper-track access was attempted.
