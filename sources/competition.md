@@ -1,3 +1,7 @@
+## Public kernel and discussion follow-up — 2026-12-06
+
+The follow-up audit found the exact-competition `b14ckc4tmr/g4-gate1c-w105-28c7m-4xl4-20261202` version 1 execution log and an attributable submission `59254576` reported at `0.15` public / `0.17` private. The embedded archive SHA-256 is `797bb5445cec8b210302976e14e272ae5ff56136fbc30c8a3bc2f0c16f50c8b3`; its four-L4 certification completed 7/8 tasks and passed the gate, but the submission was pending at closure and was not selected. Topics `765389` and `765392` add no rank change or reopened evaluation. Full details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
+
 ## Public kernel screen — 2026-12-06
 
 The exact-competition `narenthirabalaji/gemma4-submission` output was audited. Its archive is hash `1c75934281f0bebc75ca0638e55e32da4b85021ca9ca97a10092d452e6be2b50`, but the kernel log explicitly says official model compilation and leaderboard scoring were not run. The reported `0.18` is unverified and has no submission ID/private score, so it does not change the candidate or final leaderboard assessment. Details: [`public-kernel-screen-2026-12-06.md`](public-kernel-screen-2026-12-06.md).
