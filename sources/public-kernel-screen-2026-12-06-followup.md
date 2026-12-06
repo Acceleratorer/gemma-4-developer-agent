@@ -14,6 +14,8 @@ Authenticated Kaggle CLI rechecked the exact slug:
 
 No reopened window, regrade, organizer ruling, or ranking change appeared.
 
+After this first poll, the historical `jorgerome/gemmagraph-agent-v6` reference began returning 404. The author's base kernel `jorgerome/gemmagraph-agent` is still listed, but its current status is `KernelWorkerStatus.CANCEL_ACKNOWLEDGED`; file listing shows only `main.py`, `main.cpython-313.pyc`, and an 848-byte `submission.zip`, with no score or submission ID. The source pull again shows undefined `DATASET_PATH` and missing `Dict`/`List` imports. This was an external state change, not a restart: no run was submitted or relaunched.
+
 ## Topic 765392: `w10_5_mr_28c7m_stop`
 
 The full topic message identifies a score-bearing artifact that was not visible in the previous screen:
