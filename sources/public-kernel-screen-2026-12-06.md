@@ -15,3 +15,11 @@ The prompt is an edit-first 28-call/8-minute workflow. Its operating rules overl
 ## Decision
 
 Keep the downloaded files ignored and out of tracked submission source. Do not claim `0.18` as a Kaggle result and do not upload it after closure.
+
+## GemmaGraph-Agent v6
+
+The exact-competition kernel `jorgerome/gemmagraph-agent-v6` was last run on 2026-12-06 and remained `KernelWorkerStatus.QUEUED` across three status polls. Its logs and current output retrieval were empty; the output-file listing alone showed `main.py`, `main.pyc`, and an 848-byte `submission.zip`. No score or submission ID was exposed.
+
+The pulled notebook was also screened statically. It references `DATASET_PATH` once without defining it, uses `Dict` and `List` annotations without a `typing` import, and declares `max_tool_calls: 36`. Those findings make the queued artifact unsuitable for promotion even before an official run result exists.
+
+Decision: keep this source under ignored `data/local/gemmagraph-source-2026-12-06/`, do not copy its package into tracked code, and do not treat it as a score-bearing candidate.

@@ -2,6 +2,8 @@
 
 The exact-competition `narenthirabalaji/gemma4-submission` output was audited. Its archive is hash `1c75934281f0bebc75ca0638e55e32da4b85021ca9ca97a10092d452e6be2b50`, but the kernel log explicitly says official model compilation and leaderboard scoring were not run. The reported `0.18` is unverified and has no submission ID/private score, so it does not change the candidate or final leaderboard assessment. Details: [`public-kernel-screen-2026-12-06.md`](public-kernel-screen-2026-12-06.md).
 
+The same exact-competition screen found `jorgerome/gemmagraph-agent-v6` still queued with empty logs/output retrieval and no score or submission ID. Its pulled notebook has undefined `DATASET_PATH` and `Dict`/`List` annotations without a `typing` import, so it is not a promotion candidate. Details are in the same report.
+
 ## Post-closure integrity review — 2026-12-05
 
 Authenticated Kaggle checks still show the terminal leaderboard with Yurnero first at `0.34`, while Accelra's scored submissions remain private `0.15` and the runtime-limited final candidate remains unscored. New post-deadline discussion topics `764490` and `764384` raise integrity concerns about the first-place write-up, but no organizer ruling, regrade, reopened window, or rank change is published. The endpoint's public metadata view reports `7,142` teams / rank `2,521`, while the terminal final-board snapshot reports `7,238` / rank `2,572`; neither view supports a top-1 claim. Full review: [`post-closure-integrity-review-2026-12-05.md`](post-closure-integrity-review-2026-12-05.md).
