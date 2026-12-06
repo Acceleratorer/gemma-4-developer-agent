@@ -4,6 +4,8 @@ The follow-up audit found the exact-competition `b14ckc4tmr/g4-gate1c-w105-28c7m
 
 The GemmaGraph handle changed after the initial screen: `jorgerome/gemmagraph-agent-v6` now returns 404, while the listed base kernel `jorgerome/gemmagraph-agent` is `CANCEL_ACKNOWLEDGED` with no score or output artifact beyond the small package files. No restart or submission was attempted; the updated state and static source defects are recorded in the follow-up report.
 
+At `2026-12-06 12:25 UTC`, a fresh download attempt for winner submission `59220551` still returned HTTP 403. The winner archive remains unavailable for hash matching or legitimate reproduction.
+
 ## Public kernel screen — 2026-12-06
 
 The exact-competition `narenthirabalaji/gemma4-submission` output was audited. Its archive is hash `1c75934281f0bebc75ca0638e55e32da4b85021ca9ca97a10092d452e6be2b50`, but the kernel log explicitly says official model compilation and leaderboard scoring were not run. The reported `0.18` is unverified and has no submission ID/private score, so it does not change the candidate or final leaderboard assessment. Details: [`public-kernel-screen-2026-12-06.md`](public-kernel-screen-2026-12-06.md).

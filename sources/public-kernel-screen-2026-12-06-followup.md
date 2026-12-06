@@ -39,3 +39,7 @@ The full topic message reports one run of an unmodified copy of Igor Zharov's pu
 Topics `764490` and `764384` still contain participant concerns about the first-place evaluator exploit but no host response or regrade. The exact competition remains closed. No post-deadline upload, public allegation, submission-selection mutation, or paper-track action was taken.
 
 The current repository candidate and final leaderboard evidence therefore remain unchanged. A rank-1 claim is not supported by current Kaggle evidence.
+
+## Winner archive recheck — 2026-12-06 12:25 UTC
+
+`kaggle competitions submission-download 59220551` still returns HTTP 403 for the authenticated account. No reproducible winner archive became available after closure.
