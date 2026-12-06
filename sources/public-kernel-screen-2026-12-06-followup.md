@@ -43,3 +43,13 @@ The current repository candidate and final leaderboard evidence therefore remain
 ## Winner archive recheck — 2026-12-06 12:25 UTC
 
 `kaggle competitions submission-download 59220551` still returns HTTP 403 for the authenticated account. No reproducible winner archive became available after closure.
+
+## Topic 765409: Davis v19 baseline report
+
+The new write-up reports four public repeats of an unmodified six-tool Davis v19 baseline (`0.18`, `0.18`, `0.20`, `0.17`, mean `0.183`) and self-reports a private `0.24`. The public kernel `davis0178/gemma-4-agent-baseline` was pulled and its executed log verifies an exact four-file v19 payload:
+
+- rebuilt archive SHA-256 `e387ba9b5c7e69bb3ceb4848329c4c6f47574907ebf806596c4de1fdbc1fdc7d`;
+- original historical payload SHA-256 `4ff3ee29c06394861804030519ec57cbf99114d3f1ed36640deb175093d6bd00`;
+- six tools, `28` calls, `8` minutes, `80` turns; no score rerun in that kernel.
+
+The public leaderboard export maps Korokke3 to team `17202392`, rank `678`, public `0.20`; `team-submissions` exposes only selected public submission `58408648` at `0.20`. It does not expose a submission ID for the reported private `0.24`, so the private result remains an author self-report rather than attributable Kaggle evidence. The exact archive is retained under ignored `data/local/research/davis-baseline-20261206/` and is not promoted into tracked source after closure.

@@ -6,6 +6,8 @@ The GemmaGraph handle changed after the initial screen: `jorgerome/gemmagraph-ag
 
 At `2026-12-06 12:25 UTC`, a fresh download attempt for winner submission `59220551` still returned HTTP 403. The winner archive remains unavailable for hash matching or legitimate reproduction.
 
+Topic `765409` adds a reproducible Davis v19 six-tool baseline archive and a self-reported private `0.24`, but the authenticated API maps its team only to public submission `58408648` at `0.20`; no private submission ID is exposed. Treat it as unverified research evidence, not a promoted candidate or rank-1 result. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
+
 ## Public kernel screen — 2026-12-06
 
 The exact-competition `narenthirabalaji/gemma4-submission` output was audited. Its archive is hash `1c75934281f0bebc75ca0638e55e32da4b85021ca9ca97a10092d452e6be2b50`, but the kernel log explicitly says official model compilation and leaderboard scoring were not run. The reported `0.18` is unverified and has no submission ID/private score, so it does not change the candidate or final leaderboard assessment. Details: [`public-kernel-screen-2026-12-06.md`](public-kernel-screen-2026-12-06.md).
