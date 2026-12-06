@@ -1,6 +1,6 @@
-## Final-state recheck — 2026-12-06 14:01 UTC
+## Official rules and final-state recheck — 2026-12-06 14:17 UTC
 
-The new exact-competition topic `765447` reports only a post-closure configuration experiment (`0.15` public / `0.20` private) with no attributable submission ID; both linked kernels return HTTP 403 to the authenticated API. The competition is closed, the terminal board remains Yurnero `0.34` then `0.22`, and Accelra's selected public row remains submission `58729936` at `0.18` (private `0.15`). Submission `59216796` completed with a runtime-limit error and no score. No organizer regrade, reopened window, or rank change is published. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
+The new exact-competition topic `765447` reports only a post-closure configuration experiment (`0.15` public / `0.20` private) with no attributable submission ID; both linked kernels return HTTP 403 to the authenticated API. The competition is closed, the terminal board remains Yurnero `0.34` then `0.22`, and Accelra's selected public row remains submission `58729936` at `0.18` (private `0.15`). Submission `59216796` completed with a runtime-limit error and no score. The official rules allow sponsor-led disqualification for unfair practices but make sponsor determinations final and binding; no such ruling, regrade, reopened window, or rank change is published. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
 
 ## Public kernel and discussion follow-up — 2026-12-06
 
