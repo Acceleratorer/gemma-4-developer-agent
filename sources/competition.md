@@ -4,6 +4,8 @@ The follow-up audit found the exact-competition `b14ckc4tmr/g4-gate1c-w105-28c7m
 
 The GemmaGraph handle changed after the initial screen: `jorgerome/gemmagraph-agent-v6` now returns 404, while the listed base kernel `jorgerome/gemmagraph-agent` is `CANCEL_ACKNOWLEDGED` with no score or output artifact beyond the small package files. No restart or submission was attempted; the updated state and static source defects are recorded in the follow-up report.
 
+The same kernel later ran on its own and terminated `ERROR` with `NameError: name 'Dict' is not defined` in cell 2. No output, score, or submission ID appeared; no restart was attempted.
+
 At `2026-12-06 12:25 UTC`, a fresh download attempt for winner submission `59220551` still returned HTTP 403. The winner archive remains unavailable for hash matching or legitimate reproduction.
 
 Topic `765409` adds a reproducible Davis v19 six-tool baseline archive and a self-reported private `0.24`, but the authenticated API maps its team only to public submission `58408648` at `0.20`; no private submission ID is exposed. Treat it as unverified research evidence, not a promoted candidate or rank-1 result. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).

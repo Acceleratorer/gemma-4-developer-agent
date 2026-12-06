@@ -16,6 +16,10 @@ No reopened window, regrade, organizer ruling, or ranking change appeared.
 
 After this first poll, the historical `jorgerome/gemmagraph-agent-v6` reference began returning 404. The author's base kernel `jorgerome/gemmagraph-agent` is still listed, but its current status is `KernelWorkerStatus.CANCEL_ACKNOWLEDGED`; file listing shows only `main.py`, `main.cpython-313.pyc`, and an 848-byte `submission.zip`, with no score or submission ID. The source pull again shows undefined `DATASET_PATH` and missing `Dict`/`List` imports. This was an external state change, not a restart: no run was submitted or relaunched.
 
+## GemmaGraph live poll — 2026-12-06 12:48 UTC
+
+The listed kernel started a new run without agent intervention. Polling the same handle showed `RUNNING`, then terminal `KernelWorkerStatus.ERROR`. Its persisted log reports `NameError: name 'Dict' is not defined` in cell 2 while defining `AssertionContractExtractor`; no output files, score, or submission ID appeared. The captured log is retained under ignored `data/local/research/gemmagraph-agent-latest-20261206/kernel.log`. No restart was attempted.
+
 ## Topic 765392: `w10_5_mr_28c7m_stop`
 
 The full topic message identifies a score-bearing artifact that was not visible in the previous screen:
