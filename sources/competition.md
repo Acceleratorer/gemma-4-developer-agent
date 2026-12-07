@@ -1,3 +1,7 @@
+## Latest public-kernel screen — 2026-12-07 09:03 UTC
+
+The exact-competition board and Accelra submissions are unchanged. Orel's new 40-call/task-pinning kernel is a package-only hypothesis with no score or submission ID; Tuyen's kernel is still running; Akshay's E4B diagnostic errored. Details: [`public-kernel-screen-2026-12-07.md`](public-kernel-screen-2026-12-07.md).
+
 ## Latest live recheck — 2026-12-06 17:08 UTC
 
 The exact competition remains closed. Kaggle still reports Yurnero first at terminal `0.34`, Accelra at private `0.15`, and no organizer-authored regrade, disqualification, or reopened window. The winner archive remains inaccessible with HTTP 403. Full evidence is in [`live-kaggle-recheck-2026-12-06-1708utc.md`](live-kaggle-recheck-2026-12-06-1708utc.md).
