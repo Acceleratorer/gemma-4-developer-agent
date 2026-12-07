@@ -1,3 +1,7 @@
+## Top-1 research recheck — 2026-12-07 14:02 UTC
+
+The exact competition remains closed and the terminal leaderboard is unchanged. A new Apache-2.0 Jessersant bundle reports public 0.18 / private 0.17 and is the strongest lawful research lead found today; Narenthira reports private 0.18 but its package has no explicit redistribution license and its public kernel is package-only. Neither has paired evidence or a route to change the closed board. Full evidence: [top1-research-recheck-2026-12-07-1402utc.md](top1-research-recheck-2026-12-07-1402utc.md).
+
 ## Latest public-kernel screen — 2026-12-07 09:03 UTC
 
 The exact-competition board and Accelra submissions are unchanged. Orel's new 40-call/task-pinning kernel is a package-only hypothesis with no score or submission ID; Tuyen's kernel is still running; Akshay's E4B diagnostic errored. Details: [`public-kernel-screen-2026-12-07.md`](public-kernel-screen-2026-12-07.md).
