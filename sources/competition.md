@@ -1,3 +1,7 @@
+## Latest live recheck — 2026-12-06 17:08 UTC
+
+The exact competition remains closed. Kaggle still reports Yurnero first at terminal `0.34`, Accelra at private `0.15`, and no organizer-authored regrade, disqualification, or reopened window. The winner archive remains inaccessible with HTTP 403. Full evidence is in [`live-kaggle-recheck-2026-12-06-1708utc.md`](live-kaggle-recheck-2026-12-06-1708utc.md).
+
 ## Official rules and final-state recheck — 2026-12-06 14:17 UTC
 
 The new exact-competition topic `765447` reports only a post-closure configuration experiment (`0.15` public / `0.20` private) with no attributable submission ID; both linked kernels return HTTP 403 to the authenticated API. The competition is closed, the terminal board remains Yurnero `0.34` then `0.22`, and Accelra's selected public row remains submission `58729936` at `0.18` (private `0.15`). Submission `59216796` completed with a runtime-limit error and no score. The official rules allow sponsor-led disqualification for unfair practices but make sponsor determinations final and binding; no such ruling, regrade, reopened window, or rank change is published. Details: [`public-kernel-screen-2026-12-06-followup.md`](public-kernel-screen-2026-12-06-followup.md).
