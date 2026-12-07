@@ -1,3 +1,7 @@
+## Top-1 research recheck — 2026-12-07 20:00 UTC
+
+The exact competition remains closed and the authenticated final view still has Yurnero at `0.34`, with Accelra's scored submissions at private `0.15`. Two remaining lawful leads were audited: Yusuke Togashi's Apache-2.0 7-minute baseline family records a self-published private `0.18` (submission `57752956`), while Zhibo Lin's MIT repo reports a repeated-workflow private `0.18` without an exact scored archive or submission ID. Neither has paired evidence against our frozen local splits, and no sponsor regrade, disqualification, or reopening is published. Full evidence: [top1-research-recheck-2026-12-07-2000utc.md](top1-research-recheck-2026-12-07-2000utc.md).
+
 ## Top-1 research recheck — 2026-12-07 14:02 UTC
 
 The exact competition remains closed and the terminal leaderboard is unchanged. A new Apache-2.0 Jessersant bundle reports public 0.18 / private 0.17 and is the strongest lawful research lead found today; Narenthira reports private 0.18 but its package has no explicit redistribution license and its public kernel is package-only. Neither has paired evidence or a route to change the closed board. Full evidence: [top1-research-recheck-2026-12-07-1402utc.md](top1-research-recheck-2026-12-07-1402utc.md).
