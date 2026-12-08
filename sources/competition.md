@@ -1,3 +1,7 @@
+## Top-1 research recheck — 2026-12-08 18:45 UTC
+
+The exact competition remains closed and unchanged. Authenticated Kaggle API calls still show Yurnero first at `0.34`, Accelra rank `2,521/7,142`, and Accelra's selected private scores at `0.15`; submission `59216796` has a runtime-limit error and no score. The newest exact-competition code screen produced only Orel's unscored 40-call/task-pinning bundle, Navya's variance post-mortem, and an unrelated video-QA notebook. The host-review and first-place topics still have participant comments only, with no regrade, disqualification, or reopening. Full evidence: [`top1-research-recheck-2026-12-08-1845utc.md`](top1-research-recheck-2026-12-08-1845utc.md).
+
 ## Top-1 research recheck — 2026-12-08 06:23 UTC
 
 The exact competition remains closed and unchanged: Yurnero `0.34`, Accelra private `0.15`, rank `2,521/7,142`. The final-runner screen mapped the terminal top rows to public submissions `59220551`, `57541748`, `58462149`, `58740003`, and `56894584`; every archive download returned HTTP `403`, and no organizer regrade, disqualification, or reopening is published. Full evidence: [top1-research-recheck-2026-12-08-0623utc.md](top1-research-recheck-2026-12-08-0623utc.md).
