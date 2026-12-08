@@ -1,3 +1,7 @@
+## Top-1 research recheck — 2026-12-08 06:23 UTC
+
+The exact competition remains closed and unchanged: Yurnero `0.34`, Accelra private `0.15`, rank `2,521/7,142`. The final-runner screen mapped the terminal top rows to public submissions `59220551`, `57541748`, `58462149`, `58740003`, and `56894584`; every archive download returned HTTP `403`, and no organizer regrade, disqualification, or reopening is published. Full evidence: [top1-research-recheck-2026-12-08-0623utc.md](top1-research-recheck-2026-12-08-0623utc.md).
+
 ## Top-1 research recheck — 2026-12-07 20:00 UTC
 
 The exact competition remains closed and the authenticated final view still has Yurnero at `0.34`, with Accelra's scored submissions at private `0.15`. Two remaining lawful leads were audited: Yusuke Togashi's Apache-2.0 7-minute baseline family records a self-published private `0.18` (submission `57752956`), while Zhibo Lin's MIT repo reports a repeated-workflow private `0.18` without an exact scored archive or submission ID. Neither has paired evidence against our frozen local splits, and no sponsor regrade, disqualification, or reopening is published. Full evidence: [top1-research-recheck-2026-12-07-2000utc.md](top1-research-recheck-2026-12-07-2000utc.md).
