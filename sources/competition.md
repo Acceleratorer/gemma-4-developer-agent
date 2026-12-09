@@ -1,3 +1,7 @@
+## Top-1 research recheck — XuHorace scored archive — 2026-12-09
+
+The strongest new lawful lead is XuHorace's Apache-2.0, hash-matched archive for submission `57401727` (public `0.17`, reported final private `0.17`, rank `458/7,142`). Its static release verifier passes, but it remains far below Yurnero's terminal `0.34` and cannot affect the closed board. Full evidence: [`top1-research-recheck-2026-12-09-xuhorace.md`](top1-research-recheck-2026-12-09-xuhorace.md).
+
 ## Top-1 research recheck — 2026-12-08 20:30 UTC
 
 The exact competition remains closed and unchanged. New exact-scope posts add only unverified self-reported `0.18` private runs and diagnostic/audit notebooks; none has a submission ID, score-bearing archive, host ruling, regrade, disqualification, or reopened window. Accelra remains rank `2,521/7,142` with selected private scores `0.15`, while Yurnero remains first at `0.34`. Full evidence: [`top1-research-recheck-2026-12-08-2030utc.md`](top1-research-recheck-2026-12-08-2030utc.md).
