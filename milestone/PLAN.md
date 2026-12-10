@@ -1,3 +1,10 @@
+## Exact-competition top-1 research recheck — 2026-12-10
+
+- The terminal board is unchanged: Yurnero `0.34`, Accelra rank `2,521/7,142`, selected private scores `0.15`.
+- The newest exact-scope code entries are package-only or failed; one surfaced entry belongs to `generalist-gaming-agent` and is excluded.
+- No organizer regrade, disqualification, reopening, or rank change is published. Keep the current candidate and selected submissions unchanged.
+- Evidence: [`sources/top1-research-recheck-2026-12-10.md`](../sources/top1-research-recheck-2026-12-10.md).
+
 ## Post-closure top-1 audit — 2026-12-04
 
 - The terminal board is closed: Yurnero leads at `0.34`; Accelra is rank `2,572` of `7,238`.

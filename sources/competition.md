@@ -1,3 +1,7 @@
+## Exact-competition top-1 research recheck — 2026-12-10
+
+The board is still closed: Yurnero leads at `0.34`, Accelra is rank `2,521/7,142`, and Accelra's scored submissions remain private `0.15`. The newest code screen produced no score-bearing replacement; one entry is from the separate `generalist-gaming-agent` competition and the exact-scope entries are package-only or failed. No organizer regrade, disqualification, reopening, or rank change is published. Full evidence: [`top1-research-recheck-2026-12-10.md`](top1-research-recheck-2026-12-10.md).
+
 ## Top-1 research recheck — XuHorace scored archive — 2026-12-09
 
 The strongest new lawful lead is XuHorace's Apache-2.0, hash-matched archive for submission `57401727` (public `0.17`, reported final private `0.17`, rank `458/7,142`). Its static release verifier passes, but it remains far below Yurnero's terminal `0.34` and cannot affect the closed board. Full evidence: [`top1-research-recheck-2026-12-09-xuhorace.md`](top1-research-recheck-2026-12-09-xuhorace.md).
